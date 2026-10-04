@@ -1,0 +1,2014 @@
+{
+  "_descripcion": "Diccionario de alias y términos manuscritos para matching automático de productos en Mama Blanca Liquor Store",
+  "_version": "1.0",
+  "productos": {
+    "f51d3ec4-a337-46d4-8442-978173440e84": {
+      "nombre_oficial": "Doritos rojos sabor a queso - 35 gr - Bocaditos de maíz - Snacks",
+      "alias": [
+        "Dorito rojo",
+        "dorito rojo",
+        "doritos rojo",
+        "dorito queso"
+      ]
+    },
+    "ca568d9b-93d9-45d4-a573-625d44c72ef4": {
+      "nombre_oficial": "Powerade Blanco Manzana pequeña - 350 ml - Energético - Bebidas",
+      "alias": [
+        "Pawer pequeño blanco",
+        "pawer blanco pequeño"
+      ]
+    },
+    "61ac0bc4-c990-47a2-83a7-408977b3f32a": {
+      "nombre_oficial": "MUNDIAL - Cerveza Club sin botella - 1 litro - Cerveza - Bebidas",
+      "alias": [
+        "club grande",
+        "club sin botella",
+        "club grande sin botella"
+      ]
+    },
+    "931a1caf-5ed7-4c43-a642-77e21a8b8b86": {
+      "nombre_oficial": "CocaCola mediana de medio litro - 500 ml - Refresco - Bebidas",
+      "alias": [
+        "coca cola 500ml",
+        "cocacola 500ml",
+        "coca 500",
+        "coca colas 500ml",
+        "coca cola medio litro",
+        "eccu cola 500 ml",
+        "eccu cola",
+        "eccu cola 500"
+      ]
+    },
+    "57107330-b943-4e6a-ad6e-f5cbbe651679": {
+      "nombre_oficial": "Cigarrillo Carnival Doble Capsula - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "carnival normal",
+        "carnival clasico",
+        "carnival mentolado"
+      ]
+    },
+    "1a023e8a-c761-4526-aef2-c0bda79bc7ba": {
+      "nombre_oficial": "Chicle Trident Sandia, Mental, Mora Azul - 1 unidad - Chicle - Confitería",
+      "alias": [
+        "traiden azul",
+        "trident azul"
+      ]
+    },
+    "9dc3cbb9-a41d-4449-ae8a-a8ed4b5c0153": {
+      "nombre_oficial": "Media de Lark - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "1/2 lark",
+        "media lark",
+        "media cajetilla lark"
+      ]
+    },
+    "660b245a-efe2-4a45-a88c-8717adac4350": {
+      "nombre_oficial": "Fuze Tea - 1 litro - Té - Bebidas",
+      "alias": [
+        "Fiush litro",
+        "Flush litro",
+        "Fuze tea 1 litro",
+        "Fuze Litro",
+        "fuze litro",
+        "fuze tea 1l",
+        "fuze grande",
+        "Fuze tea grande",
+        "fuze tea grande"
+      ]
+    },
+    "e79ad755-606c-47d5-9bc9-8693fa2946f8": {
+      "nombre_oficial": "Marlboro Fusion SANDIA Doble Capsula - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "malboro sandia",
+        "marlboro sandia"
+      ]
+    },
+    "e25e8f4a-1210-4c09-9a33-02ac949a2da6": {
+      "nombre_oficial": "Lark - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "lark",
+        "cigarrillo lark"
+      ]
+    },
+    "1f8cf461-c8de-4343-8fcf-6eb16a37a0df": {
+      "nombre_oficial": "MUNDIAL - Cerveza Club con botella - 1 litro - Cerveza - Bebidas",
+      "alias": [
+        "club grande con botella",
+        "club con envase",
+        "Java de club con todo botellas",
+        "jaba de club con botella"
+      ]
+    },
+    "2899bac4-ac2f-4ac6-bb36-5a4b15fe4820": {
+      "nombre_oficial": "MUNDIAL - Cerveza Pilsener con botella - 1 litro - Cerveza - Bebidas",
+      "alias": [
+        "pilsener grande con botella",
+        "pilsener con envase",
+        "Pilsener grande con botella",
+        "pilsener con botella",
+        "pilsener litro con botella",
+        "Pilsener Grande con botella",
+        "pilsener c/b"
+      ]
+    },
+    "a8b1b61f-0a60-4a79-b916-49b05fce09c1": {
+      "nombre_oficial": "Vino Anthony Mora Fresa en lata - 250 ml - Vino - Bebidas",
+      "alias": [
+        "Vino Anthony en lata mora",
+        "anthony en lata mora",
+        "Vino Anthony Mora en lata",
+        "vino anthony lata",
+        "anthony en lata",
+        "Vino Anthony sangria lata",
+        "anthony sangria lata",
+        "anthony sangria",
+        "vino anthony lata mora",
+        "vino anthony en lata",
+        "Vinones Anthony morazul",
+        "vinones",
+        "anthony morazul",
+        "Vino Anthony lata mora",
+        "Anthony lata"
+      ]
+    },
+    "63cd1a9a-a47b-4921-9482-9211ba6a6906": {
+      "nombre_oficial": "Cubata Guaraná - 1.5 litro - Vodka - Bebidas",
+      "alias": [
+        "cubata roja",
+        "cubata guarana",
+        "cubata azul"
+      ]
+    },
+    "a488df6c-e921-4ff0-b978-65c74b67fb4c": {
+      "nombre_oficial": "MUNDIAL - Cerveza Pilsener sin botella - 1 litro - Cerveza - Bebidas",
+      "alias": [
+        "pilsener grande",
+        "pilsener sin botella"
+      ]
+    },
+    "02672dc4-0942-47b7-a3c6-5e95f8bce21d": {
+      "nombre_oficial": "Tango - 1 unidad - Galleta - Confitería",
+      "alias": [
+        "tango",
+        "galleta tango",
+        "tangos",
+        "Tangos"
+      ]
+    },
+    "d30fa1f9-d3fb-48c6-a244-bb2010dad320": {
+      "nombre_oficial": "vive 100 GRANDE Original, borojo, mango - 475 ml - Energético - Bebidas",
+      "alias": [
+        "vive 100 grande mango",
+        "vive 100 mango",
+        "Vive 100 grande mango",
+        "vive 100 grande",
+        "vive 100 morado grande",
+        "vive 100 morado"
+      ]
+    },
+    "b0060556-b261-4b9f-8c4c-e199b0c1ce97": {
+      "nombre_oficial": "Chifles de Dulce - 200 gr - Chifle - Snacks",
+      "alias": [
+        "chifle dulce",
+        "chifles de dulce",
+        "chifle de dulce",
+        "chifles dulce",
+        "maduro",
+        "Maduro",
+        "chifle maduro",
+        "chifles maduro"
+      ]
+    },
+    "048a12bf-b7a3-467b-9c0f-a7fadde830e6": {
+      "nombre_oficial": "Cigarrillo Elephant - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "elefante",
+        "cigarrillo elefante",
+        "elephant",
+        "elefantes",
+        "cigarrillo elephant"
+      ]
+    },
+    "745c11b6-6369-495b-a70e-0e3e2a4a2785": {
+      "nombre_oficial": "Caramelo Halls surtidos - 1 unidad - Caramelo - Confitería",
+      "alias": [
+        "Halls",
+        "halls surtidos",
+        "Halls negro",
+        "Halls negros",
+        "halls negro",
+        "halls negros"
+      ]
+    },
+    "6a208707-067e-4e34-8172-ef9c071860de": {
+      "nombre_oficial": "Mentas - 1 unidad - Mentas - Confitería",
+      "alias": [
+        "mentas",
+        "menta",
+        "8 mentas",
+        "5 mentas"
+      ]
+    },
+    "2895129b-7c5a-4d84-a6de-ea768fd37cfe": {
+      "nombre_oficial": "Agua Pure Water - 500 ml - Agua - Bebidas",
+      "alias": [
+        "Aguas pure",
+        "agua pure",
+        "pure water",
+        "Agua pure",
+        "agua pura"
+      ]
+    },
+    "b87796f9-088b-4b9a-a0b3-01e9c48f3d97": {
+      "nombre_oficial": "Caja entera de Cigarrillo Carnival Doble Capsula - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "Entera carnival sandia",
+        "caja entera carnival sandia",
+        "entera carnival",
+        "Entera de carnival normal",
+        "entera de carnival normal"
+      ]
+    },
+    "35bd6b4f-4c54-46bf-b791-ccd1e111fb62": {
+      "nombre_oficial": "ENCENDEDOR FOSFORERA BIC PEQUEÑO - 1 unidad - Fósforos - Confitería",
+      "alias": [
+        "Fosforera",
+        "fosforera bic",
+        "fosforera",
+        "Testerera",
+        "Festerera"
+      ]
+    },
+    "fb30e31c-0e2d-4d96-9b08-b41b931a0f9f": {
+      "nombre_oficial": "Combo Vodka 40 normal más Jugo del Valle - 1 unidad - Combo - Bebidas",
+      "alias": [
+        "combo de VODKA + del Valle",
+        "combo vodka del valle",
+        "Combo de VODKA + Jugo Vivant",
+        "combo vodka vivant",
+        "combo vodka jugo",
+        "combos de vodka mas Jugo del valle",
+        "combo de vodka 40 mas Jugo del valle",
+        "combo vodka"
+      ]
+    },
+    "2d9056bf-fbe4-4634-abec-3d5d7d660985": {
+      "nombre_oficial": "Cartago Fizz Vodka Guaraná - 750 ml - Vodka - Bebidas",
+      "alias": [
+        "VODK cartago Fizz Promoción",
+        "cartago fizz promocion",
+        "vodka cartago fizz"
+      ]
+    },
+    "5384e849-7af0-4e53-95c8-d041c6d96f0f": {
+      "nombre_oficial": "CocaCola Sin Azúcar pequeña - 250 ml - Refresco - Bebidas",
+      "alias": [
+        "coca cola 250ml",
+        "cocacola 250ml",
+        "coca cola sin azucar 250",
+        "cocacola sin azucar 250",
+        "coca cola 250",
+        "coca 250"
+      ]
+    },
+    "97314b15-be65-4022-b66f-42266fb0b2b1": {
+      "nombre_oficial": "SIXPACK CLUB - ENLATADA - mediana - 355 cm3 - Cerveza - Bebidas",
+      "alias": [
+        "Sixpack de club de 355ml",
+        "sixpack club 355",
+        "sixpack club lata",
+        "Sixpak de club en lata de 355 ml",
+        "sixpack club lata 355"
+      ]
+    },
+    "31d666b8-0477-42ae-aa26-7edd23a2dfaf": {
+      "nombre_oficial": "Vino Fraile - 1.5 litro - Vino - Bebidas",
+      "alias": [
+        "Vino Fraile",
+        "vino fraile 1.5",
+        "vino fraile",
+        "fraile"
+      ]
+    },
+    "8f2833b8-137e-4808-a3ad-bef8b4448ff5": {
+      "nombre_oficial": "Papas Natural Grande - 130 gr - Papas - Snacks",
+      "alias": [
+        "Papa natural",
+        "papas naturales",
+        "papa natural",
+        "papas naturales grande",
+        "papa natural grande"
+      ]
+    },
+    "d072254c-2789-402b-a622-5de1b7acc586": {
+      "nombre_oficial": "Trident Mediano Mora Menta - 1 unidad - Chicle - Confitería",
+      "alias": [
+        "Traiden mediano mora",
+        "Traiden mediano morado",
+        "trident mediano mora",
+        "Traident mediano sandia",
+        "trident mediano sandia"
+      ]
+    },
+    "b8caca1b-f248-4fb9-a8de-b1608ad8ac67": {
+      "nombre_oficial": "Marlboro Fusion Doble Capsula - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "Malboro doble capsula",
+        "marlboro doble capsula"
+      ]
+    },
+    "b135ae44-46a4-45b1-a3ec-77196e5dad23": {
+      "nombre_oficial": "Agua Dasani  - 1.2 litro - Agua - Bebidas",
+      "alias": [
+        "Agua grande dasani",
+        "dasani grande 1.2"
+      ]
+    },
+    "34b99506-fd86-4b1f-93b6-483968297e5e": {
+      "nombre_oficial": "Switch Grande XL TAMARINDO - 2 litro - Coctel de Vodka - Bebidas",
+      "alias": [
+        "switch grande tamarindo",
+        "switch tamarindo grande",
+        "Switch grande tamarindo"
+      ]
+    },
+    "7773973c-3e7e-4eda-8045-c389ee16580b": {
+      "nombre_oficial": "Switch Grande XL AZUL Bongo Bongo - 2 litro - Coctel de Vodka - Bebidas",
+      "alias": [
+        "Switch grande Rongo Bongo",
+        "switch bongo bongo grande",
+        "Switch grande Azul",
+        "switch azul grande",
+        "switch bongo grande",
+        "Switch Grande azul",
+        "switch grande azul"
+      ]
+    },
+    "264d3134-a14a-478c-a02f-8dd8c7ce8fa6": {
+      "nombre_oficial": "Cubata Limón - 1.5 litro - Vodka - Bebidas",
+      "alias": [
+        "cubata limón",
+        "cubata limon"
+      ]
+    },
+    "885098a3-914c-4664-99ec-b0cd1050ecb3": {
+      "nombre_oficial": "Agua Guitig pequeña - 500 ml - Agua - Bebidas",
+      "alias": [
+        "Güitig pequeña",
+        "guitig 500"
+      ]
+    },
+    "1c6cf1c9-c370-4559-8985-3fefa58a0304": {
+      "nombre_oficial": "Gatorade Azul  grande - 1 litro - Energético - Bebidas",
+      "alias": [
+        "Gatorade azul grande",
+        "gatorade azul 1l",
+        "Gatorade grande azul",
+        "gatorade azul grande",
+        "gatorade azul"
+      ]
+    },
+    "e7a82076-5204-4bcc-a58e-5f41a169d71b": {
+      "nombre_oficial": "Jugo del Valle - 1 litro - Refresco - Bebidas",
+      "alias": [
+        "Del Valle",
+        "jugo del valle 1l"
+      ]
+    },
+    "193d2c5b-60eb-4d49-a7a9-4395155a4da4": {
+      "nombre_oficial": "Chicle Agogo Menta - 1 unidad - Chicle - Confitería",
+      "alias": [
+        "agogo mente",
+        "agogo menta",
+        "barra de chicle menta",
+        "chicle agogo menta",
+        "Barra de chicle blanco",
+        "barra de chicle blanco",
+        "barra chicle blanco",
+        "Barra de chicle menta",
+        "chicle menta barra",
+        "Barra chicle menta",
+        "Barra de chicles menta",
+        "barra chicle menta"
+      ]
+    },
+    "e6810bf7-73e3-4583-82bf-45883d7faf26": {
+      "nombre_oficial": "Pepsi - 1 litro - Refresco - Bebidas",
+      "alias": [
+        "pepsi 1 lts",
+        "pepsi 1 litro",
+        "pepsi litro"
+      ]
+    },
+    "f48964db-e773-40c2-a403-e5964bd00c68": {
+      "nombre_oficial": "Powerade Tropical Rojo - PEQUEÑO - 350 ml - Energético - Bebidas",
+      "alias": [
+        "pawer pequeño rojo",
+        "powerade rojo pequeño"
+      ]
+    },
+    "40f295ef-6d2c-4cf4-a42c-791f676d944c": {
+      "nombre_oficial": "FRESNO TEA JAMAICA - 620 ml - Té - Bebidas",
+      "alias": [
+        "Fresno tea",
+        "fresno tea jamaica",
+        "fresno",
+        "té fresno",
+        "fresno tea"
+      ]
+    },
+    "5baf8ad6-4ad7-4546-96a6-dc6432ba852c": {
+      "nombre_oficial": "Media caja de Cigarrillos Carnival Doble Capsula - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "1/2 carnival normal",
+        "media carnival normal"
+      ]
+    },
+    "ea6e5eaf-9b58-4fd8-aef5-b2345760c32c": {
+      "nombre_oficial": "Papas Oregano Grande - 130 gr - Papas - Snacks",
+      "alias": [
+        "Papa oregano",
+        "papas oregano grande",
+        "Papa de oregano",
+        "papas oregano",
+        "papa oregano"
+      ]
+    },
+    "1676b388-e1a1-41ee-8ddb-15deaa9d4892": {
+      "nombre_oficial": "SPORADE BLANCO MANZANA VERDE grande - 1000 ml - Energético - Bebidas",
+      "alias": [
+        "Sporade grande verde mango",
+        "sporade grande manzana verde",
+        "Sporade blanco grande",
+        "sporade blanco",
+        "sporade grande",
+        "Sporade grande uva",
+        "sporade uva grande",
+        "sporade uva"
+      ]
+    },
+    "2acdba30-a13d-4538-b5c6-c765e8a9790f": {
+      "nombre_oficial": "AGUA SCHWEPPES CON GAS - 500 ml - Refresco - Bebidas",
+      "alias": [
+        "Schweppes 1L agua con gas",
+        "schweppes agua con gas",
+        "agua schweppes con gas 500 ml",
+        "schweppes con gas",
+        "schweppes 500"
+      ]
+    },
+    "23a2fd46-9b73-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Powerade Mora Azul pequeña - 350 ml - Energético - Bebidas",
+      "alias": [
+        "pawer pequeño azul",
+        "pawer azul pequeño",
+        "powerade azul pequeño",
+        "powerade mora azul 350"
+      ]
+    },
+    "7da01d33-9b79-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Gatorade Maracuyá grande - 1 litro - Energético - Bebidas",
+      "alias": [
+        "Gatorade maracuya grande",
+        "gatorade maracuya 1l",
+        "gatorade amarillo grande",
+        "Gatorade Grande maracuya",
+        "gatorade grande maracuya"
+      ]
+    },
+    "4990056e-9b7f-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Red Bull Pitahaya - 250 ml - Energético - Bebidas",
+      "alias": [
+        "redbull verde",
+        "red bull verde",
+        "red bull pitahaya",
+        "redbull pitahaya",
+        "Redbull verde Sabor pitajaya",
+        "redbull pitajaya"
+      ]
+    },
+    "5eb09fbe-9b7f-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Agua Tesalia 6 Litros - 6 litro - Agua - Bebidas",
+      "alias": [
+        "tesalia 6 litros",
+        "tesalia 6l",
+        "agua tesalia 6 litros",
+        "botellon tesalia",
+        "Galon de Agua tesalia",
+        "galon tesalia",
+        "bidon tesalia"
+      ]
+    },
+    "7784c0b1-9bda-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Galleta amor de limón - 1 unidad - Galleta - Confitería",
+      "alias": [
+        "amor limon",
+        "galleta amor limon",
+        "amor de limon",
+        "Galleta amor limon",
+        "galleta amor de limon"
+      ]
+    },
+    "7784e487-9bda-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Galleta amor de naranja - 1 unidad - Galleta - Confitería",
+      "alias": [
+        "amor naranja",
+        "galleta amor naranja",
+        "amor de naranja",
+        "Galleta amor naranja",
+        "galleta amor de naranja"
+      ]
+    },
+    "5de4dd1d-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "AGUA SCHWEPPES CON GAS - 1.35L / 1L - Refresco - Bebidas",
+      "alias": [
+        "Schweppes 1 litro agua con gas",
+        "schweppes 1l",
+        "schweppes grande",
+        "schweppes 1.35"
+      ]
+    },
+    "5de4e45c-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Caja entera de Cigarrillos Carnival SANDIA - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "Entera carnival sandia",
+        "caja entera carnival sandia",
+        "carnival sandia entera"
+      ]
+    },
+    "5de4e649-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "SIXPACK CLUB - ENLATADA - pequeña 269 ml - Cerveza - Bebidas",
+      "alias": [
+        "Sixpak lata 269ml club",
+        "sixpack club 269",
+        "sixpack club pequeña"
+      ]
+    },
+    "5de4e80d-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Cerveza Imperial Toronja - 240 ml - Cerveza - Bebidas",
+      "alias": [
+        "Imperial de toronja de 240 ml",
+        "imperial toronja",
+        "imperial 240"
+      ]
+    },
+    "5de4fe43-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Funda Plástica Grande - 1 unidad - Desechables - Varios",
+      "alias": [
+        "Funda grande",
+        "funda grande",
+        "funda",
+        "Fundas",
+        "fundas",
+        "funda plastica"
+      ]
+    },
+    "5de50010-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Monster Mango Loco - 473 ml - Energético - Bebidas",
+      "alias": [
+        "Monster mango",
+        "monster mango loco",
+        "monster mango",
+        "Monster mango loco",
+        "monster loco"
+      ]
+    },
+    "5de50cdd-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Galleta Coronita - 1 unidad - Galleta - Confitería",
+      "alias": [
+        "Galleta coronita",
+        "galleta coronita",
+        "coronita galleta",
+        "Galletas coronita"
+      ]
+    },
+    "5de50ebd-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Sixpack Cerveza Coronita Botella 210 ml - Cerveza - Bebidas",
+      "alias": [
+        "Sixpak de coronita botella 269ml",
+        "sixpack coronita",
+        "sixpack coronita botella",
+        "Sixpack de coronita botella",
+        "coronita sixpack"
+      ]
+    },
+    "5de51007-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Fioravanti Mediana Fresa - 500 ml - Refresco - Bebidas",
+      "alias": [
+        "Fioravanti mediano",
+        "fioravanti 500ml",
+        "fio mediana"
+      ]
+    },
+    "5de51147-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Papas Finas Hierbas Grande - 130 gr - Papas - Snacks",
+      "alias": [
+        "Papas Finas Hierbas Grande",
+        "papas finas hierbas",
+        "papa finas hierbas"
+      ]
+    },
+    "e794afd4-a99f-11f1-8fce-ecf4bbcdf398": {
+      "nombre_oficial": "Hey FIT Soda Piña Colada (Summer Breeze) - 600 ml - Refresco - Bebidas",
+      "alias": [
+        "Hey fit",
+        "hey fit piña",
+        "hey fit piña colada",
+        "hey fit soda",
+        "summer breeze",
+        "piña coco hey fit",
+        "hey fit 600",
+        "HeyFIT Soda",
+        "Hey FIT Soda",
+        "heyfit",
+        "soda piña colada",
+        "Hey Fit",
+        "hey fit",
+        "Hey Fit Soda"
+      ]
+    },
+    "7b9ee17a-a9af-11f1-8fce-ecf4bbcdf398": {
+      "nombre_oficial": "Zhumir Grande Manzana Verde - 700 ml - Aguardiente - Bebidas",
+      "alias": [
+        "zhumir manzana",
+        "zhumir green apple",
+        "zhumir manzana verde",
+        "zhumir grande manzana",
+        "zhumir manzana verde green apple"
+      ]
+    },
+    "5de51f15-9bdc-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Botella vino anthony frambuesa - 750 ml - Vino - Bebidas",
+      "alias": [
+        "Vino Anthony botella Frambuesa",
+        "vino anthony frambuesa",
+        "anthony frambuesa botella",
+        "Vino Anthony botella",
+        "vino anthony botella",
+        "botella vino anthony",
+        "Vino Anthony de botella"
+      ]
+    },
+    "2b972230-24f6-4b1c-9077-6a7eebbca5ef": {
+      "nombre_oficial": "CocaCola Sprite - 1350 ml - Refresco - Bebidas",
+      "alias": [
+        "cola Spray grande",
+        "cola spray",
+        "sprite 1350",
+        "Cola Spray Grande",
+        "sprite grande"
+      ]
+    },
+    "967c163a-de55-4378-87f9-d2aa72b97d6c": {
+      "nombre_oficial": "Agogó Chicle Bola Sabor a Tutti Frutti - 1 unidad - Chicle - Confitería",
+      "alias": [
+        "barra chicle rojo",
+        "chicle agogo rojo",
+        "agogo tutti frutti",
+        "barra de chicle rojo",
+        "agogo rojo",
+        "Barra de chicle negro",
+        "barra de chicle negro",
+        "barra chicle negro",
+        "Barra chicle colores",
+        "barra chicle colores"
+      ]
+    },
+    "6c752c35-92fa-497e-8d84-2e88abcf3c10": {
+      "nombre_oficial": "CocaCola Negra Original - 1 litro - Refresco - Bebidas",
+      "alias": [
+        "coca cola litro",
+        "cocacola 1 litro",
+        "coca litro"
+      ]
+    },
+    "f0019b0d-3d35-4db7-a8a8-59c0a9fdc8ed": {
+      "nombre_oficial": "Cueros Grandes - 50 gr - Cueritos - Snacks",
+      "alias": [
+        "cueritos",
+        "cueros grandes",
+        "cueros",
+        "Cuerito",
+        "cuerito",
+        "cuero grande",
+        "Cuero",
+        "cuero",
+        "Cueros",
+        "cuento",
+        "cuero 50g",
+        "cuero 50gr",
+        "cueros 50g"
+      ]
+    },
+    "3dbbfe3e-84bf-4ec6-bf4b-f5771d2a275f": {
+      "nombre_oficial": "Chocolate en platito PLATILLO - 1 unidad - Chocolate - Confitería",
+      "alias": [
+        "chocolates te platillo",
+        "chocolate platillo",
+        "chocolates de platillo",
+        "platillo de chocolate",
+        "platillos de chocolate",
+        "platillo chocolate"
+      ]
+    },
+    "4010b5e1-bdd8-404a-803c-4df9ca764715": {
+      "nombre_oficial": "Galleta Mini Chips Ahoy - 1 unidad - Galleta - Confitería",
+      "alias": [
+        "choco chips mini",
+        "mini chips ahoy",
+        "chips ahoy mini",
+        "Mini chips",
+        "Galleta coronita",
+        "coronita galleta"
+      ]
+    },
+    "31ce96ac-b107-4789-897d-b3e724f158c0": {
+      "nombre_oficial": "Kataboom sabores surtidos - 1 unidad - Chupete - Confitería",
+      "alias": [
+        "Katabum natural",
+        "Katabum picante",
+        "katabum",
+        "kataboom",
+        "Katabum",
+        "Kataboom"
+      ]
+    },
+    "815bdbba-b045-4114-9cbc-8234d0285e8a": {
+      "nombre_oficial": "Gatorade Apple Manzana Verde Blanco ICE - 1 litro - Energético - Bebidas",
+      "alias": [
+        "Gatorade manzn verde",
+        "gatorade manzana verde 1l",
+        "Gatorade blanco grande",
+        "gatorade blanco 1L",
+        "gatorade blanco"
+      ]
+    },
+    "b308606c-7628-4efb-9b52-a1eb4639a229": {
+      "nombre_oficial": "Agua Cielo - 1.2 litro - Agua - Bebidas",
+      "alias": [
+        "Agua grande cielo",
+        "cielo grande 1.2",
+        "agua cielo 1.2"
+      ]
+    },
+    "93c1cf66-8885-422c-8439-80d698bdcb44": {
+      "nombre_oficial": "Media caja de cigarrillo Elephant - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "1/2 elefante",
+        "media elefante",
+        "media caja elephant",
+        "media de elefante"
+      ]
+    },
+    "2074276e-8de4-4b4b-9d09-0b2cba949d15": {
+      "nombre_oficial": "vasos - 1 unidad - Vasos - Varios",
+      "alias": [
+        "vasos",
+        "vaso"
+      ]
+    },
+    "284e9f7f-e3cd-4217-b073-48cbc8c1593d": {
+      "nombre_oficial": "Aguardiente gavilán de caña - 250 ml - Puro - Bebidas",
+      "alias": [
+        "Aguardiente pequeño Gavilán",
+        "aguardete pequeno gavilan",
+        "gavilan pequeno",
+        "gavilan 250",
+        "Aguardiente pequeño",
+        "aguardiente gavilan",
+        "gavilan pequeño",
+        "Aguardiente pequeño Ecualon",
+        "aguardiente ecualon",
+        "ecualon",
+        "Abocado pequeño Gavilan",
+        "abocado gavilan"
+      ]
+    },
+    "f7ca3b40-9634-4727-8586-d7f7631e6d07": {
+      "nombre_oficial": "Bebida energizante ultra amper negro - 1 unidad - Energético - Bebidas",
+      "alias": [
+        "Amper negro",
+        "amper negro",
+        "ultra amper negro"
+      ]
+    },
+    "9f1a917e-516d-4b27-b97d-6d27c307a236": {
+      "nombre_oficial": "Agua Cielo pequeña - 625 ml - Agua - Bebidas",
+      "alias": [
+        "Agua cielo pequeña",
+        "cielo pequena",
+        "cielo 625"
+      ]
+    },
+    "ecd2b4b3-891d-4d05-ab46-d339c1cb24f6": {
+      "nombre_oficial": "Kchitos naturales y picantes - 1 unidad - Habas - Snacks",
+      "alias": [
+        "Kachito natural",
+        "kchitos naturales",
+        "kachitos",
+        "kchito natural",
+        "kachitos picantes",
+        "kachito"
+      ]
+    },
+    "f3fc1fbd-5e94-4807-942a-9385eebb7cd1": {
+      "nombre_oficial": "Caramelo LECHE MIEL - 1 unidad - Caramelo - Confitería",
+      "alias": [
+        "leche miel",
+        "lechemiel",
+        "caramelo leche miel"
+      ]
+    },
+    "2f8bd584-d273-4993-af61-2959b58fceac": {
+      "nombre_oficial": "Panchitos - 1 unidad - Subcategoría por defecto - Snacks",
+      "alias": [
+        "kachito ponchito",
+        "panchitos",
+        "ponchitos",
+        "ponchito",
+        "Ponchito",
+        "panchito",
+        "Panchito rojo",
+        "Panchito picante",
+        "panchitos picantes",
+        "panchito picante"
+      ]
+    },
+    "bd833a38-3495-4750-a120-e07f06c4c1d6": {
+      "nombre_oficial": "Pilsener Enlatada Individual PEQUEÑA  - 269 cm3 - Cerveza - Bebidas",
+      "alias": [
+        "Pilsener en lata 269ml",
+        "pilsener lata pequena",
+        "pilsener 269",
+        "pilsener 269 ml",
+        "pilsener lata 269",
+        "pilsener pequeña lata"
+      ]
+    },
+    "98a2de0e-7158-4483-aa2a-2c1f0010862a": {
+      "nombre_oficial": "Habas naturales y picantes - 1 unidad - Habas - Snacks",
+      "alias": [
+        "habas picante",
+        "habas picantes",
+        "habas",
+        "habas naturales",
+        "tarrinas",
+        "tarrina",
+        "habas tarrina",
+        "Haba picante"
+      ]
+    },
+    "5717bb1e-bba7-4676-ad78-13af85791160": {
+      "nombre_oficial": "Media de Marlboro Rojo - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "1/2 Malboro rojo",
+        "media marlboro rojo",
+        "1/2 marlboro rojo",
+        "1/2 Marlboro rojo",
+        "media de marlboro"
+      ]
+    },
+    "b33c4714-8cc3-4dc7-a229-1899635d87e1": {
+      "nombre_oficial": "220V Storm pequeño normal manzana verde y varios - 330 ml - Energético - Bebidas",
+      "alias": [
+        "2.200 pequeño",
+        "220 pequeño",
+        "220v pequeno",
+        "220V pequeño",
+        "220 v pequeño",
+        "220v 300ml",
+        "220v pequeño",
+        "220V pequenio"
+      ]
+    },
+    "0aed5216-50b5-4d10-bbc9-5b299cdb4ee8": {
+      "nombre_oficial": "Media caja de Cigarrillos Carnival SANDIA - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "1/2 carnival sandia",
+        "media carnival sandia"
+      ]
+    },
+    "ed723da7-3afb-4cd6-95dd-7a52a1558c45": {
+      "nombre_oficial": "Cigarrillo Carnival Doble Capsula MANGO - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "carnival mango",
+        "carnival doble capsula mango"
+      ]
+    },
+    "f3238c3a-79ee-425c-bd61-01a1ecc61d76": {
+      "nombre_oficial": "HUEVITO CHOCOLATE - 1 unidad - Chocolate - Confitería",
+      "alias": [
+        "huevito de chocolate",
+        "huevitos de chocolate",
+        "huevito chocolate",
+        "huevo chocolate",
+        "Huevito de chocolate"
+      ]
+    },
+    "db1a5b06-33dc-4d9c-952a-7cf82732b4e4": {
+      "nombre_oficial": "RON 100 FUEGOS & COLA ENLATADA - 330 ml - Ron - Bebidas",
+      "alias": [
+        "lata de Ron Cien Fuegos",
+        "ron 100 fuegos lata",
+        "cien fuegos lata",
+        "Ron cien fuegos lata",
+        "cienfuegos lata",
+        "100 fuegos lata",
+        "Ron Cien Fuegos Mojitos",
+        "ron cien fuegos mojitos",
+        "100 fuegos mojito",
+        "mojitos 100 fuegos",
+        "Ron cienFuegos mojito",
+        "ron cienfuegos mojito",
+        "ron cienfuegos"
+      ]
+    },
+    "1573adb5-110a-491d-ba7e-812d55fac300": {
+      "nombre_oficial": "CLUB ENLATADA Individual Pequeñas - 269 cm3 - Cerveza - Bebidas",
+      "alias": [
+        "Sitpak lata 269ml club",
+        "sixpack club 269",
+        "club lata 269",
+        "club en lata 269ml",
+        "club 269 lata"
+      ]
+    },
+    "61a25982-6e5b-41e3-a7e0-27a4d394e1a6": {
+      "nombre_oficial": "Sixpack Heineken Enlatada - 269 ml - Cerveza - Bebidas",
+      "alias": [
+        "Sixpak de Heineken 269ml",
+        "sixpack heineken 269"
+      ]
+    },
+    "7b78e093-184b-412c-8bc4-eb847c52aa83": {
+      "nombre_oficial": "Fuze Tea - 550 ml - Té - Bebidas",
+      "alias": [
+        "Fuze tea mediano",
+        "fuze tea 550",
+        "Fuze pequeño",
+        "fuze pequeño",
+        "fuze te pequeño"
+      ]
+    },
+    "59f87d08-521e-4a55-9a02-540150c860cb": {
+      "nombre_oficial": "vive 100 PEQUEÑO Original, borojo, mango - 300 ml - Energético - Bebidas",
+      "alias": [
+        "Vive 100 verde pequeño",
+        "vive 100 pequeno"
+      ]
+    },
+    "88113b22-1a0e-413f-b322-d8a00d3d1708": {
+      "nombre_oficial": "Manicho - 25 gr - Chocolate - Confitería",
+      "alias": [
+        "Manichos",
+        "manicho",
+        "chocolate manicho",
+        "manichos",
+        "Manicho"
+      ]
+    },
+    "cd5e0fa1-c778-4a2d-9b5b-aa05ae8501ee": {
+      "nombre_oficial": "Zhumir Grande Naranjilla - 700 cm3 - Licor - Bebidas",
+      "alias": [
+        "Zhumir grande naranjilla",
+        "zhumir naranjilla grande",
+        "Zhumir Grande naranjilla",
+        "zhumir naranjilla",
+        "naranjilla grande"
+      ]
+    },
+    "636c584d-5846-41cd-9a80-af8e8b5a1ed7": {
+      "nombre_oficial": "Cubata Pina Berries - 1500 ml - Coctel de Vodka - Bebidas",
+      "alias": [
+        "cubata Piña",
+        "cubata pina",
+        "cubata pina berries",
+        "cubata roja",
+        "cubata berry",
+        "cubata roja 1.5",
+        "Cubata roja",
+        "Cubata Pina Berries"
+      ]
+    },
+    "270cbbef-89ff-4d9c-be08-7cc72260b5d8": {
+      "nombre_oficial": "Cubata Mora Azul - 1500 ml - Coctel de Vodka - Bebidas",
+      "alias": [
+        "cubata mora azul",
+        "cubata azul",
+        "cubata mora",
+        "cubata morazul",
+        "cubata azul 1.5",
+        "cubata mora 1.5"
+      ]
+    },
+    "e3fe6166-ac0c-4853-96a5-1b75fd6fb30b": {
+      "nombre_oficial": "Zhumir Tapa Amarilla Aguardiente - 700 cm3 - Aguardiente - Bebidas",
+      "alias": [
+        "Zhumir Aguardiente grande tapa amarilla",
+        "zhumir tapa amarilla",
+        "zhumir aguardiente"
+      ]
+    },
+    "7aececcf-74ea-4354-8608-85abf81fb391": {
+      "nombre_oficial": "Papas Picantes Grande - 130 gr - Papas - Snacks",
+      "alias": [
+        "Papas picantes",
+        "papa picante",
+        "Papa picante",
+        "papas picantes"
+      ]
+    },
+    "5f0d2d49-1243-4574-8538-792479f1d02a": {
+      "nombre_oficial": "7 up - Seven up grande - 1 litro - Refresco - Bebidas",
+      "alias": [
+        "cola Seven",
+        "seven up",
+        "7up",
+        "Seven up",
+        "seven",
+        "seven grande",
+        "Seven",
+        "seven up grande"
+      ]
+    },
+    "d1080262-16cf-4081-ad9f-83c92d90ae29": {
+      "nombre_oficial": "Cerveza Amstel Stela - 335 ml - Cerveza - Bebidas",
+      "alias": [
+        "cerveza Amstel",
+        "amstel",
+        "amstel stela",
+        "Amstel . lata 269 ml",
+        "amstel lata 269",
+        "amstel 269"
+      ]
+    },
+    "0d8df28f-be7a-48e8-ae07-725c0be45a9f": {
+      "nombre_oficial": "Botella vino anthony fresa - 750 ml - Vino - Bebidas",
+      "alias": [
+        "Vino Anthony de botella Frambuesa",
+        "anthony frambuesa botella",
+        "Vino Anthony en botella Frambuesa",
+        "anthony botella frambuesa",
+        "anthony frambuesa"
+      ]
+    },
+    "5d1dfe2a-c9b1-421e-b7b0-8cf19a29e680": {
+      "nombre_oficial": "Botella vino anthony mora - 750 ml - Vino - Bebidas",
+      "alias": [
+        "Vino Anthony de botella mora",
+        "anthony mora botella",
+        "vino anthony botella mora",
+        "vino anthony mora botella",
+        "vino anthony botella"
+      ]
+    },
+    "ee10c2cc-ec65-4797-b194-802af47826ea": {
+      "nombre_oficial": "Galleta Oreo Vainilla Grande - 1 unidad - Galleta - Confitería",
+      "alias": [
+        "Galleta oreo",
+        "oreo grande",
+        "oreo",
+        "oreo de vainilla",
+        "oreo vainilla grande",
+        "galleta oreo grande",
+        "galleta oreo"
+      ]
+    },
+    "6926c10c-7f38-46dc-89c7-cf4197eca8e8": {
+      "nombre_oficial": "CARAMELO JAAZZ - 1 unidad - Caramelo - Confitería",
+      "alias": [
+        "Jaazz",
+        "jaazz",
+        "caramelo jaazz",
+        "Juazz",
+        "Duari",
+        "jaaz",
+        "juazz",
+        "5 juazz",
+        "juaz"
+      ]
+    },
+    "654c3db4-1acb-41b6-a626-da8d4078a3f3": {
+      "nombre_oficial": "Chupete Plop picante hot - 1 unidad - Chupete - Confitería",
+      "alias": [
+        "chupete picante",
+        "plop picante",
+        "chupetes picantes",
+        "chupete plop picante"
+      ]
+    },
+    "0d529a7f-fe82-4e84-b1c9-7bf99966fbf4": {
+      "nombre_oficial": "Plop Chupete Neon Led - 1 unidad - Chupete - Confitería",
+      "alias": [
+        "chupetes led",
+        "chupete led",
+        "plop neon led",
+        "Chupetes led",
+        "Chupete led",
+        "chupete plop glow",
+        "plop glow",
+        "chupete plop led"
+      ]
+    },
+    "40e95b4f-69e7-4d9a-8a55-cc13d9941191": {
+      "nombre_oficial": "Heineken Enlatada - 269 ml - Cerveza - Bebidas",
+      "alias": [
+        "Heineke lata 269ml",
+        "heineken 269 lata",
+        "heineken enlatada 269",
+        "Heineken - lata 269 ml",
+        "heineken lata 269",
+        "heineken 269"
+      ]
+    },
+    "9053d302-712d-4f30-b5e6-34bc033b7832": {
+      "nombre_oficial": "220V Storm - 600 ml - Energético - Bebidas",
+      "alias": [
+        "220V grande",
+        "220v storm grande",
+        "220 grande",
+        "220v grande",
+        "220V Grande"
+      ]
+    },
+    "e0269029-78ae-4892-9c0e-c0ddf9cc814a": {
+      "nombre_oficial": "DORITOS MORADO PICANTE - 1 unidad - Snacks",
+      "alias": [
+        "dorito picante",
+        "doritos morados",
+        "doritos picante"
+      ]
+    },
+    "f02773c2-9d47-4c3a-b4cf-d56af937cc02": {
+      "nombre_oficial": "Chocolate Galak - 1 unidad - Chocolate - Confitería",
+      "alias": [
+        "Galux",
+        "galak",
+        "chocolate galak",
+        "Galak"
+      ]
+    },
+    "10a4a8a4-e966-4b75-a55c-a5b0fb967af5": {
+      "nombre_oficial": "Caja entera cigarrillo Elephant - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "Entera de elefante",
+        "caja entera elefante",
+        "elefante entera",
+        "entera elefante",
+        "caja elefante",
+        "entera de elefante",
+        "caja entera elephant"
+      ]
+    },
+    "c6e50835-7205-4e42-9ca8-107d30937830": {
+      "nombre_oficial": "Vino Gato Negro Cabernet Sauvignon - 750 ml - Vino - Bebidas",
+      "alias": [
+        "Vino Gato negro cabernet",
+        "gato negro cabernet",
+        "gato negro",
+        "Vinos Gato negro cabernet"
+      ]
+    },
+    "cce3f382-472b-4e74-942a-dcb84edae513": {
+      "nombre_oficial": "Ron Abuelo Añejo - 750 ml - Ron - Bebidas",
+      "alias": [
+        "Ron Abuela",
+        "ron abuelo",
+        "abuelo"
+      ]
+    },
+    "43d4a741-0a06-4e64-8257-06bdd325b2c7": {
+      "nombre_oficial": "Whisky Johnnie Walker Red Label - 750 ml - Whisky - Bebidas",
+      "alias": [
+        "Johnnie Rojo",
+        "johnnie walker rojo",
+        "red label",
+        "Jhony Rojo",
+        "jhony rojo",
+        "whisky jhony rojo"
+      ]
+    },
+    "e772d926-8fed-49b0-863b-71db16af7a51": {
+      "nombre_oficial": "Agua Guitig grande - 1.5 litro - Agua - Bebidas",
+      "alias": [
+        "Güitig Grande",
+        "guitig grande",
+        "guitig 1.5"
+      ]
+    },
+    "bf76818f-0572-4ed5-9a3c-2811dcd63d0c": {
+      "nombre_oficial": "Aguardiente Antioqueño Tapa Azul - 750 ml - Aguardiente - Bebidas",
+      "alias": [
+        "Antioqueño de 750ml",
+        "antioqueño 750",
+        "antioqueño tapa azul"
+      ]
+    },
+    "1bf5a9a3-a816-4aec-bd62-3340bbe07485": {
+      "nombre_oficial": "CHOCOLATE DE LICOR Pajaro Azul - 1 unidad - Chocolate - Confitería",
+      "alias": [
+        "chocolate pajaro azul",
+        "pajaro azul chocolate"
+      ]
+    },
+    "a598f538-200a-4ee2-b22a-e60f4fff55b7": {
+      "nombre_oficial": "Chocolate Golpe - 1 unidad - Chocolate - Confitería",
+      "alias": [
+        "golpe",
+        "galleta golpe",
+        "chocolate golpe",
+        "Golpe"
+      ]
+    },
+    "e88ad994-9528-4667-960e-dc9f98eb798b": {
+      "nombre_oficial": "Chocolate en platito PLATILLO (2 unidades) - 1 unidad - Chocolate - Confitería",
+      "alias": [
+        "platillo chocolate",
+        "platillo",
+        "chocolate en platito"
+      ]
+    },
+    "4c46af8f-0bf7-4799-85d5-9c063089ee07": {
+      "nombre_oficial": "Flashlyte hidratante - 625 ml - Energético - Bebidas",
+      "alias": [
+        "Flashlyte",
+        "flashlyte",
+        "flashlyte hidratante"
+      ]
+    },
+    "b1def133-265d-4c09-aa4b-f8a601bfc9d2": {
+      "nombre_oficial": "CLUB ENLATADA individual grande - 473 ml - Cerveza - Bebidas",
+      "alias": [
+        "club enlatada 473 ml",
+        "club lata 473",
+        "club 473"
+      ]
+    },
+    "39252b40-532f-43b6-b625-9268893cb5cc": {
+      "nombre_oficial": "Powerade Manzana - GRANDE - 1 litro - Energético - Bebidas",
+      "alias": [
+        "powerade grande manzana",
+        "powerade manzana grande"
+      ]
+    },
+    "a911f79b-d13b-4b9d-8942-67810301cad6": {
+      "nombre_oficial": "CocaCola Negra pequeña - 300 ml - Refresco - Bebidas",
+      "alias": [
+        "coca cola flaca",
+        "cocacola 300",
+        "coca flaca",
+        "coca cola 300 ml",
+        "coca cola 300"
+      ]
+    },
+    "ed74d683-c246-483d-bf71-f3aaab3a8eca": {
+      "nombre_oficial": "Marlboro Blanco Gold - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "Marlboro blanco",
+        "marlboro gold",
+        "marlboro blanco gold"
+      ]
+    },
+    "6a282757-4a49-4d58-9c6a-884ad6635976": {
+      "nombre_oficial": "CocaCola Negra Original - 3 litro - Refresco - Bebidas",
+      "alias": [
+        "coca cola 3 litros",
+        "coca cola 3l",
+        "cocacola 3 litros",
+        "coca cola 3L",
+        "coca 3 litros"
+      ]
+    },
+    "fcb78294-1f99-4f81-8d98-76324e6c7641": {
+      "nombre_oficial": "Galleta SALTICAS - 1 unidad - Galleta - Confitería",
+      "alias": [
+        "Saltica",
+        "salticas",
+        "galleta saltica",
+        "Galleta Saltica",
+        "galleta salticas",
+        "saltica",
+        "Galleta saltica",
+        "galletas salticas",
+        "Salticas"
+      ]
+    },
+    "fcab958c-eef1-45e9-b9aa-c9a1e3b9d5c9": {
+      "nombre_oficial": "Cerveza Stella Artois - 330 ml - Cerveza - Bebidas",
+      "alias": [
+        "Stella",
+        "cerveza stella",
+        "stella artois",
+        "Estellas",
+        "estellas",
+        "Estella",
+        "estella",
+        "cerveza stella artois"
+      ]
+    },
+    "6e0d3650-b6c7-4ef6-b6fa-58b21e7bb7e7": {
+      "nombre_oficial": "Chifles de Sal - 200 gr - Chifles - Snacks",
+      "alias": [
+        "Chifle de sal",
+        "chifles de sal",
+        "chifle sal",
+        "chifle de sal",
+        "chifles sal"
+      ]
+    },
+    "a8bb9eac-d77d-4551-9c30-72d74957339c": {
+      "nombre_oficial": "Agua dasani grande de galón - 6.5 litro - Agua - Bebidas",
+      "alias": [
+        "Botellon Grande agua dasani",
+        "botellon dasani",
+        "dasani galon",
+        "botellon de Agua Grande dasani",
+        "agua dasani grande",
+        "galon dasani",
+        "Botellón de agua dasani",
+        "botellon de agua dasani"
+      ]
+    },
+    "10179242-7202-414f-b6cd-c8f9edb07921": {
+      "nombre_oficial": "Quintuple grande sabor a piña / uva - 1 litro - Refresco - Bebidas",
+      "alias": [
+        "quintuple uva",
+        "quintuple grande uva",
+        "quintuple piña uva",
+        "Chointuple piña",
+        "chointuple",
+        "quintuple piña",
+        "Quintuple piña",
+        "quintuple grande piña"
+      ]
+    },
+    "cdce0180-4f61-4372-9b93-dfedd2563b37": {
+      "nombre_oficial": "Saviloe - 500 - Refresco - Bebidas",
+      "alias": [
+        "Sabiloe",
+        "saviloe",
+        "sabiloe 500",
+        "sabiloe",
+        "bebida de sabila",
+        "sabila"
+      ]
+    },
+    "cdf8d610-e08b-4ab3-a2ed-cde2049232cf": {
+      "nombre_oficial": "Chocolate en moneda - 1 unidad - Chocolate - Confitería",
+      "alias": [
+        "monedas de chocolate",
+        "moneda de chocolate",
+        "chocolate en moneda",
+        "chocolate moneda"
+      ]
+    },
+    "92cbbb79-e6df-4c0a-ace7-f29374d778ac": {
+      "nombre_oficial": "MUNDIAL - CLUB ENLATADA individual mediana - 355 ml - Cerveza - Bebidas",
+      "alias": [
+        "sixpak de club lata 355ml",
+        "sixpack club 355",
+        "sixpack club promocion mundial",
+        "sixpack de club lata 355 ml",
+        "club mundial lata",
+        "club lata 355 mundial"
+      ]
+    },
+    "ff407f74-1bad-4f67-824f-0e9ea7a9fbb1": {
+      "nombre_oficial": "Jager Meister - 700 - Licor de Hierbas - Bebidas",
+      "alias": [
+        "JÄGER 750ml",
+        "jager 750",
+        "jagermeister",
+        "jager",
+        "Jagger",
+        "jagger"
+      ]
+    },
+    "85ad60e5-ade5-45c0-a7c0-c53719c404c7": {
+      "nombre_oficial": "Zhumir Grande Seco - 750 cm3 - Licor - Bebidas",
+      "alias": [
+        "Zhumir Grande Seco",
+        "zhumir seco",
+        "seco grande",
+        "Simon",
+        "simon"
+      ]
+    },
+    "2b1a15ce-9315-40aa-8f43-d0e652c8a09a": {
+      "nombre_oficial": "Whisky Old Times Apple Rush Manzana Verde - 750 ml - Whisky - Bebidas",
+      "alias": [
+        "OLD TIMES MANZANA",
+        "old times manzana",
+        "old times verde",
+        "OLD TIMES verde",
+        "Old times verde",
+        "old times manzana verde"
+      ]
+    },
+    "8bc8bc12-7271-4610-80c1-7cc04bf7cbc3": {
+      "nombre_oficial": "Vino Gato Negro Cabernet Merlot - 750 ml - Vino - Bebidas",
+      "alias": [
+        "Vino Gatonigro Merlot",
+        "gato negro merlot",
+        "gato negro cabernet merlot"
+      ]
+    },
+    "cd7309c4-876f-417d-b793-643f5f7cc436": {
+      "nombre_oficial": "Detodito natural / picante - 100 gr - Snacks",
+      "alias": [
+        "Detodito",
+        "de todito",
+        "detodito natural"
+      ]
+    },
+    "6b5ee173-b246-42be-8861-03dccaee5ca2": {
+      "nombre_oficial": "Whisky Buchanans - 750 - Whisky - Bebidas",
+      "alias": [
+        "Bucanas",
+        "buchanans",
+        "buchanan"
+      ]
+    },
+    "609f0923-0eb2-4727-bc91-df80de4b708e": {
+      "nombre_oficial": "SIXPACK PILSENER - ENLATADA - pequeña - 355 - Cerveza - Bebidas",
+      "alias": [
+        "Sixpak de pilsener 355ml",
+        "sixpack pilsener 355",
+        "sixpack pilsener lata"
+      ]
+    },
+    "7ffa0c4d-19cd-4a51-badb-45daeff900f9": {
+      "nombre_oficial": "Cerveza ENLATADA Corona Extra grande - 473 ml - Cerveza - Bebidas",
+      "alias": [
+        "corona en lata 473ml",
+        "corona lata grande",
+        "corona 473",
+        "corona lata 473 ml"
+      ]
+    },
+    "99afd474-85c6-4698-a74d-ef5a10bf8116": {
+      "nombre_oficial": "Cerveza Pilsener con botella - 1 litro - Cerveza - Bebidas",
+      "alias": [
+        "pilsener con botella",
+        "pilsener c/b",
+        "pilsener grande con botella",
+        "1 pilsener con botella",
+        "Pilsen. grande con botella",
+        "pilsen grande con botella"
+      ]
+    },
+    "808b7e06-2357-403f-b0a0-298fddab117b": {
+      "nombre_oficial": "Cerveza Pilsener sin botella - 1 litro - Cerveza - Bebidas",
+      "alias": [
+        "pilsener sin botella",
+        "pilsener s/b",
+        "pilsener grande sin botella",
+        "pilsener grande",
+        "pilsener"
+      ]
+    },
+    "068b3cc0-829f-4fe7-bb5c-1f25f1ee6af2": {
+      "nombre_oficial": "SENS TE LIMON - 1 unidad - Té - Bebidas",
+      "alias": [
+        "Sens tea",
+        "sens te",
+        "sens tea limon",
+        "sens tea",
+        "sens te limon",
+        "te sens"
+      ]
+    },
+    "eb32f677-1e25-4805-9074-7d652d1e89fb": {
+      "nombre_oficial": "PILSENER ENLATADA individual  pequeña - 355 ml - Cerveza - Bebidas",
+      "alias": [
+        "Pilsener lata 355 ml",
+        "pilsener lata 355",
+        "pilsener enlatada 355",
+        "pilsener en lata de 269 ml",
+        "pilsener lata 269ml",
+        "pilsener 269ml"
+      ]
+    },
+    "3f31a925-35b6-4b48-8e9e-947136776231": {
+      "nombre_oficial": "Switch Gomitas Jellys Botella con 20 unidades - 20 - Gomitas - Snacks",
+      "alias": [
+        "Switch de gelatina",
+        "switch gelatina",
+        "gelatina switch",
+        "Gelatinas de switch",
+        "gelatinas de switch",
+        "gelatina de switch"
+      ]
+    },
+    "3abe1e8c-4e2c-4548-a444-409abd0dc342": {
+      "nombre_oficial": "Chupete Plop - 1 unidad - Chupete - Confitería",
+      "alias": [
+        "chupetes plop rojo",
+        "chupete plop rojo",
+        "plop rojo",
+        "chupetes plop",
+        "Chupete plop rojo"
+      ]
+    },
+    "5d80567f-91c9-4b3c-a9e1-27089edc4adb": {
+      "nombre_oficial": "Chupete Bombom bu - 1 unidad - Chupete - Confitería",
+      "alias": [
+        "chupetes plop chocolate",
+        "chupete plop chocolate"
+      ]
+    },
+    "4d27da82-1792-4b64-8788-4d15e362aa54": {
+      "nombre_oficial": "DORITOS VERDES LIMON - 62 gr - Doritos - Snacks",
+      "alias": [
+        "Dorito dinamita",
+        "Dorito Verde Limon",
+        "doritos verdes",
+        "Dorito Verde",
+        "dorito verde",
+        "doritos verdes limon",
+        "dorito verde limon",
+        "Dorito verde",
+        "doritos verde"
+      ]
+    },
+    "404756ac-869d-4d28-aba2-2fc2a5ecf807": {
+      "nombre_oficial": "Pepsi pequeña - 300 - Refresco - Bebidas",
+      "alias": [
+        "Pepsi de 300ml",
+        "pepsi 300",
+        "pepsi personal"
+      ]
+    },
+    "05664046-851d-4bab-875d-4b8f35f0aefc": {
+      "nombre_oficial": "Caja entera carnival Doble Capsula SANDIA - 1 - Cigarrillo - Confitería",
+      "alias": [
+        "Entera de carnival Sandia",
+        "entera carnival sandia",
+        "caja carnival sandia",
+        "Cnte de carnival sandia",
+        "Cnte de carnival sandio",
+        "Ente de carnival sandio",
+        "cnte carnival sandia"
+      ]
+    },
+    "09c0dce3-3fd9-4636-967d-a0c38abba026": {
+      "nombre_oficial": "Bebida energizante amper azul - 1 - Energético - Bebidas",
+      "alias": [
+        "Amper azul",
+        "amper",
+        "amper energizante",
+        "amper azul"
+      ]
+    },
+    "89347bec-01fd-40fc-88b1-a3f3fde517e2": {
+      "nombre_oficial": "Caramelo Halls en barra negro, rojo, azul, amarillo - 1 - Caramelo - Confitería",
+      "alias": [
+        "Barra de Halls de sabores",
+        "barra halls",
+        "halls en barra",
+        "Barra de Halls roja",
+        "barra de halls",
+        "halls barra",
+        "Barra de Halls rojo",
+        "barra halls rojo"
+      ]
+    },
+    "d3e55504-a66e-4dc7-adfe-4a9783f9022e": {
+      "nombre_oficial": "Mani cris clasico 50g - 50 - Maní - Snacks",
+      "alias": [
+        "Mani criss",
+        "mani cris",
+        "manicris",
+        "Manicriss",
+        "manicriss",
+        "mani criss"
+      ]
+    },
+    "6737168b-6e76-43e1-876b-40b455022c02": {
+      "nombre_oficial": "CERVEZA BUDWEISER ENLATADA - 269 - Cerveza - Bebidas",
+      "alias": [
+        "Cerveza Budweiser 265 ml",
+        "cerveza budweiser",
+        "budweiser lata",
+        "Budwies",
+        "budweiser",
+        "budwieser lata",
+        "cerveza budwies",
+        "budweiser enlatada"
+      ]
+    },
+    "25894329-1047-4fb1-8516-427c7717094c": {
+      "nombre_oficial": "Tesalia mediana - 1 - Agua - Bebidas",
+      "alias": [
+        "Agua Grande Tesalia",
+        "tesalia grande",
+        "agua tesalia"
+      ]
+    },
+    "337a6d70-f08b-45e4-9a7f-93210777b6ea": {
+      "nombre_oficial": "Vino Cavic - 750 ml - Vino - Bebidas",
+      "alias": [
+        "Vino cavic",
+        "cavic",
+        "vino cavic 750",
+        "Vino Cavi",
+        "vino cavi",
+        "vino cavic",
+        "Vino cavi",
+        "cavi",
+        "Cavi"
+      ]
+    },
+    "b0a44199-ab09-487c-b888-6144507a7b4e": {
+      "nombre_oficial": "Aguardiente gavilán de caña grande - 750 - Licor - Bebidas",
+      "alias": [
+        "Aguardiente Gavilan grande",
+        "gavilan grande",
+        "aguardiente gavilan grande",
+        "Aguardiente grande Gavilan",
+        "gavilán grande"
+      ]
+    },
+    "defd9152-6716-42a7-920b-756c68575361": {
+      "nombre_oficial": "Cerveza Lager 593 enlatada - 1 - Cerveza - Bebidas",
+      "alias": [
+        "cerveza lager 593 ml enlatada",
+        "cerveza lager 593",
+        "lager 593"
+      ]
+    },
+    "8f669881-ab19-434f-aa44-f927dcc89362": {
+      "nombre_oficial": "Coronita extra pequeña - 210 - Cerveza - Bebidas",
+      "alias": [
+        "coronas",
+        "coronita",
+        "coronitas",
+        "coronita pequeña",
+        "coronita de botella"
+      ]
+    },
+    "3fa25f96-c3c4-40cb-9fcc-af4a43fea3df": {
+      "nombre_oficial": "Jugo Cifrut - 1 - Jugo - Bebidas",
+      "alias": [
+        "cifrut de litro",
+        "cifrut litro",
+        "cifrut",
+        "cifrut pequeño",
+        "cifrut 60",
+        "Cifrut",
+        "jugo cifrut",
+        "Cifrut de naranjilla",
+        "cifrut de naranjilla",
+        "Cifrut naranja",
+        "cifrut naranja"
+      ]
+    },
+    "4f155445-ffc8-4fb7-823f-4b47180ecb48": {
+      "nombre_oficial": "Quipito - 1 - Confitería - Confitería",
+      "alias": [
+        "Quipito",
+        "quipito",
+        "quipitos",
+        "quipito 5",
+        "2 quipitos"
+      ]
+    },
+    "1994b553-3522-420d-9846-671aab789f03": {
+      "nombre_oficial": "Marlboro Rojo - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "Malboro rojo",
+        "marlboro rojo",
+        "marlboro red"
+      ]
+    },
+    "95dc4eed-cd12-4387-9195-bb3370b36824": {
+      "nombre_oficial": "Entera de Lark - 1 - Cigarrillo - Confitería",
+      "alias": [
+        "Entera de lark",
+        "caja entera de lark",
+        "entera lark",
+        "entera de lark",
+        "caja entera lark"
+      ]
+    },
+    "947b4601-a593-48e6-922c-522f4398c5c9": {
+      "nombre_oficial": "CERVEZA HEINEKEN ENLATADA GRANDE - 473 - Cerveza - Bebidas",
+      "alias": [
+        "Heineken lata 473 ml",
+        "heineken lata grande",
+        "heineken 473"
+      ]
+    },
+    "b5921ea4-ebc1-45e3-96a8-ab23e2b4a62d": {
+      "nombre_oficial": "Cerveza Club enlatada PLATINUM PLATINO - 355 - Cerveza - Bebidas",
+      "alias": [
+        "club en lata 355 ml Platino",
+        "club platino lata",
+        "club platinum"
+      ]
+    },
+    "64b31d44-6f89-4dc2-96a7-9e27e8f34015": {
+      "nombre_oficial": "Zhumir Grande Pink Rosado - 700 - Licor - Bebidas",
+      "alias": [
+        "Zhumir grande pink",
+        "zhumir pink",
+        "zhumir rosado grande",
+        "Zhumir Grande Pink",
+        "zhumir grande pink"
+      ]
+    },
+    "4f804a06-f26b-4d72-934b-1ea6a8a29920": {
+      "nombre_oficial": "Zhumir Grande Tamarindo - 700 - Licor - Bebidas",
+      "alias": [
+        "zhumir tamarindo grande",
+        "Zhumir Grande tamarindo",
+        "zhumir tamarindo"
+      ]
+    },
+    "975340be-8e79-42d3-97f4-0fd855c2bc8c": {
+      "nombre_oficial": "Cerveza Modelo Especial botella pequeña - 355 - Cerveza - Bebidas",
+      "alias": [
+        "2 Modelos",
+        "modelo",
+        "cerveza modelo",
+        "modelo pequeña",
+        "Modelo"
+      ]
+    },
+    "e786c8b8-d14e-4ed5-a326-fbbdce28fb4e": {
+      "nombre_oficial": "CORONA CERO PEQUEÑA - 330 - Cerveza - Bebidas",
+      "alias": [
+        "corona cero",
+        "corona cero pequeña",
+        "corona sin alcohol",
+        "corona botella cero",
+        "Corona cero",
+        "corona cero pequena",
+        "corona zero",
+        "corona cero en botella 330ml",
+        "corona cero botella"
+      ]
+    },
+    "3d62d4bb-2c3b-4bba-b58b-5b3081d46d00": {
+      "nombre_oficial": "Switch Normal Pistacho Lima / Rose - 1.4L - Licor - Bebidas",
+      "alias": [
+        "Switch mediana pistacho",
+        "switch pistacho",
+        "switch pistacho lima",
+        "switch pistacho rose",
+        "switch rose",
+        "switch pistacho lima / rose"
+      ]
+    },
+    "ae361e47-3205-48df-a4b2-0546acb5656e": {
+      "nombre_oficial": "Powerade Tropical Rojo - GRANDE - 1 - Hidratante - Bebidas",
+      "alias": [
+        "Power grande rojo",
+        "power rojo grande",
+        "powerade rojo grande",
+        "powerade grande rojo"
+      ]
+    },
+    "d0f274a7-e3cb-4435-8cad-4510d138c0e2": {
+      "nombre_oficial": "Piña colada summers love - 750 - Licor - Bebidas",
+      "alias": [
+        "piña colada",
+        "pina colada",
+        "piñas colada",
+        "summers love"
+      ]
+    },
+    "b8fadb49-9147-475b-bdb0-f0c5141da681": {
+      "nombre_oficial": "Whisky Black Owl - 750 - Wisky - Bebidas",
+      "alias": [
+        "BLACK OWL",
+        "black owl",
+        "whisky black owl"
+      ]
+    },
+    "2c8ad598-2ee4-46c5-ad50-2e52a43e5a97": {
+      "nombre_oficial": "Whisky Old Times Rojo - 750 - Wisky - Bebidas",
+      "alias": [
+        "OLD TIMES Rojo",
+        "old times rojo",
+        "whisky old times rojo"
+      ]
+    },
+    "625f931e-99ad-4082-81b9-c7661e73ea31": {
+      "nombre_oficial": "Club no retornable personal pequeña - 330 - Cerveza - Bebidas",
+      "alias": [
+        "club en botella de 330ml desechable",
+        "club 330 no retornable",
+        "club desechable pequeña",
+        "Sixpak de club botella",
+        "sixpack club botella",
+        "sixpak club botella"
+      ]
+    },
+    "9fe121b8-4fbb-461c-9aac-3600e532a5a1": {
+      "nombre_oficial": "Zhumir Pequeño Seco - 375 cm3 - Licor - Bebidas",
+      "alias": [
+        "Zhumir seco pequeño",
+        "zhumir seco pequeño",
+        "zhumir seco",
+        "Zhumir pequeño seco"
+      ]
+    },
+    "5fc7fd0a-b2e8-4e2a-bd8f-687109d25faf": {
+      "nombre_oficial": "CocaCola Fanta - 1.35 - Refresco - Bebidas",
+      "alias": [
+        "Cola Fanta sabor a uva",
+        "cola fanta",
+        "fanta uva"
+      ]
+    },
+    "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c": {
+      "nombre_oficial": "CocaCola Sin azucar GRANDE - 1.8L - Refresco - Bebidas",
+      "alias": [
+        "coca cola zero sin azucar 1.8L",
+        "coca cola sin azucar 1.8L",
+        "coca cola zero 1 lt"
+      ]
+    },
+    "4adbc00f-4dfd-4a54-8814-917751805302": {
+      "nombre_oficial": "Papas Mixtas (De Todito) - 100 gr - Snacks",
+      "alias": [
+        "De todito",
+        "de todito",
+        "detodito",
+        "todito"
+      ]
+    },
+    "69bd6180-a923-4612-af66-90245a63a509": {
+      "nombre_oficial": "PILSENER ENLATADA individual mediana",
+      "alias": [
+        "Pilsener en lata 473 ml",
+        "pilsener en lata 473 ml",
+        "pilsener lata 473",
+        "pilsener 473",
+        "pilsener lata 473 ml"
+      ]
+    },
+    "980fb517-f383-4a18-b2b1-e90e0832767c": {
+      "nombre_oficial": "SIXPACK PILSENER - ENLATADA - mediana",
+      "alias": [
+        "Sixpak de pilsener lata 473 ml",
+        "sixpack pilsener lata 473",
+        "sixpak pilsener 473"
+      ]
+    },
+    "1d331117-16a1-4cc7-a016-dc9d3bd92f1b": {
+      "nombre_oficial": "SIXPACK CLUB  - ENLATADA - grande",
+      "alias": [
+        "Sixpak de club de 473 ml",
+        "sixpack club lata 473",
+        "sixpack club 473 ml",
+        "sixpak de club de 473 ml",
+        "sixpack club 473"
+      ]
+    },
+    "a8658b12-e227-4ede-9b95-0747af4f185f": {
+      "nombre_oficial": "Powerade Mora Azul - GRANDE",
+      "alias": [
+        "Power Grande azul",
+        "power grande azul",
+        "powerade azul grande"
+      ]
+    },
+    "ab7b6c99-630f-426f-84b7-9b53dd274a7d": {
+      "nombre_oficial": "ELECTROLIT UVA",
+      "alias": [
+        "Electrolit de uva",
+        "electrolit uva",
+        "electrolit de uva"
+      ]
+    },
+    "4b3d89b0-e68e-472e-8e5f-dc43479063e0": {
+      "nombre_oficial": "Licor de Agave Canijo Spicy Tamarindo Alc 28%",
+      "alias": [
+        "Canijo de tamarindo",
+        "canijo tamarindo",
+        "canijo spicy tamarindo",
+        "canijo"
+      ]
+    },
+    "1329fd97-6c22-4e7d-943f-6b87191b8fff": {
+      "nombre_oficial": "Aguardiente Antioqueño Tapa Azul",
+      "alias": [
+        "Aguardiente Antioqueño 1 litro",
+        "antioqueno 1 litro",
+        "antioqueno tapa azul 1l"
+      ]
+    },
+    "a41d8029-6120-482b-a801-7e5676110001": {
+      "nombre_oficial": "Agua Cielo Limonada 600ml - 600 ml - Agua - Bebidas",
+      "alias": [
+        "cielo limonada",
+        "agua cielo limonada",
+        "cielo limon"
+      ]
+    },
+    "a41d8029-6120-482b-a801-7e5676110002": {
+      "nombre_oficial": "Inca Kola 900ml - 900 ml - Cola - Bebidas",
+      "alias": [
+        "inca kola 900ml",
+        "inca kola 900",
+        "inca kola mediana",
+        "Inka cola",
+        "inka cola"
+      ]
+    },
+    "f88ed3dc-3725-4612-9ab7-7478c9bdc331": {
+      "nombre_oficial": "Tequila Gran Malo Tamarindo Versión Ecuador",
+      "alias": [
+        "Gran Malo",
+        "gran malo",
+        "Gran malo",
+        "gran Malo",
+        "Gran Muto",
+        "gran muto"
+      ]
+    },
+    "04e1992f-9114-463f-8144-6738b9f2d6e5": {
+      "nombre_oficial": "Powerade Maracuya - GRANDE",
+      "alias": [
+        "Power grande maracuya",
+        "power grande maracuya",
+        "powerade maracuya"
+      ]
+    },
+    "22e56217-648b-402e-bb62-74cd2651f019": {
+      "nombre_oficial": "Zhumir Grande Coco - 700 ml - Licor - Bebidas",
+      "alias": [
+        "zhumir coco",
+        "zhumir de coco",
+        "zhumir grande coco",
+        "zhumir coco grande"
+      ]
+    },
+    "804613ee-cb11-4d77-8164-bd8956598324": {
+      "nombre_oficial": "Gomitas zhumir Jellys individuales",
+      "alias": [
+        "Gelatina de zhumir",
+        "gelatina de zhumir",
+        "gelatina zhumir",
+        "gomitas zhumir"
+      ]
+    },
+    "3eeeac92-eb1b-42ae-9164-5dc08fe5ce12": {
+      "nombre_oficial": "GALLETAS DUCALES 315G",
+      "alias": [
+        "Galletas surtidas",
+        "galletas surtidas",
+        "ducales"
+      ]
+    },
+    "218b789d-5765-47cf-8c09-9650d7c8e005": {
+      "nombre_oficial": "Club de botella retornable pequeña SIN BOTELLA",
+      "alias": [
+        "club mediana botella 550ml",
+        "club mediana 550ml",
+        "club 550ml"
+      ]
+    },
+    "87584362-cd7b-4c62-8458-988a11b2da92": {
+      "nombre_oficial": "Whisky Old Times Honey",
+      "alias": [
+        "OLD TIMES amarillo",
+        "old times amarillo"
+      ]
+    },
+    "25557fcb-878f-4aaf-a60d-953ef40d14e3": {
+      "nombre_oficial": "Jugo Pulp Durazno Tetrapack",
+      "alias": [
+        "Pulp grande",
+        "pulp grande"
+      ]
+    },
+    "6d4510ef-d387-437b-ae61-cd8967e0bdbd": {
+      "nombre_oficial": "CocaCola Sin azucar zero - 500 ml - Refresco - Bebidas",
+      "alias": [
+        "coca zero 500",
+        "coca zero 500ml",
+        "cocacola zero 500",
+        "cocacola sin azucar 500",
+        "coca sin azucar 500"
+      ]
+    },
+    "837e40cc-c46f-4f13-999f-1c0cee326b56": {
+      "nombre_oficial": "CLUB ENLATADA individual mediana",
+      "alias": [
+        "club en lata de 355ml",
+        "club lata 355ml",
+        "club 355 lata"
+      ]
+    },
+    "ce7680f0-0beb-404e-9125-460af439da9e": {
+      "nombre_oficial": "Vodka 40",
+      "alias": [
+        "VODKA Blanco",
+        "vodka blanco"
+      ]
+    }
+  }
+}
