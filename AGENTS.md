@@ -61,6 +61,7 @@ Cuando el usuario envíe fotos de ventas del cuaderno:
    `python3 scripts/registrar_venta.py --fecha YYYY-MM-DD --json '...'` (o `--file ...`) con `BypassSandbox: true`.
 7. **Cero Errores 500/422:** Todos los números decimales (`unit_price`, `total_price`, `provider_price`, `benefit`) DEBEN ir formateados estrictamente a 2 decimales.
 8. 💰 **Regla de Saldo a Favor (Ganancia Pura):** El producto `Saldo a favor` (`80f54333-f849-40e5-911d-c1253dd8d366`) SIEMPRE tiene costo de proveedor `0.00` (`price_provider = 0.00`). Todo monto registrado bajo saldo a favor es **100% ganancia neta pura** (`benefit = total_price`).
+9. ⏱️ **Ventas por Hora (opcional):** Si la foto trae marcas de hora en el margen, usar la **misma transcripción** (sin releer la foto) para generar `tmp/horas_YYYY-MM-DD.json`, mostrar el `--dry-run` de `scripts/registrar_horas.py` junto a la tabla de verificación y, tras el visto bueno y **después** de `registrar_venta.py`, ejecutar `python3 scripts/registrar_horas.py --file tmp/horas_YYYY-MM-DD.json`. Es independiente de la venta: no modifica ventas ni stock. Protocolo completo en el Paso 6 de `.agents/skills/ventas-diarias/SKILL.md`.
 
 ### 4. 📚 Diccionarios, Caché y Auto-Aprendizaje
 * Consultar y actualizar siempre:
