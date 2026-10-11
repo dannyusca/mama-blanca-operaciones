@@ -58,7 +58,11 @@ def registrar_venta(fecha, items_raw, email=DEFAULT_EMAIL, password=DEFAULT_PASS
     if os.path.exists("catalogo_cache.json"):
         try:
             with open("catalogo_cache.json", "r", encoding="utf-8") as fcat:
-                catalog_lookup = json.load(fcat).get("products", {})
+                raw_cats = json.load(fcat).get("products", [])
+                if isinstance(raw_cats, list):
+                    catalog_lookup = {p["id"]: p for p in raw_cats if "id" in p}
+                elif isinstance(raw_cats, dict):
+                    catalog_lookup = raw_cats
         except Exception:
             pass
 

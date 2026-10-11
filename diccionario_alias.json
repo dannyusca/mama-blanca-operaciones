@@ -216,7 +216,9 @@
         "agua pure",
         "pure water",
         "Agua pure",
-        "agua pura"
+        "agua pura",
+        "Agua pequeña Pure",
+        "agua pure pequeña"
       ]
     },
     "b87796f9-088b-4b9a-a0b3-01e9c48f3d97": {
@@ -287,7 +289,9 @@
         "Vino Fraile",
         "vino fraile 1.5",
         "vino fraile",
-        "fraile"
+        "fraile",
+        "vinos Fraile",
+        "vinos fraile"
       ]
     },
     "8f2833b8-137e-4808-a3ad-bef8b4448ff5": {
@@ -463,7 +467,9 @@
         "pawer pequeño azul",
         "pawer azul pequeño",
         "powerade azul pequeño",
-        "powerade mora azul 350"
+        "powerade mora azul 350",
+        "Power pequeño azul",
+        "power azul pequeño"
       ]
     },
     "7da01d33-9b79-11f1-a664-ecf4bbcdf398": {
@@ -719,7 +725,10 @@
         "chips ahoy mini",
         "Mini chips",
         "Galleta coronita",
-        "coronita galleta"
+        "coronita galleta",
+        "mini chipiss",
+        "mini chipis",
+        "mini chipi"
       ]
     },
     "31ce96ac-b107-4789-897d-b3e724f158c0": {
@@ -730,7 +739,9 @@
         "katabum",
         "kataboom",
         "Katabum",
-        "Kataboom"
+        "Kataboom",
+        "ktaburn",
+        "kataburn"
       ]
     },
     "815bdbba-b045-4114-9cbc-8234d0285e8a": {
@@ -781,7 +792,10 @@
         "aguardiente ecualon",
         "ecualon",
         "Abocado pequeño Gavilan",
-        "abocado gavilan"
+        "abocado gavilan",
+        "gavilan",
+        "botellita gavilan",
+        "gavilon"
       ]
     },
     "f7ca3b40-9634-4727-8586-d7f7631e6d07": {
@@ -920,7 +934,12 @@
         "mojitos 100 fuegos",
         "Ron cienFuegos mojito",
         "ron cienfuegos mojito",
-        "ron cienfuegos"
+        "ron cienfuegos",
+        "mojito 100 fuegos",
+        "mojito cien fuegos",
+        "ron cien fuegos lata",
+        "cien fuegos cola lata",
+        "ron cienfuegos lata"
       ]
     },
     "1573adb5-110a-491d-ba7e-812d55fac300": {
@@ -987,7 +1006,8 @@
         "cubata berry",
         "cubata roja 1.5",
         "Cubata roja",
-        "Cubata Pina Berries"
+        "Cubata Pina Berries",
+        "cubata piña"
       ]
     },
     "270cbbef-89ff-4d9c-be08-7cc72260b5d8": {
@@ -1085,7 +1105,8 @@
         "jaaz",
         "juazz",
         "5 juazz",
-        "juaz"
+        "juaz",
+        "jazz"
       ]
     },
     "654c3db4-1acb-41b6-a626-da8d4078a3f3": {
@@ -1136,7 +1157,9 @@
       "alias": [
         "dorito picante",
         "doritos morados",
-        "doritos picante"
+        "doritos picante",
+        "Dorito dinamita",
+        "dorito dinamita"
       ]
     },
     "f02773c2-9d47-4c3a-b4cf-d56af937cc02": {
@@ -1303,7 +1326,10 @@
         "estellas",
         "Estella",
         "estella",
-        "cerveza stella artois"
+        "cerveza stella artois",
+        "Stellas",
+        "stellas",
+        "stella"
       ]
     },
     "6e0d3650-b6c7-4ef6-b6fa-58b21e7bb7e7": {
@@ -1732,7 +1758,8 @@
         "modelo",
         "cerveza modelo",
         "modelo pequeña",
-        "Modelo"
+        "Modelo",
+        "modelos"
       ]
     },
     "e786c8b8-d14e-4ed5-a326-fbbdce28fb4e": {
@@ -1746,7 +1773,8 @@
         "corona cero pequena",
         "corona zero",
         "corona cero en botella 330ml",
-        "corona cero botella"
+        "corona cero botella",
+        "corona cero en botella"
       ]
     },
     "3d62d4bb-2c3b-4bba-b58b-5b3081d46d00": {
@@ -2009,6 +2037,48 @@
         "VODKA Blanco",
         "vodka blanco"
       ]
+    },
+    "abc0472f-67b6-4f5e-84ab-ac813fa223d2": {
+      "nombre_oficial": "Ron Cartago 460",
+      "alias": [
+        "Ron cartago",
+        "ron cartago"
+      ]
+    },
+    "5b3136a4-1e98-4bd0-ae3d-13a742b5456d": {
+      "nombre_oficial": "Toronja Imperial PEQUEÑA",
+      "alias": [
+        "Imperial pequeña",
+        "imperial pequeña"
+      ]
+    },
+    "639b90de-e645-43ae-a62c-ae5c37274b91": {
+      "nombre_oficial": "Tequila Azteca Blanco Silver + shot",
+      "alias": [
+        "Tequila Azteca",
+        "tequila azteca"
+      ]
     }
-  }
+  },
+  "entera de carnival normal": "Caja entera de Cigarrillo Carnival Doble Capsula",
+  "carnival de sandia": "Cigarrillo Carnival Doble Capsula SANDIA",
+  "aguardiente grande gavilan": "Aguardiente gavilán de caña grande",
+  "platillos de chocolate": "Chocolate en platito PLATILLO",
+  "heineke en lata 269 ml": "Heineken Enlatada",
+  "sixpak de club de 473 ml": "SIXPACK CLUB  - ENLATADA - grande",
+  "galleta amor fresa": "Galleta amor de fresa",
+  "chupete led": "Plop Chupete Neon Led",
+  "fresno tea": "FRESNO TEA JAMAICA",
+  "vinos anthony lata": "Vino Anthony Mora Fresa en lata",
+  "monster negra": "Monster Original",
+  "guitig de 3 litros": "Agua Guitig",
+  "aguardiente gavilan pequeño": "Aguardiente gavilán de caña",
+  "aguardiente pequeño gavilan": "Aguardiente gavilán de caña",
+  "switch grande de tamarindo": "Switch Grande XL TAMARINDO",
+  "entera de elefante": "Caja entera cigarrillo Elephant",
+  "barra de chicle colores": "Agogó Chicle Bola Sabor a Tutti Frutti",
+  "barra de chicle rojo": "Agogó Chicle Bola Sabor a Tutti Frutti",
+  "traident mediano sandia": "Trident Mediano Mora Menta",
+  "power pequeño azul": "Powerade Mora Azul pequeña",
+  "power pequeño verde": "Powerade Manzana Verde pequeña"
 }
