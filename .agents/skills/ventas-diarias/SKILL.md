@@ -83,9 +83,20 @@ Solo si la foto trae marcas de hora. Alimenta la tabla `sales_by_hour` del CRM p
 3. **Tras el visto bueno** y **después** de `registrar_venta.py` (Paso 4):
    `python3 scripts/registrar_horas.py --file tmp/horas_YYYY-MM-DD.json` con `BypassSandbox: true`. Reenviar una jornada la **reemplaza completa** (no duplica).
 
-**Reglas que aplica el script (no las hace la IA):**
+**Reglas que aplica el script (con tolerancia inteligente):**
 * Pasa a 24h por secuencia (cada marca avanza respecto a la anterior; "1:20" tras "12:40" es 13:20) y cruza medianoche: lo posterior cae en la fecha real del día siguiente, pero cuenta como la misma jornada.
-* Si una marca retrocede o hay un salto sospechoso (más de 4 h), **se detiene con error**: mostrar el error al usuario y pedir la hora correcta. Nunca corregirla en silencio.
+* **Tolerancia de Micro-Desfases (<= 10 min):** Si al cambiar de página o por reloj inexacto hay un leve retroceso (ej. 19:35 a 19:33), el script lo nivela automáticamente a la hora previa sin detener el flujo.
+* **Corrección de Olvido de Hora (desfase de 1h):** Si tras cambiar de hora se anota el minuto con la hora vieja (ej. 21:05 inmediatamente tras las 22:00), el script detecta y corrige el dígito a 22:05 automáticamente.
+* Si hay un retroceso mayor o un salto sospechoso (> 4 h), se detiene con error para revisión.
 * Las líneas sin marca se reparten de forma pareja dentro de su bloque. Las líneas finales sin marca de cierre **no se registran**.
 * Si la foto no trae ninguna marca, **omitir este paso** sin avisar como error.
 * `lines_count` son líneas del cuaderno, **no clientes**.
+
+---
+
+## ⚡ Reglas de Velocidad y Eficiencia Operativa (Anti-Demoras)
+1. **Flujo de 1 Solo Pase:** Transcribir las fotos una única vez. NUNCA volver a recortar (`sips`, crops) ni re-examinar imágenes tras la lectura inicial.
+2. **Cero Instalación de Paquetes:** Está terminantemente PROHIBIDO ejecutar `pip install` o intentar instalar dependencias en tiempo de ejecución. Todo se procesa con Python estándar y scripts nativos del repositorio.
+3. **Generación Simultánea en Memoria:** Crear `tmp/items_YYYY-MM-DD.json` y `tmp/horas_YYYY-MM-DD.json` en un solo script rápido y pasar de inmediato a la tabla de verificación.
+4. **Mapeo Instantáneo con Caché:** Usar `catalogo_cache.json` y `diccionario_alias.json` para mapeos directos en milisegundos.
+

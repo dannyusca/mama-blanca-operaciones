@@ -82,6 +82,15 @@ def to_minutes(h, mi, prev, primer_periodo, line_n, raw):
             if cand - prev > MAX_GAP_MIN:
                 break
             return cand
+        # Tolerancia inteligente para micro-desfases (hasta 10 min, tipico al cambiar de pagina o relojes inexactos)
+        elif 0 < (prev - cand) <= 10:
+            print(f"⚠️ Nota (Linea {line_n}): micro-desfase de '{raw}' vs anterior ({fmt_minutes(prev)}). Ajustado a {fmt_minutes(prev)}.", file=sys.stderr)
+            return prev
+        # Correccion automatica de olvido de cambio de hora (ej. 21:05 justo despues de las 22:00)
+        elif 0 < (prev - cand) <= 65 and (cand + 60) >= prev and (cand + 60 - prev) <= MAX_GAP_MIN:
+            adjusted = cand + 60
+            print(f"⚠️ Nota (Linea {line_n}): digito de hora corregido '{raw}' -> {fmt_minutes(adjusted)} tras {fmt_minutes(prev)}.", file=sys.stderr)
+            return adjusted
 
     raise HorasError(
         f"Linea {line_n}: la marca '{raw}' no es coherente con la anterior "
