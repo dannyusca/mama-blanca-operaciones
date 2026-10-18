@@ -28,7 +28,7 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `b0060556-b261-4b9f-8c4c-e199b0c1ce97` | Chifles de Dulce - 200 gr - Chifle - Snacks | `chifle dulce`, `chifles de dulce`, `chifle de dulce`, `chifles dulce`, `maduro`, `Maduro`, `chifle maduro`, `chifles maduro` |
 | `048a12bf-b7a3-467b-9c0f-a7fadde830e6` | Cigarrillo Elephant - 1 unidad - Cigarrillo - Confitería | `elefante`, `cigarrillo elefante`, `elephant`, `elefantes`, `cigarrillo elephant` |
 | `745c11b6-6369-495b-a70e-0e3e2a4a2785` | Caramelo Halls surtidos - 1 unidad - Caramelo - Confitería | `Halls`, `halls surtidos`, `Halls negro`, `Halls negros`, `halls negro`, `halls negros` |
-| `6a208707-067e-4e34-8172-ef9c071860de` | Mentas - 1 unidad - Mentas - Confitería | `mentas`, `menta`, `8 mentas`, `5 mentas` |
+| `6a208707-067e-4e34-8172-ef9c071860de` | Mentas - 1 unidad - Mentas - Confitería | `mentas`, `menta`, `8 mentas`, `5 mentas`, `menta glacial`, `mentas glacial` |
 | `2895129b-7c5a-4d84-a6de-ea768fd37cfe` | Agua Pure Water - 500 ml - Agua - Bebidas | `Aguas pure`, `agua pure`, `pure water`, `Agua pure`, `agua pura` |
 | `b87796f9-088b-4b9a-a0b3-01e9c48f3d97` | Caja entera de Cigarrillo Carnival Doble Capsula - 1 unidad - Cigarrillo - Confitería | `Entera carnival sandia`, `caja entera carnival sandia`, `entera carnival`, `Entera de carnival normal`, `entera de carnival normal` |
 | `35bd6b4f-4c54-46bf-b791-ccd1e111fb62` | ENCENDEDOR FOSFORERA BIC PEQUEÑO - 1 unidad - Fósforos - Confitería | `Fosforera`, `fosforera bic`, `fosforera`, `Testerera`, `Festerera` |
@@ -172,7 +172,7 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `defd9152-6716-42a7-920b-756c68575361` | Cerveza Lager 593 enlatada - 1 - Cerveza - Bebidas | `cerveza lager 593 ml enlatada`, `cerveza lager 593`, `lager 593` |
 | `8f669881-ab19-434f-aa44-f927dcc89362` | Coronita extra pequeña - 210 - Cerveza - Bebidas | `coronas`, `coronita`, `coronitas`, `coronita pequeña`, `coronita de botella` |
 | `3fa25f96-c3c4-40cb-9fcc-af4a43fea3df` | Jugo Cifrut - 1 - Jugo - Bebidas | `cifrut de litro`, `cifrut litro`, `cifrut`, `cifrut pequeño`, `cifrut 60`, `Cifrut`, `jugo cifrut`, `Cifrut de naranjilla`, `cifrut de naranjilla`, `Cifrut naranja`, `cifrut naranja` |
-| `4f155445-ffc8-4fb7-823f-4b47180ecb48` | Quipito - 1 - Confitería - Confitería | `Quipito`, `quipito`, `quipitos`, `quipito 5`, `2 quipitos` |
+| `4f155445-ffc8-4fb7-823f-4b47180ecb48` | Quipito - 1 - Confitería - Confitería | `Quipito`, `quipito`, `quipitos`, `quipito 5`, `2 quipitos`, `quipito pop`, `quipitos pop`, `quipitos pops` |
 | `1994b553-3522-420d-9846-671aab789f03` | Marlboro Rojo - 1 unidad - Cigarrillo - Confitería | `Malboro rojo`, `marlboro rojo`, `marlboro red` |
 | `95dc4eed-cd12-4387-9195-bb3370b36824` | Entera de Lark - 1 - Cigarrillo - Confitería | `Entera de lark`, `caja entera de lark`, `entera lark`, `entera de lark`, `caja entera lark` |
 | `947b4601-a593-48e6-922c-522f4398c5c9` | CERVEZA HEINEKEN ENLATADA GRANDE - 473 - Cerveza - Bebidas | `Heineken lata 473 ml`, `heineken lata grande`, `heineken 473` |
@@ -211,3 +211,8 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `6d4510ef-d387-437b-ae61-cd8967e0bdbd` | CocaCola Sin azucar zero - 500 ml - Refresco - Bebidas | `coca zero 500`, `coca zero 500ml`, `cocacola zero 500`, `cocacola sin azucar 500`, `coca sin azucar 500` |
 | `837e40cc-c46f-4f13-999f-1c0cee326b56` | CLUB ENLATADA individual mediana | `club en lata de 355ml`, `club lata 355ml`, `club 355 lata` |
 | `ce7680f0-0beb-404e-9125-460af439da9e` | Vodka 40 | `VODKA Blanco`, `vodka blanco` |
+| `baba75fa-c361-48ac-8acf-4606845fc0be` | Caja entera de carnival mango - 1 unidad - Cigarrillo - Confitería | `Entera de carnival mango`, `entera de carnival mango`, `entera carnival mango`, `caja entera carnival mango` |
+| `975340be-8e79-42d3-97f4-0fd855c2bc8c` | Cerveza Modelo Especial botella pequeña - 355 ml - Cerveza - Bebidas | `modelo`, `Sixpak de modelo`, `sixpack modelo` |
+| `4010b5e1-bdd8-404a-803c-4df9ca764715` | Galleta Mini Chips Ahoy - 40 gr - Galleta - Confitería | `mini chips`, `Mini chips`, `galleta mini chips` |
+| `c278bacb-005a-453b-9880-6159d3ea3af6` | Switch Normal Té Raspberry - 1.4L - Coctel de Vodka - Bebidas | `switch te raspberry`, `switch raspberry`, `switch te de raspberry`, `switch té raspberry`, `Switch raspberry`, `Switch te raspberry` |
+| `98ba4fed-d657-40ea-b0a5-c749cb9e5493` | Switch Normal Té Lichi Mango - 1.4L - Coctel de Vodka - Bebidas | `switch te lichi mango`, `switch lichi mango`, `switch te mango lichi`, `switch lichi`, `switch te de lichi`, `Switch lichi mango`, `Switch te lichi mango` |

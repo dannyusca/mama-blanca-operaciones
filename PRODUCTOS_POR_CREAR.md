@@ -23,4 +23,6 @@ Este archivo registra los productos detectados en las notas de venta que no exis
 | 11| `Papas Finas Hierbas Grande` | `Papas Finas Hierbas Grande - 130 gr` | ✅ Creado |
 | 12| `Vino Anthony botella Frambuesa` | `Botella vino anthony frambuesa - 750 ml` | ✅ Creado |
 | 13| `Cubata mora azul` | `Cubata Mora Azul` | ✅ Creado |
+| 14| `Switch Té Raspberry` | `Switch Normal Té Raspberry` | ✅ Creado |
+| 15| `Switch Té Lichi Mango` | `Switch Normal Té Lichi Mango` | ✅ Creado |
 

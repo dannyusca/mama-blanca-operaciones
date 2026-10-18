@@ -206,7 +206,9 @@
         "mentas",
         "menta",
         "8 mentas",
-        "5 mentas"
+        "5 mentas",
+        "menta glacial",
+        "mentas glacial"
       ]
     },
     "2895129b-7c5a-4d84-a6de-ea768fd37cfe": {
@@ -333,7 +335,8 @@
       "alias": [
         "switch grande tamarindo",
         "switch tamarindo grande",
-        "Switch grande tamarindo"
+        "Switch grande tamarindo",
+        "switch xl tamarindo"
       ]
     },
     "7773973c-3e7e-4eda-8045-c389ee16580b": {
@@ -595,7 +598,8 @@
         "sixpack coronita",
         "sixpack coronita botella",
         "Sixpack de coronita botella",
-        "coronita sixpack"
+        "coronita sixpack",
+        "Sixpak de corona lata 269ml"
       ]
     },
     "5de51007-9bdc-11f1-a664-ecf4bbcdf398": {
@@ -728,7 +732,9 @@
         "coronita galleta",
         "mini chipiss",
         "mini chipis",
-        "mini chipi"
+        "mini chipi",
+        "mini chips",
+        "galleta mini chips"
       ]
     },
     "31ce96ac-b107-4789-897d-b3e724f158c0": {
@@ -899,7 +905,9 @@
       "nombre_oficial": "Media caja de Cigarrillos Carnival SANDIA - 1 unidad - Cigarrillo - Confitería",
       "alias": [
         "1/2 carnival sandia",
-        "media carnival sandia"
+        "media carnival sandia",
+        "1/2 de carnival sandia",
+        "media de carnival sandia"
       ]
     },
     "ed723da7-3afb-4cd6-95dd-7a52a1558c45": {
@@ -1460,7 +1468,10 @@
       "alias": [
         "Sixpak de pilsener 355ml",
         "sixpack pilsener 355",
-        "sixpack pilsener lata"
+        "sixpack pilsener lata",
+        "Sixpak de pilsener lata 355ml",
+        "sixpak de pilsener lata 355",
+        "sixpack pilsener lata 355ml"
       ]
     },
     "7ffa0c4d-19cd-4a51-badb-45daeff900f9": {
@@ -1696,7 +1707,10 @@
         "quipito",
         "quipitos",
         "quipito 5",
-        "2 quipitos"
+        "2 quipitos",
+        "quipito pop",
+        "quipitos pop",
+        "quipitos pops"
       ]
     },
     "1994b553-3522-420d-9846-671aab789f03": {
@@ -1759,7 +1773,10 @@
         "cerveza modelo",
         "modelo pequeña",
         "Modelo",
-        "modelos"
+        "modelos",
+        "Sixpak de modelo",
+        "sixpack modelo",
+        "sixpak modelo"
       ]
     },
     "e786c8b8-d14e-4ed5-a326-fbbdce28fb4e": {
@@ -2058,6 +2075,39 @@
         "Tequila Azteca",
         "tequila azteca"
       ]
+    },
+    "baba75fa-c361-48ac-8acf-4606845fc0be": {
+      "nombre_oficial": "Caja entera de carnival mango - 1 unidad - Cigarrillo - Confitería",
+      "alias": [
+        "Entera de carnival mango",
+        "entera de carnival mango",
+        "entera carnival mango",
+        "caja entera carnival mango",
+        "caja carnival mango"
+      ]
+    },
+    "c278bacb-005a-453b-9880-6159d3ea3af6": {
+      "nombre_oficial": "Switch Normal Té Raspberry - 1.4L - Coctel de Vodka - Bebidas",
+      "alias": [
+        "switch te raspberry",
+        "switch raspberry",
+        "switch te de raspberry",
+        "switch té raspberry",
+        "Switch raspberry",
+        "Switch te raspberry"
+      ]
+    },
+    "98ba4fed-d657-40ea-b0a5-c749cb9e5493": {
+      "nombre_oficial": "Switch Normal Té Lichi Mango - 1.4L - Coctel de Vodka - Bebidas",
+      "alias": [
+        "switch te lichi mango",
+        "switch lichi mango",
+        "switch te mango lichi",
+        "switch lichi",
+        "switch te de lichi",
+        "Switch lichi mango",
+        "Switch te lichi mango"
+      ]
     }
   },
   "entera de carnival normal": "Caja entera de Cigarrillo Carnival Doble Capsula",
@@ -2080,5 +2130,37 @@
   "barra de chicle rojo": "Agogó Chicle Bola Sabor a Tutti Frutti",
   "traident mediano sandia": "Trident Mediano Mora Menta",
   "power pequeño azul": "Powerade Mora Azul pequeña",
-  "power pequeño verde": "Powerade Manzana Verde pequeña"
+  "power pequeño verde": "Powerade Manzana Verde pequeña",
+  "sporade 1.2 litros": "SPORADE BLANCO MANZANA VERDE grande",
+  "guitig litro": "Agua Guitig grande",
+  "galleta salticas": "Galleta SALTICAS",
+  "saltica": "Galleta SALTICAS",
+  "cuerito": "Cueros Grandes",
+  "agua pure": "Agua Pure Water",
+  "hey fit soda": "Hey FIT Soda Piña Colada (Summer Breeze) - 600 ml",
+  "sporade pequeño rojo": "SPORADE rojo PEQUEÑO",
+  "sporade pequeño blanco": "SPORADE BLANCO MANZANA VERDE PEQUEÑO",
+  "coca colas de 300ml": "CocaCola Negra pequeña",
+  "coca cola de 300ml": "CocaCola Negra pequeña",
+  "galleta amor chocolate": "Galleta amor de chocolate",
+  "mini chips": "Galleta Mini Chips Ahoy",
+  "antioqueño de litro": "Antioqueño Real Negro Black",
+  "seven": "7 up - Seven up grande",
+  "modelos": "Cerveza Modelo Especial botella pequeña",
+  "club en botella de 330ml": "Club no retornable personal pequeña",
+  "jagger": "Jager Meister",
+  "club en lata 269ml": "Cerveza Club enlatada PLATINUM PLATINO",
+  "club en lata 269": "Cerveza Club enlatada PLATINUM PLATINO",
+  "jaazz": "CARAMELO JAAZZ",
+  "jazz": "CARAMELO JAAZZ",
+  "caramelo jaazz": "CARAMELO JAAZZ",
+  "haba natural": "Habas naturales y picantes",
+  "vino anthony enlatado mora": "Vino Anthony Mora Fresa en lata",
+  "powerade manzana acida 350ml": "Powerade Manzana Verde pequeña",
+  "monedas de chocolate": "Chocolate en moneda",
+  "pepsi mediana de 300ml": "Pepsi pequeña",
+  "coca cola grande cero azucar": "CocaCola Sin azucar GRANDE",
+  "manicho": "Manicho",
+  "inka cola": "Inca Kola 900ml",
+  "vive 100 morado": "vive 100 GRANDE Original, borojo, mango"
 }
