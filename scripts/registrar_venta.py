@@ -12,6 +12,12 @@ import json
 import argparse
 import urllib.request
 import urllib.error
+import ssl
+
+try:
+    ssl._create_default_https_context = ssl._create_unverified_context
+except Exception:
+    pass
 
 API_BASE_URL = "https://api-licoreria.lce-tech.com"
 AUTH_URL = f"{API_BASE_URL}/api/auth"
@@ -67,7 +73,7 @@ def registrar_venta(fecha, items_raw, email=DEFAULT_EMAIL, password=DEFAULT_PASS
             pass
 
     for idx, item in enumerate(items_raw, 1):
-        pid = item["product_id"]
+        pid = item.get("product_id") or item.get("id")
         qty = int(item["quantity"])
         pname = item.get("product_name") or item.get("name")
         if not pname or pname.strip() in ("Producto", "producto", ""):

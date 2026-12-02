@@ -295,7 +295,8 @@
         "vino fraile",
         "fraile",
         "vinos Fraile",
-        "vinos fraile"
+        "vinos fraile",
+        "frailes"
       ]
     },
     "8f2833b8-137e-4808-a3ad-bef8b4448ff5": {
@@ -322,7 +323,9 @@
       "nombre_oficial": "Marlboro Fusion Doble Capsula - 1 unidad - Cigarrillo - Confitería",
       "alias": [
         "Malboro doble capsula",
-        "marlboro doble capsula"
+        "marlboro doble capsula",
+        "mentolado malboro",
+        "Mentolado Malboro"
       ]
     },
     "b135ae44-46a4-45b1-a3ec-77196e5dad23": {
@@ -364,7 +367,9 @@
       "nombre_oficial": "Agua Guitig pequeña - 500 ml - Agua - Bebidas",
       "alias": [
         "Güitig pequeña",
-        "guitig 500"
+        "guitig 500",
+        "guitig pequeno",
+        "guitig pequeño"
       ]
     },
     "1c6cf1c9-c370-4559-8985-3fefa58a0304": {
@@ -453,7 +458,13 @@
         "sporade grande",
         "Sporade grande uva",
         "sporade uva grande",
-        "sporade uva"
+        "sporade uva",
+        "sporade 1,2 lts",
+        "sporade 1.2L",
+        "sporade frutas tropicales",
+        "sporade frutas tropicales grande",
+        "sporade tropical",
+        "sporade tropical grande"
       ]
     },
     "2acdba30-a13d-4538-b5c6-c765e8a9790f": {
@@ -636,7 +647,9 @@
         "soda piña colada",
         "Hey Fit",
         "hey fit",
-        "Hey Fit Soda"
+        "Hey Fit Soda",
+        "hey tit sola",
+        "Hey Fit soda"
       ]
     },
     "7b9ee17a-a9af-11f1-8fce-ecf4bbcdf398": {
@@ -668,7 +681,9 @@
         "cola spray",
         "sprite 1350",
         "Cola Spray Grande",
-        "sprite grande"
+        "sprite grande",
+        "cola sprit 1.35L",
+        "cola sprite 1.35l"
       ]
     },
     "967c163a-de55-4378-87f9-d2aa72b97d6c": {
@@ -683,7 +698,9 @@
         "barra de chicle negro",
         "barra chicle negro",
         "Barra chicle colores",
-        "barra chicle colores"
+        "barra chicle colores",
+        "Barra de chicle acolores",
+        "barra de chicle acolores"
       ]
     },
     "6c752c35-92fa-497e-8d84-2e88abcf3c10": {
@@ -709,7 +726,14 @@
         "cuento",
         "cuero 50g",
         "cuero 50gr",
-        "cueros 50g"
+        "cueros 50g",
+        "cuero papitos",
+        "cueros papitos",
+        "cuero papito",
+        "cueritos papitos",
+        "tarrinas papitos",
+        "tarrina papitos",
+        "tarrina cueros"
       ]
     },
     "3dbbfe3e-84bf-4ec6-bf4b-f5771d2a275f": {
@@ -750,7 +774,9 @@
         "Katabum",
         "Kataboom",
         "ktaburn",
-        "kataburn"
+        "kataburn",
+        "katabum picantes",
+        "Katabum picantes"
       ]
     },
     "815bdbba-b045-4114-9cbc-8234d0285e8a": {
@@ -760,7 +786,9 @@
         "gatorade manzana verde 1l",
         "Gatorade blanco grande",
         "gatorade blanco 1L",
-        "gatorade blanco"
+        "gatorade blanco",
+        "Gatorade grande verde",
+        "gatorade grande verde"
       ]
     },
     "b308606c-7628-4efb-9b52-a1eb4639a229": {
@@ -768,7 +796,9 @@
       "alias": [
         "Agua grande cielo",
         "cielo grande 1.2",
-        "agua cielo 1.2"
+        "agua cielo 1.2",
+        "Agua cielo grande",
+        "agua cielo grande"
       ]
     },
     "93c1cf66-8885-422c-8439-80d698bdcb44": {
@@ -831,7 +861,11 @@
         "kachitos",
         "kchito natural",
         "kachitos picantes",
-        "kachito"
+        "kachito",
+        "kichito",
+        "Kichito",
+        "Kachito picante",
+        "kachito picante"
       ]
     },
     "f3fc1fbd-5e94-4807-942a-9385eebb7cd1": {
@@ -967,7 +1001,9 @@
       "nombre_oficial": "Sixpack Heineken Enlatada - 269 ml - Cerveza - Bebidas",
       "alias": [
         "Sixpak de Heineken 269ml",
-        "sixpack heineken 269"
+        "sixpack heineken 269",
+        "sixpack de heineken 269ml",
+        "sixpack heineken"
       ]
     },
     "7b78e093-184b-412c-8bc4-eb847c52aa83": {
@@ -1046,7 +1082,9 @@
         "Papas picantes",
         "papa picante",
         "Papa picante",
-        "papas picantes"
+        "papas picantes",
+        "papu picante",
+        "papus picantes"
       ]
     },
     "5f0d2d49-1243-4574-8538-792479f1d02a": {
@@ -1059,7 +1097,12 @@
         "seven",
         "seven grande",
         "Seven",
-        "seven up grande"
+        "seven up grande",
+        "seven up 1lts",
+        "7up 1lts",
+        "Seven litro",
+        "seven litro",
+        "seven up litro"
       ]
     },
     "d1080262-16cf-4081-ad9f-83c92d90ae29": {
@@ -1119,7 +1162,8 @@
         "juazz",
         "5 juazz",
         "juaz",
-        "jazz"
+        "jazz",
+        "scazz"
       ]
     },
     "654c3db4-1acb-41b6-a626-da8d4078a3f3": {
@@ -1128,7 +1172,9 @@
         "chupete picante",
         "plop picante",
         "chupetes picantes",
-        "chupete plop picante"
+        "chupete plop picante",
+        "plop hot",
+        "chupete plop hot"
       ]
     },
     "0d529a7f-fe82-4e84-b1c9-7bf99966fbf4": {
@@ -1141,7 +1187,9 @@
         "Chupete led",
         "chupete plop glow",
         "plop glow",
-        "chupete plop led"
+        "chupete plop led",
+        "chupito",
+        "chupete neon led"
       ]
     },
     "40e95b4f-69e7-4d9a-8a55-cc13d9941191": {
@@ -1152,7 +1200,10 @@
         "heineken enlatada 269",
         "Heineken - lata 269 ml",
         "heineken lata 269",
-        "heineken 269"
+        "heineken 269",
+        "heineken lata 269ml",
+        "keineke en lata 269 ml",
+        "heineken 269ml"
       ]
     },
     "9053d302-712d-4f30-b5e6-34bc033b7832": {
@@ -1221,7 +1272,9 @@
         "red label",
         "Jhony Rojo",
         "jhony rojo",
-        "whisky jhony rojo"
+        "whisky jhony rojo",
+        "johnnie rojo 750ml",
+        "johnnie rojo 750"
       ]
     },
     "e772d926-8fed-49b0-863b-71db16af7a51": {
@@ -1229,7 +1282,9 @@
       "alias": [
         "Güitig Grande",
         "guitig grande",
-        "guitig 1.5"
+        "guitig 1.5",
+        "guitig 1 litro",
+        "guitig litro"
       ]
     },
     "bf76818f-0572-4ed5-9a3c-2811dcd63d0c": {
@@ -1277,7 +1332,10 @@
       "alias": [
         "club enlatada 473 ml",
         "club lata 473",
-        "club 473"
+        "club 473",
+        "Club en lata 473 ml",
+        "club en lata 473 ml",
+        "club en lata 473"
       ]
     },
     "39252b40-532f-43b6-b625-9268893cb5cc": {
@@ -1302,7 +1360,9 @@
       "alias": [
         "Marlboro blanco",
         "marlboro gold",
-        "marlboro blanco gold"
+        "marlboro blanco gold",
+        "Malboro blanco",
+        "malboro blanco"
       ]
     },
     "6a282757-4a49-4d58-9c6a-884ad6635976": {
@@ -1326,7 +1386,8 @@
         "saltica",
         "Galleta saltica",
         "galletas salticas",
-        "Salticas"
+        "Salticas",
+        "galletas saltica"
       ]
     },
     "fcab958c-eef1-45e9-b9aa-c9a1e3b9d5c9": {
@@ -1383,14 +1444,17 @@
       ]
     },
     "cdce0180-4f61-4372-9b93-dfedd2563b37": {
-      "nombre_oficial": "Saviloe - 500 - Refresco - Bebidas",
+      "nombre_oficial": "Saviloe 320ml - 320 ml - Energético - Bebidas",
       "alias": [
         "Sabiloe",
         "saviloe",
         "sabiloe 500",
         "sabiloe",
         "bebida de sabila",
-        "sabila"
+        "sabila",
+        "saviloe 320ml",
+        "saviloe pequeño",
+        "saviloe 320"
       ]
     },
     "cdf8d610-e08b-4ab3-a2ed-cde2049232cf": {
@@ -1421,7 +1485,11 @@
         "jagermeister",
         "jager",
         "Jagger",
-        "jagger"
+        "jagger",
+        "jagguer 700ml",
+        "jagguer 700",
+        "jagguer",
+        "jagger 700ml"
       ]
     },
     "85ad60e5-ade5-45c0-a7c0-c53719c404c7": {
@@ -1431,7 +1499,9 @@
         "zhumir seco",
         "seco grande",
         "Simon",
-        "simon"
+        "simon",
+        "zhumir Grande seco",
+        "zhumir grande seco"
       ]
     },
     "2b1a15ce-9315-40aa-8f43-d0e652c8a09a": {
@@ -1518,7 +1588,8 @@
         "sens tea limon",
         "sens tea",
         "sens te limon",
-        "te sens"
+        "te sens",
+        "sen-tea"
       ]
     },
     "eb32f677-1e25-4805-9074-7d652d1e89fb": {
@@ -1529,7 +1600,8 @@
         "pilsener enlatada 355",
         "pilsener en lata de 269 ml",
         "pilsener lata 269ml",
-        "pilsener 269ml"
+        "pilsener 269ml",
+        "pilsener lata 269 ml"
       ]
     },
     "3f31a925-35b6-4b48-8e9e-947136776231": {
@@ -1544,13 +1616,18 @@
       ]
     },
     "3abe1e8c-4e2c-4548-a444-409abd0dc342": {
-      "nombre_oficial": "Chupete Plop - 1 unidad - Chupete - Confitería",
+      "nombre_oficial": "Chupete Plop / Fresa Ácida - 1 unidad - Chupete - Confitería",
       "alias": [
         "chupetes plop rojo",
         "chupete plop rojo",
         "plop rojo",
         "chupetes plop",
-        "Chupete plop rojo"
+        "Chupete plop rojo",
+        "Chupete plop morado",
+        "chupete plop morado",
+        "chupete plop fresa acida",
+        "plop fresa acida",
+        "chupete fresa acida"
       ]
     },
     "5d80567f-91c9-4b3c-a9e1-27089edc4adb": {
@@ -1571,7 +1648,9 @@
         "doritos verdes limon",
         "dorito verde limon",
         "Dorito verde",
-        "doritos verde"
+        "doritos verde",
+        "Dinamita Dorito",
+        "dinamita dorito"
       ]
     },
     "404756ac-869d-4d28-aba2-2fc2a5ecf807": {
@@ -1716,7 +1795,8 @@
         "2 quipitos",
         "quipito pop",
         "quipitos pop",
-        "quipitos pops"
+        "quipitos pops",
+        "quipito nuevo precio"
       ]
     },
     "1994b553-3522-420d-9846-671aab789f03": {
@@ -1742,7 +1822,10 @@
       "alias": [
         "Heineken lata 473 ml",
         "heineken lata grande",
-        "heineken 473"
+        "heineken 473",
+        "heineken 473ml",
+        "heineken enlatada grande",
+        "cerveza heineken 473ml"
       ]
     },
     "b5921ea4-ebc1-45e3-96a8-ab23e2b4a62d": {
@@ -1760,7 +1843,8 @@
         "zhumir pink",
         "zhumir rosado grande",
         "Zhumir Grande Pink",
-        "zhumir grande pink"
+        "zhumir grande pink",
+        "zhumir Grande pink"
       ]
     },
     "4f804a06-f26b-4d72-934b-1ea6a8a29920": {
@@ -1878,7 +1962,12 @@
       "alias": [
         "coca cola zero sin azucar 1.8L",
         "coca cola sin azucar 1.8L",
-        "coca cola zero 1 lt"
+        "coca cola zero 1 lt",
+        "coca cola zero azuc. 1.8L",
+        "coca cola zero azuc 1.8l",
+        "coca cola zero azuc",
+        "coca cola zero azucar 1.8L",
+        "coca cola zero azucar 1.82"
       ]
     },
     "4adbc00f-4dfd-4a54-8814-917751805302": {
@@ -1887,7 +1976,13 @@
         "De todito",
         "de todito",
         "detodito",
-        "todito"
+        "todito",
+        "papas mixtas",
+        "papa mixta",
+        "de toditas",
+        "mixto papas",
+        "papas de todito",
+        "de todito "
       ]
     },
     "69bd6180-a923-4612-af66-90245a63a509": {
@@ -1923,7 +2018,10 @@
       "alias": [
         "Power Grande azul",
         "power grande azul",
-        "powerade azul grande"
+        "powerade azul grande",
+        "powerade morazul 1 lts",
+        "powerade morazul 1 litro",
+        "powerade mora azul 1l"
       ]
     },
     "ab7b6c99-630f-426f-84b7-9b53dd274a7d": {
@@ -1948,7 +2046,10 @@
       "alias": [
         "Aguardiente Antioqueño 1 litro",
         "antioqueno 1 litro",
-        "antioqueno tapa azul 1l"
+        "antioqueno tapa azul 1l",
+        "antioqueño litro",
+        "antioqueno litro",
+        "antioqueños litro"
       ]
     },
     "a41d8029-6120-482b-a801-7e5676110001": {
@@ -2003,7 +2104,8 @@
         "Gelatina de zhumir",
         "gelatina de zhumir",
         "gelatina zhumir",
-        "gomitas zhumir"
+        "gomitas zhumir",
+        "gelatina zhunio"
       ]
     },
     "3eeeac92-eb1b-42ae-9164-5dc08fe5ce12": {
@@ -2033,7 +2135,10 @@
       "nombre_oficial": "Jugo Pulp Durazno Tetrapack",
       "alias": [
         "Pulp grande",
-        "pulp grande"
+        "pulp grande",
+        "pulp",
+        "Pulp en carton Grande",
+        "pulp en carton grande"
       ]
     },
     "6d4510ef-d387-437b-ae61-cd8967e0bdbd": {
@@ -2089,7 +2194,10 @@
         "entera de carnival mango",
         "entera carnival mango",
         "caja entera carnival mango",
-        "caja carnival mango"
+        "caja carnival mango",
+        "Entera de mango",
+        "entera de mango",
+        "caja de carnival mango"
       ]
     },
     "c278bacb-005a-453b-9880-6159d3ea3af6": {
@@ -2100,7 +2208,10 @@
         "switch te de raspberry",
         "switch té raspberry",
         "Switch raspberry",
-        "Switch te raspberry"
+        "Switch te raspberry",
+        "switch berry",
+        "switch berry 1400",
+        "switch berry 1.4l"
       ]
     },
     "98ba4fed-d657-40ea-b0a5-c749cb9e5493": {
@@ -2112,7 +2223,358 @@
         "switch lichi",
         "switch te de lichi",
         "Switch lichi mango",
-        "Switch te lichi mango"
+        "Switch te lichi mango",
+        "Switch Te pequeño",
+        "switch te pequeño",
+        "switch té",
+        "switch te"
+      ]
+    },
+    "9a891e60-353b-413c-9d7e-85b5ed932d68": {
+      "nombre_oficial": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml - Cerveza - Bebidas",
+      "alias": [
+        "sixpack corona",
+        "sixpack corona lata",
+        "sixpack corona 269",
+        "sixpack corona pequeña",
+        "six pack corona",
+        "sixpack coronas",
+        "sixpack de corona en lata 269ml"
+      ]
+    },
+    "e99da248-9da7-4d7a-8b1e-450f3c19b022": {
+      "nombre_oficial": "Switch Cóctel de Té Negro",
+      "alias": [
+        "Switch nuevo coctel de te negro",
+        "switch nuevo coctel de te negro",
+        "switch te negro",
+        "coctel te negro"
+      ]
+    },
+    "b84c47d5-9b1f-42e2-8d6a-3b88354712d1": {
+      "nombre_oficial": "Fury Energy Drink 500ml - 500 ml - Energético - Bebidas",
+      "alias": [
+        "fury",
+        "fury 500",
+        "fury 500ml",
+        "fury energy",
+        "fury original",
+        "energizante fury",
+        "Fury",
+        "fury energy drink"
+      ]
+    },
+    "ffa047c3-b166-42d2-a9d6-d70e5740fc13": {
+      "nombre_oficial": "Cubata Pina Colada - 1500 ml - Coctel de Vodka - Bebidas",
+      "alias": [
+        "cubata piña colada",
+        "cubata pina colada",
+        "cubata piña",
+        "cubata pina"
+      ]
+    },
+    "f7375ad9-876b-49e4-866a-36bc975e97ae": {
+      "nombre_oficial": "Whisky Somethings Special - 750 ml - Whisky - Bebidas",
+      "alias": [
+        "something",
+        "something special",
+        "whisky something",
+        "something 750",
+        "something 750ml",
+        "somethings special"
+      ]
+    },
+    "5640ae46-c1f7-406e-a990-26d94c4d21cd": {
+      "nombre_oficial": "Fosforos",
+      "alias": [
+        "fosforo",
+        "fosforos",
+        "Fosforo",
+        "Fosforos",
+        "caja de fosforos",
+        "caja de fosforo"
+      ]
+    },
+    "0c88c850-a333-4e26-aac9-f3a93596f854": {
+      "nombre_oficial": "Agua Dasani pequeña",
+      "alias": [
+        "dasani sabor manzana",
+        "dasani manzana",
+        "Dgua dasani pequeña",
+        "dgua dasani pequeña",
+        "Dgua pequeña dasani"
+      ]
+    },
+    "c58bb242-9937-47df-bbc3-795095c0b1ae": {
+      "nombre_oficial": "Switch Grande XL AMARILLO Maracuyá - 2L - Coctel de Vodka - Bebidas",
+      "alias": [
+        "switch grande maracuya",
+        "switch maracuya grande",
+        "switch grande amarillo",
+        "switch xl maracuya",
+        "switch maracuya 2000",
+        "switch maracuya 2l"
+      ]
+    },
+    "222c7013-4c45-4118-82cd-5345d68538af": {
+      "nombre_oficial": "Aguardiente Espuela Neutro 750ml",
+      "alias": [
+        "espuela neutro",
+        "espuela neutro 750ml",
+        "aguardiente espuela",
+        "espuela",
+        "espuela 750ml",
+        "espuela neutro 750"
+      ]
+    },
+    "8c5ef550-5d3d-4fe6-bb6c-56115bb667ed": {
+      "nombre_oficial": "Vaso Gomichela",
+      "alias": [
+        "vaso gomichela",
+        "gomichela",
+        "vaso de gomichela",
+        "gomichelas",
+        "vasos gomichela",
+        "gomi michelada",
+        "Gomi michelada",
+        "michelada gomi"
+      ]
+    },
+    "48de13c5-e3a6-408d-ab0d-c339ef1bf063": {
+      "nombre_oficial": "Granizo 400g",
+      "alias": [
+        "granizo",
+        "granizo 400g",
+        "c.granizo",
+        "granizo 400"
+      ]
+    },
+    "68b6530b-3f86-4c32-8174-6567f43d2a72": {
+      "nombre_oficial": "Pepsi 2 Litros",
+      "alias": [
+        "pepsi 2l",
+        "pepsi 2 litros",
+        "pepsi 2000",
+        "pepsi de 2 litros",
+        "pepsi 2000ml"
+      ]
+    },
+    "da799d8e-f4e7-4cde-9da9-e5d58340f13c": {
+      "nombre_oficial": "Pack Dasani",
+      "alias": [
+        "pack dasani",
+        "pack da",
+        "pack de agua dasani"
+      ]
+    },
+    "b24f2a6a-9ae8-442e-81ff-00195b21873f": {
+      "nombre_oficial": "Antioqueño pequeño - 375 ml - Aguardiente - Licores",
+      "alias": [
+        "antioqueño pequeño",
+        "antioqueño 375ml",
+        "antioqueños de 375ml",
+        "antioqueño de 375ml",
+        "media de antioqueño",
+        "antioqueño media",
+        "antioqueño 375"
+      ]
+    },
+    "1c031630-da6b-11f1-9be7-ecf4bbcdf398": {
+      "nombre_oficial": "Switch Cóctel Manzana LMC 350ml (Lata)",
+      "alias": [
+        "switch manzana lata",
+        "switch lata manzana",
+        "switch coc apple",
+        "switch apple lata",
+        "switch manzana 350ml",
+        "switch en lata limon"
+      ]
+    },
+    "1c03845a-da6b-11f1-9be7-ecf4bbcdf398": {
+      "nombre_oficial": "Switch Cóctel Tamarindo MG 350ml (Lata)",
+      "alias": [
+        "switch tamarindo lata",
+        "switch lata tamarindo",
+        "switch coc tamarindo",
+        "switch tamarindo 350ml"
+      ]
+    },
+    "1c03b909-da6b-11f1-9be7-ecf4bbcdf398": {
+      "nombre_oficial": "Switch Cóctel Sandía LVD 350ml (Lata)",
+      "alias": [
+        "switch sandia lata",
+        "switch lata sandia",
+        "switch coc sandia",
+        "switch sandia 350ml"
+      ]
+    },
+    "1c03bbe6-da6b-11f1-9be7-ecf4bbcdf398": {
+      "nombre_oficial": "Zhumir Cóctel Naranjilla GB 350ml (Lata)",
+      "alias": [
+        "zhumir naranjilla lata",
+        "zhumir lata naranjilla",
+        "zhumir ck naranjilla",
+        "zhumir naranjilla 350ml"
+      ]
+    },
+    "1c03bdaf-da6b-11f1-9be7-ecf4bbcdf398": {
+      "nombre_oficial": "Zhumir Cóctel Jamaica 350ml (Lata)",
+      "alias": [
+        "zhumir jamaica lata",
+        "zhumir lata jamaica",
+        "zhumir cocktail jamaica",
+        "zhumir jamaica 350ml"
+      ]
+    },
+    "1c03bf54-da6b-11f1-9be7-ecf4bbcdf398": {
+      "nombre_oficial": "Zhumir Cóctel Caipiriña MCY 350ml (Lata)",
+      "alias": [
+        "zhumir caipiriña lata",
+        "zhumir caipirina lata",
+        "zhumir lata caipiriña",
+        "zhumir ck caipiriña",
+        "zhumir caipiriña 350ml"
+      ]
+    },
+    "1c03c0ae-da6b-11f1-9be7-ecf4bbcdf398": {
+      "nombre_oficial": "Zhumir Cóctel Ginger 350ml (Lata)",
+      "alias": [
+        "zhumir ginger lata",
+        "zhumir lata ginger",
+        "zhumir cocktail ginger",
+        "zhumir ginger 350ml",
+        "Zhumir en lata Ginger mule nuevo",
+        "zhumir en lata ginger mule",
+        "zhumir ginger mule",
+        "zhumir en lata zinzi",
+        "zhumir en lata zizi"
+      ]
+    },
+    "25310fb6-b558-4b4b-8b96-4b7aa04a5cf0": {
+      "nombre_oficial": "",
+      "alias": [
+        "Switch tamarindo pequeño",
+        "switch tamarindo pequeño"
+      ]
+    },
+    "b4132360-ed89-46b4-8b23-22e5647a976b": {
+      "nombre_oficial": "",
+      "alias": []
+    },
+    "c12a849f-da6b-11f1-a664-ecf4bbcdf398": {
+      "nombre_oficial": "Gaseosa Tropical 300 ml",
+      "alias": [
+        "Cola Tropical 300 ml",
+        "cola tropical 300 ml",
+        "cola tropical",
+        "tropical 300ml",
+        "tropical 300 ml",
+        "cola personal tropical"
+      ]
+    },
+    "1aa9fd5f-ec50-48f3-ac44-5a4b9192830c": {
+      "nombre_oficial": "PILSENER LIGHT ENLATADA individual pequeña 355ml - 355 ml - Cerveza - Bebidas",
+      "alias": [
+        "pilsener light",
+        "pilsener light lata",
+        "lata pilsener light",
+        "pilsen light",
+        "pilsener light individual"
+      ]
+    },
+    "ff8d4bac-38df-4b31-a5a1-4aa9177f9fa2": {
+      "nombre_oficial": "SIXPACK PILSENER LIGHT - ENLATADA - 355 ml - 355 ml - Cerveza - Bebidas",
+      "alias": [
+        "sixpack pilsener light",
+        "sixpak pilsener light",
+        "six pack pilsener light",
+        "sixpack light",
+        "sixpak light"
+      ]
+    },
+    "e6c6900a-ff21-4679-aa2b-b479ed27c4b8": {
+      "alias": [
+        "1/2 carnival mango",
+        "media carnival mango"
+      ]
+    },
+    "ca990527-3f42-411d-ae07-ca6ffdd91d9a": {
+      "alias": [
+        "Gatorade mandarina grande",
+        "gatorade mandarina grande"
+      ]
+    },
+    "d90add71-9538-4efb-bd71-32a672c379e2": {
+      "nombre_oficial": "Galleta Wafer Tía",
+      "alias": [
+        "galleta wafer",
+        "galletas wafer",
+        "galleta wafer tia",
+        "wafer tia",
+        "wafer",
+        "waffer"
+      ]
+    },
+    "2682062e-58c0-4690-9e53-789bffe00c47": {
+      "nombre_oficial": "SPORADE MANGO PEQUEÑO",
+      "alias": [
+        "sporade mango",
+        "sporade mango pequeño",
+        "sporade de mango",
+        "sporade mango 500",
+        "sporade mango 500ml"
+      ]
+    },
+    "c97b160d-3f78-4ef3-8efb-5d6bbd42d9ad": {
+      "nombre_oficial": "Trident GRANDE Mora Menta",
+      "alias": [
+        "trident grande",
+        "trident grande mora",
+        "trident grande menta",
+        "trident grande sandia",
+        "trident 5s",
+        "trident 60 centavos",
+        "Trident Grande sandia"
+      ]
+    },
+    "42607245-ed3d-11f1-8fb5-ecf4bbcdf398": {
+      "nombre_oficial": "Club no retornable personal 269 ml - Cerveza - Bebidas",
+      "alias": [
+        "club no retornable 269",
+        "club botella 269",
+        "club 269 botella",
+        "club nrb 269"
+      ]
+    },
+    "f95c3ac0-ed3d-11f1-8fb5-ecf4bbcdf398": {
+      "nombre_oficial": "Whisky Old Times Azul Energy Wildberry - 750 ml - Whisky - Bebidas",
+      "alias": [
+        "old times azul",
+        "old times energy",
+        "old times wildberry",
+        "whisky old times azul",
+        "old times azul energy"
+      ]
+    },
+    "559654da-613d-4439-accd-af99033d181a": {
+      "nombre_oficial": "Cerveza Izi enlatada 355ml",
+      "alias": [
+        "cerveza ize",
+        "cerveza 12c"
+      ]
+    },
+    "a68a2b0c-ed40-11f1-8fb5-ecf4bbcdf398": {
+      "nombre_oficial": "Agua Cielo Toronja 600ml - Agua - Bebidas",
+      "alias": [
+        "cielo toronja",
+        "agua cielo toronja",
+        "cielo toronja 600"
+      ]
+    },
+    "65201ae8-c2cc-4ddb-b27d-bb3276972a72": {
+      "nombre_oficial": "Quintuple pequeña sabor a piña",
+      "alias": [
+        "cola quintuple piña personal"
       ]
     }
   },
@@ -2138,9 +2600,9 @@
   "power pequeño azul": "Powerade Mora Azul pequeña",
   "power pequeño verde": "Powerade Manzana Verde pequeña",
   "sporade 1.2 litros": "SPORADE BLANCO MANZANA VERDE grande",
-  "guitig litro": "Agua Guitig grande",
+  "guitig litro": "e772d926-8fed-49b0-863b-71db16af7a51",
   "galleta salticas": "Galleta SALTICAS",
-  "saltica": "Galleta SALTICAS",
+  "saltica": "fcb78294-1f99-4f81-8d98-76324e6c7641",
   "cuerito": "Cueros Grandes",
   "agua pure": "Agua Pure Water",
   "hey fit soda": "Hey FIT Soda Piña Colada (Summer Breeze) - 600 ml",
@@ -2168,5 +2630,219 @@
   "coca cola grande cero azucar": "CocaCola Sin azucar GRANDE",
   "manicho": "Manicho",
   "inka cola": "Inca Kola 900ml",
-  "vive 100 morado": "vive 100 GRANDE Original, borojo, mango"
+  "vive 100 morado": "vive 100 GRANDE Original, borojo, mango",
+  "sixpack corona": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml",
+  "sixpack corona lata": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml",
+  "sixpack corona 269": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml",
+  "sixpack corona pequeña": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml",
+  "six pack corona": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml",
+  "sixpack coronas": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml",
+  "papas mixtas": "Papas Mixtas (De Todito)",
+  "papa mixta": "Papas Mixtas (De Todito)",
+  "de toditas": "Papas Mixtas (De Todito)",
+  "mixto papas": "Papas Mixtas (De Todito)",
+  "papas de todito": "Papas Mixtas (De Todito)",
+  "de todito ": "Papas Mixtas (De Todito)",
+  "plop hot": "Chupete Plop picante hot",
+  "plop picante": "Chupete Plop picante hot",
+  "chupete plop hot": "Chupete Plop picante hot",
+  "chupete plop picante": "Chupete Plop picante hot",
+  "fury": "Fury Energy Drink 500ml",
+  "fury 500": "Fury Energy Drink 500ml",
+  "fury 500ml": "Fury Energy Drink 500ml",
+  "fury energy": "Fury Energy Drink 500ml",
+  "fury original": "Fury Energy Drink 500ml",
+  "energizante fury": "Fury Energy Drink 500ml",
+  "fury energy drink": "Fury Energy Drink 500ml",
+  "cubata piña colada": "Cubata Pina Colada",
+  "cubata pina colada": "Cubata Pina Colada",
+  "cubata piña": "Cubata Pina Colada",
+  "cubata pina": "Cubata Pina Colada",
+  "something": "Whisky Somethings Special",
+  "something special": "Whisky Somethings Special",
+  "whisky something": "Whisky Somethings Special",
+  "something 750": "Whisky Somethings Special",
+  "something 750ml": "Whisky Somethings Special",
+  "somethings special": "Whisky Somethings Special",
+  "johnnie rojo 750ml": "Whisky Johnnie Walker Red Label",
+  "johnnie rojo 750": "Whisky Johnnie Walker Red Label",
+  "platillos galak crunch": "Chocolate en platito PLATILLO",
+  "dorito verde": "DORITOS VERDES LIMON",
+  "galleta amor sabor naranja": "Galleta amor de naranja",
+  "fuze mediano": "Fuze Tea",
+  "fuze grande": "Fuze Tea",
+  "heinek grande lata 473ml": "CERVEZA HEINEKEN ENLATADA GRANDE",
+  "heineke lata 473ml": "CERVEZA HEINEKEN ENLATADA GRANDE",
+  "amper negro": "Bebida energizante ultra amper negro",
+  "carnival sandia": "Cigarrillo Carnival Doble Capsula SANDIA",
+  "sporade manzana grande": "SPORADE BLANCO MANZANA VERDE grande",
+  "vino anthony botella": "Botella vino anthony frambuesa",
+  "switch grande maracuya": "Switch Grande XL AMARILLO Maracuyá",
+  "switch maracuya grande": "Switch Grande XL AMARILLO Maracuyá",
+  "switch grande amarillo": "Switch Grande XL AMARILLO Maracuyá",
+  "switch xl maracuya": "Switch Grande XL AMARILLO Maracuyá",
+  "switch maracuya 2000": "Switch Grande XL AMARILLO Maracuyá",
+  "switch maracuya 2l": "Switch Grande XL AMARILLO Maracuyá",
+  "cola fanta uva 1.35l": "CocaCola Fanta",
+  "agua cielo limonada": "Agua Cielo Limonada 600ml",
+  "chifle de sal": "Chifles de Sal",
+  "switch pequeño lichi mango": "Switch Normal Té Lichi Mango",
+  "switch pequeño tamarindo": "Switch Normal Tamarindo",
+  "switch azul pequeño": "Switch Normal AZUL Bongo Bongo",
+  "agua dasani de manzana": "Agua Dasani pequeña",
+  "carnival de mango": "Cigarrillo Carnival Doble Capsula MANGO",
+  "chupetes picantes": "Chupete Plop picante hot",
+  "haazz": "Caramelo Halls surtidos",
+  "coca cola de 1.35 l": "CocaCola Negra Original",
+  "coca cola de 300 ml": "CocaCola Negra pequeña",
+  "coca cola mediana sin azucar 500ml": "CocaCola Sin azucar zero",
+  "switch berry": "Switch Normal Té Raspberry",
+  "switch berry 1400": "Switch Normal Té Raspberry",
+  "antioqueño litro": "Aguardiente Antioqueño Tapa Azul",
+  "antioqueno litro": "Aguardiente Antioqueño Tapa Azul",
+  "sporade frutas tropicales": "SPORADE BLANCO MANZANA VERDE grande",
+  "sporade tropical": "SPORADE BLANCO MANZANA VERDE grande",
+  "espuela neutro": "Aguardiente Espuela Neutro 750ml",
+  "espuela neutro 750ml": "Aguardiente Espuela Neutro 750ml",
+  "aguardiente espuela": "Aguardiente Espuela Neutro 750ml",
+  "espuela": "Aguardiente Espuela Neutro 750ml",
+  "vaso gomichela": "Vaso Gomichela",
+  "gomichela": "Vaso Gomichela",
+  "vaso de gomichela": "Vaso Gomichela",
+  "gomichelas": "Vaso Gomichela",
+  "chocolate relleno de trago": "CHOCOLATE DE LICOR Pajaro Azul",
+  "panchitos picantes": "Panchitos",
+  "cerveza izi lata 355ml": "Cerveza Izi enlatada 355ml",
+  "chupete plop rojo": "Chupete Plop",
+  "sixpack de modelo": "Cerveza Modelo Especial botella pequeña",
+  "sixpack de corona en lata 473ml": "Cerveza ENLATADA Corona Extra grande",
+  "ron bacardi de 700ml": "Ron Bacardi pequeño",
+  "tomix": "Chicle Tumix",
+  "agua pura": "Agua Pure Water",
+  "granizo": "Granizo 400g",
+  "granizo 400g": "Granizo 400g",
+  "pepsi 2l": "Pepsi 2 Litros",
+  "pepsi 2 litros": "Pepsi 2 Litros",
+  "pack dasani": "Pack Dasani",
+  "pack da": "Pack Dasani",
+  "kichito": "ecd2b4b3-891d-4d05-ab46-d339c1cb24f6",
+  "Kichito": "ecd2b4b3-891d-4d05-ab46-d339c1cb24f6",
+  "mentolado malboro": "b8caca1b-f248-4fb9-a8de-b1608ad8ac67",
+  "Mentolado Malboro": "b8caca1b-f248-4fb9-a8de-b1608ad8ac67",
+  "gelatina zhunio": "804613ee-cb11-4d77-8164-bd8956598324",
+  "gelatina zhumir": "804613ee-cb11-4d77-8164-bd8956598324",
+  "cervezas enlatadas izi 355cm3": "559654da-613d-4439-accd-af99033d181a",
+  "izi 355": "559654da-613d-4439-accd-af99033d181a",
+  "guitig pequeno": "885098a3-914c-4664-99ec-b0cd1050ecb3",
+  "guitig pequeño": "885098a3-914c-4664-99ec-b0cd1050ecb3",
+  "amor clasica": "Galleta amor de vainilla",
+  "amor clásica": "Galleta amor de vainilla",
+  "galleta amor clasica": "Galleta amor de vainilla",
+  "galleta amor clásica": "Galleta amor de vainilla",
+  "dinamita dorito": "4d27da82-1792-4b64-8788-4d15e362aa54",
+  "guitig 1 litro": "e772d926-8fed-49b0-863b-71db16af7a51",
+  "coca cola zero azuc. 1.8l": "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c",
+  "coca cola zero azuc 1.8l": "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c",
+  "coca cola zero azuc": "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c",
+  "club en lata 473 ml": "b1def133-265d-4c09-aa4b-f8a601bfc9d2",
+  "club en lata 473": "b1def133-265d-4c09-aa4b-f8a601bfc9d2",
+  "zhumir en lata ginger mule nuevo": "1c03c0ae-da6b-11f1-9be7-ecf4bbcdf398",
+  "zhumir en lata ginger mule": "1c03c0ae-da6b-11f1-9be7-ecf4bbcdf398",
+  "zhumir ginger mule": "1c03c0ae-da6b-11f1-9be7-ecf4bbcdf398",
+  "malboro blanco": "ed74d683-c246-483d-bf71-f3aaab3a8eca",
+  "agua cielo grande": "b308606c-7628-4efb-9b52-a1eb4639a229",
+  "gatorade grande verde": "815bdbba-b045-4114-9cbc-8234d0285e8a",
+  "chupete plop morado": "3abe1e8c-4e2c-4548-a444-409abd0dc342",
+  "cola tropical 300 ml": "c12a849f-da6b-11f1-a664-ecf4bbcdf398",
+  "cola tropical": "c12a849f-da6b-11f1-a664-ecf4bbcdf398",
+  "tropical 300ml": "c12a849f-da6b-11f1-a664-ecf4bbcdf398",
+  "tropical 300 ml": "c12a849f-da6b-11f1-a664-ecf4bbcdf398",
+  "pilsener light": "PILSENER LIGHT ENLATADA individual pequeña 355ml",
+  "pilsen light": "PILSENER LIGHT ENLATADA individual pequeña 355ml",
+  "sixpack pilsener light": "SIXPACK PILSENER LIGHT - ENLATADA - 355 ml",
+  "sixpak pilsener light": "SIXPACK PILSENER LIGHT - ENLATADA - 355 ml",
+  "sabiloe": "cdce0180-4f61-4372-9b93-dfedd2563b37",
+  "galleta saltica": "fcb78294-1f99-4f81-8d98-76324e6c7641",
+  "galletas saltica": "fcb78294-1f99-4f81-8d98-76324e6c7641",
+  "caja de fosforos": "5640ae46-c1f7-406e-a990-26d94c4d21cd",
+  "caja de fosforo": "5640ae46-c1f7-406e-a990-26d94c4d21cd",
+  "1/2 carnival mango": "e6c6900a-ff21-4679-aa2b-b479ed27c4b8",
+  "media carnival mango": "e6c6900a-ff21-4679-aa2b-b479ed27c4b8",
+  "entera de mango": "baba75fa-c361-48ac-8acf-4606845fc0be",
+  "caja de carnival mango": "baba75fa-c361-48ac-8acf-4606845fc0be",
+  "mani criss": "d3e55504-a66e-4dc7-adfe-4a9783f9022e",
+  "mani cris": "d3e55504-a66e-4dc7-adfe-4a9783f9022e",
+  "de todito": "4adbc00f-4dfd-4a54-8814-917751805302",
+  "detodito": "4adbc00f-4dfd-4a54-8814-917751805302",
+  "gatorade mandarina grande": "ca990527-3f42-411d-ae07-ca6ffdd91d9a",
+  "coca cola zero azucar 1.8l": "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c",
+  "coca cola zero azucar 1.82": "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c",
+  "coca cola zero 1.8l": "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c",
+  "coca cola zero 1.8": "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c",
+  "electrolit fresa": "68ff7d6c-37f7-42a8-aa64-53d2e4baa441",
+  "electrolit de fresa": "68ff7d6c-37f7-42a8-aa64-53d2e4baa441",
+  "electrolit fresa 625ml": "68ff7d6c-37f7-42a8-aa64-53d2e4baa441",
+  "suero electrolit fresa": "68ff7d6c-37f7-42a8-aa64-53d2e4baa441",
+  "hey fit toronja camu camu": "e7491a42-161c-418a-a51a-dd4c7316d053",
+  "hey fit toronja": "e7491a42-161c-418a-a51a-dd4c7316d053",
+  "hey fit camu camu": "e7491a42-161c-418a-a51a-dd4c7316d053",
+  "hey fit tango twist": "e7491a42-161c-418a-a51a-dd4c7316d053",
+  "tango twist": "e7491a42-161c-418a-a51a-dd4c7316d053",
+  "trj camu": "e7491a42-161c-418a-a51a-dd4c7316d053",
+  "gaseosa hey fit toronja": "e7491a42-161c-418a-a51a-dd4c7316d053",
+  "cola fiora 1.35 l": "bd25ee4b-196c-4464-a45a-202f80a7966b",
+  "sen tea": "068b3cc0-829f-4fe7-bb5c-1f25f1ee6af2",
+  "sens te": "068b3cc0-829f-4fe7-bb5c-1f25f1ee6af2",
+  "cola gallito personal uva": "d1e3c6c0-3cc2-4d81-bf90-f65da93c4682",
+  "gallito uva": "d1e3c6c0-3cc2-4d81-bf90-f65da93c4682",
+  "chicle agogo": "193d2c5b-60eb-4d49-a7a9-4395155a4da4",
+  "aguardiente pequeno gavilan": "284e9f7f-e3cd-4217-b073-48cbc8c1593d",
+  "aguardiente gavilan pequeno": "284e9f7f-e3cd-4217-b073-48cbc8c1593d",
+  "salticas": "fcb78294-1f99-4f81-8d98-76324e6c7641",
+  "fuze tea 1l": "660b245a-efe2-4a45-a88c-8717adac4350",
+  "fuze tea 1 litro": "660b245a-efe2-4a45-a88c-8717adac4350",
+  "fuze tea grande": "660b245a-efe2-4a45-a88c-8717adac4350",
+  "fuze tea 1000ml": "660b245a-efe2-4a45-a88c-8717adac4350",
+  "fuze tea 550ml": "7b78e093-184b-412c-8bc4-eb847c52aa83",
+  "fuze tea mediano": "7b78e093-184b-412c-8bc4-eb847c52aa83",
+  "fuze tea personal": "7b78e093-184b-412c-8bc4-eb847c52aa83",
+  "galleta wafer": "Galleta Wafer Tía",
+  "galletas wafer": "Galleta Wafer Tía",
+  "galleta wafer tia": "Galleta Wafer Tía",
+  "wafer tia": "Galleta Wafer Tía",
+  "wafer": "Galleta Wafer Tía",
+  "waffer": "Galleta Wafer Tía",
+  "katabum": "Kataboom sabores surtidos",
+  "cola spray grande": "CocaCola Sprite",
+  "coca cola 2.75 l zero azuc": "Coca Cola zero sin azucar grande",
+  "coca cola 2.75l zero": "Coca Cola zero sin azucar grande",
+  "trident mediano azul": "Trident Mediano Mora Menta",
+  "1/2 elefante": "Media caja de cigarrillo Elephant",
+  "jhony rojo": "Whisky Johnnie Walker Red Label",
+  "chocolates de pajaro azul": "CHOCOLATE DE LICOR Pajaro Azul",
+  "botellas de agua tesalia": "Agua Tesalia 6 Litros",
+  "hey fit": "Hey FIT Soda Toronja Camu Camu (Tango Twist) - 600 ml",
+  "sporade blanco pequeno": "SPORADE BLANCO MANZANA VERDE PEQUEÑO",
+  "sporade blanco grande": "SPORADE BLANCO MANZANA VERDE grande",
+  "corona en lata 269 ml": "Cerveza Corona Enlatada regular",
+  "dorito morado": "DORITOS MORADO PICANTE",
+  "doritos morado": "DORITOS MORADO PICANTE",
+  "cuero": "Cueros Grandes",
+  "cueros": "Cueros Grandes",
+  "galleta galapaguitos": "GALLETAS GALAPAGOS",
+  "galapaguitos": "GALLETAS GALAPAGOS",
+  "zhumir en lata": "Zhumir Cóctel Naranjilla GB 350ml (Lata)",
+  "switch en lata": "Switch Cóctel Manzana LMC 350ml (Lata)",
+  "sixpak de pilsener lata 269 ml": "SIXPACK PILSENER - ENLATADA - pequeña",
+  "sporade mango": "SPORADE MANGO PEQUEÑO",
+  "sporade mango pequeño": "SPORADE MANGO PEQUEÑO",
+  "sporade de mango": "SPORADE MANGO PEQUEÑO",
+  "sporade mango 500": "SPORADE MANGO PEQUEÑO",
+  "sporade mango 500ml": "SPORADE MANGO PEQUEÑO",
+  "trident grande": "Trident GRANDE Mora Menta",
+  "trident grande mora": "Trident GRANDE Mora Menta",
+  "trident grande menta": "Trident GRANDE Mora Menta",
+  "trident grande sandia": "Trident GRANDE Mora Menta",
+  "trident 5s": "Trident GRANDE Mora Menta",
+  "trident 60 centavos": "Trident GRANDE Mora Menta"
 }

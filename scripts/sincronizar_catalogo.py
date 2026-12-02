@@ -31,9 +31,10 @@ def guardar_catalogo(productos_lista, ruta_destino="catalogo_cache.json"):
 if __name__ == "__main__":
     if len(sys.argv) > 1:
         with open(sys.argv[1], "r", encoding="utf-8") as f:
-            data = json.load(f)
-            if isinstance(data, dict) and "products" in data:
-                data = list(data["products"].values())
-            guardar_catalogo(data)
+            content = f.read().lstrip()
+        data, _ = json.JSONDecoder().raw_decode(content)
+        if isinstance(data, dict) and "products" in data:
+            data = list(data["products"].values())
+        guardar_catalogo(data)
     else:
         print("Uso: python3 scripts/sincronizar_catalogo.py <archivo_json_o_datos>")

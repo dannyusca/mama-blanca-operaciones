@@ -42,7 +42,7 @@ from decimal import Decimal, ROUND_HALF_UP
 # Debe coincidir con SERVER_HOUR del backend (corte de jornada: antes de esta hora cuenta para el dia anterior)
 CUTOFF_HOUR = 6
 # Salto maximo permitido entre dos marcas consecutivas (minutos); mas que eso se considera un error de lectura
-MAX_GAP_MIN = 240
+MAX_GAP_MIN = 300
 
 MARK_RE = re.compile(r"^\s*(\d{1,2})\s*[:.hH]?\s*(\d{2})\s*$")
 
@@ -56,6 +56,8 @@ def parse_mark(raw):
     if not m:
         raise HorasError(f"Marca de hora ilegible: '{raw}'")
     h, mi = int(m.group(1)), int(m.group(2))
+    if h == 24 and mi <= 59:
+        h = 0
     if h > 23 or mi > 59:
         raise HorasError(f"Marca de hora invalida: '{raw}'")
     return h, mi

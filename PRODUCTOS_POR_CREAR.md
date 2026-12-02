@@ -25,4 +25,19 @@ Este archivo registra los productos detectados en las notas de venta que no exis
 | 13| `Cubata mora azul` | `Cubata Mora Azul` | ✅ Creado |
 | 14| `Switch Té Raspberry` | `Switch Normal Té Raspberry` | ✅ Creado |
 | 15| `Switch Té Lichi Mango` | `Switch Normal Té Lichi Mango` | ✅ Creado |
-
+| 16| `Switch nuevo coctel de te negro` | `Switch Cóctel de Té Negro` | ✅ Creado |
+| 17| `Vino Anthony Sangria` | `Botella vino anthony sangria` | ✅ Creado |
+| 18| `Cerveza Izi lata 355ml` | `Cerveza Izi enlatada 355ml` | ✅ Creado |
+| 19| `Espuela neutro 750ml` | `Aguardiente Espuela Neutro 750ml` | ✅ Creado |
+| 20| `Vaso Gomichela` | `Vaso Gomichela` | ✅ Creado |
+| 21| `Aguardiente caña manabita pequeño` | `Aguardiente Caña Manabita pequeño 375ml` | ✅ Creado |
+| 21| `Granizo 400g` | `Granizo 400g` | ✅ Creado |
+| 22| `Pepsi 2 Litros` | `Pepsi 2 Litros` | ✅ Creado |
+| 23| `Pack Dasani` | `Pack Dasani` | ✅ Creado |
+| 24| `Cola Tropical 300 ml` | `Gaseosa Tropical 300 ml` | ✅ Creado |
+| 25| `Electrolit fresa 625ml` | `ELECTROLIT FRESA` | ✅ Creado |
+| 26| `Hey FIT Toronja Camu Camu 600ml` | `Hey FIT Soda Toronja Camu Camu (Tango Twist) - 600 ml` | ✅ Creado |
+| 27| `GALL WA` (Tía) | `Galleta Wafer Tía` | ✅ Creado |
+| 28| `SPRIDE MNGO 500 ML` (Santamaría) | `SPORADE MANGO PEQUEÑO` | ✅ Creado |
+| 29| `sporade pequeño naranja` | *Pendiente por crear (`Sporade Naranja Pequeño`)* | ⏳ Pendiente |
+| 30| `Sporade Grande rojo` | *Pendiente por crear (`Sporade Rojo Grande`)* | ⏳ Pendiente |

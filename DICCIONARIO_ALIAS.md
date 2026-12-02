@@ -61,6 +61,7 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `5eb09fbe-9b7f-11f1-a664-ecf4bbcdf398` | Agua Tesalia 6 Litros - 6 litro - Agua - Bebidas | `tesalia 6 litros`, `tesalia 6l`, `agua tesalia 6 litros`, `botellon tesalia`, `Galon de Agua tesalia`, `galon tesalia`, `bidon tesalia` |
 | `7784c0b1-9bda-11f1-a664-ecf4bbcdf398` | Galleta amor de limón - 1 unidad - Galleta - Confitería | `amor limon`, `galleta amor limon`, `amor de limon`, `Galleta amor limon`, `galleta amor de limon` |
 | `7784e487-9bda-11f1-a664-ecf4bbcdf398` | Galleta amor de naranja - 1 unidad - Galleta - Confitería | `amor naranja`, `galleta amor naranja`, `amor de naranja`, `Galleta amor naranja`, `galleta amor de naranja` |
+| `f4d64f24-f9f4-4d44-989b-bc8885e28aef` | Galleta amor de vainilla - 1 unidad - Galleta - Confitería | `amor vainilla`, `galleta amor vainilla`, `amor clasica`, `galleta amor clasica`, `amor clásica`, `galleta amor clásica` |
 | `5de4dd1d-9bdc-11f1-a664-ecf4bbcdf398` | AGUA SCHWEPPES CON GAS - 1.35L / 1L - Refresco - Bebidas | `Schweppes 1 litro agua con gas`, `schweppes 1l`, `schweppes grande`, `schweppes 1.35` |
 | `5de4e45c-9bdc-11f1-a664-ecf4bbcdf398` | Caja entera de Cigarrillos Carnival SANDIA - 1 unidad - Cigarrillo - Confitería | `Entera carnival sandia`, `caja entera carnival sandia`, `carnival sandia entera` |
 | `5de4e649-9bdc-11f1-a664-ecf4bbcdf398` | SIXPACK CLUB - ENLATADA - pequeña 269 ml - Cerveza - Bebidas | `Sixpak lata 269ml club`, `sixpack club 269`, `sixpack club pequeña` |
@@ -72,6 +73,7 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `5de51007-9bdc-11f1-a664-ecf4bbcdf398` | Fioravanti Mediana Fresa - 500 ml - Refresco - Bebidas | `Fioravanti mediano`, `fioravanti 500ml`, `fio mediana` |
 | `5de51147-9bdc-11f1-a664-ecf4bbcdf398` | Papas Finas Hierbas Grande - 130 gr - Papas - Snacks | `Papas Finas Hierbas Grande`, `papas finas hierbas`, `papa finas hierbas` |
 | `e794afd4-a99f-11f1-8fce-ecf4bbcdf398` | Hey FIT Soda Piña Colada (Summer Breeze) - 600 ml - Refresco - Bebidas | `Hey fit`, `hey fit piña`, `hey fit piña colada`, `hey fit soda`, `summer breeze`, `piña coco hey fit`, `hey fit 600`, `HeyFIT Soda`, `Hey FIT Soda`, `heyfit`, `soda piña colada`, `Hey Fit`, `hey fit`, `Hey Fit Soda` |
+| `e7491a42-161c-418a-a51a-dd4c7316d053` | Hey FIT Soda Toronja Camu Camu (Tango Twist) - 600 ml | `Hey fit toronja`, `hey fit toronja camu camu`, `tango twist`, `trj camu`, `hey fit camu camu`, `gaseosa hey fit toronja` |
 | `7b9ee17a-a9af-11f1-8fce-ecf4bbcdf398` | Zhumir Grande Manzana Verde - 700 ml - Aguardiente - Bebidas | `zhumir manzana`, `zhumir green apple`, `zhumir manzana verde`, `zhumir grande manzana`, `zhumir manzana verde green apple` |
 | `5de51f15-9bdc-11f1-a664-ecf4bbcdf398` | Botella vino anthony frambuesa - 750 ml - Vino - Bebidas | `Vino Anthony botella Frambuesa`, `vino anthony frambuesa`, `anthony frambuesa botella`, `Vino Anthony botella`, `vino anthony botella`, `botella vino anthony`, `Vino Anthony de botella` |
 | `2b972230-24f6-4b1c-9077-6a7eebbca5ef` | CocaCola Sprite - 1350 ml - Refresco - Bebidas | `cola Spray grande`, `cola spray`, `sprite 1350`, `Cola Spray Grande`, `sprite grande` |
@@ -115,7 +117,7 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `5d1dfe2a-c9b1-421e-b7b0-8cf19a29e680` | Botella vino anthony mora - 750 ml - Vino - Bebidas | `Vino Anthony de botella mora`, `anthony mora botella`, `vino anthony botella mora`, `vino anthony mora botella`, `vino anthony botella` |
 | `ee10c2cc-ec65-4797-b194-802af47826ea` | Galleta Oreo Vainilla Grande - 1 unidad - Galleta - Confitería | `Galleta oreo`, `oreo grande`, `oreo`, `oreo de vainilla`, `oreo vainilla grande`, `galleta oreo grande`, `galleta oreo` |
 | `6926c10c-7f38-46dc-89c7-cf4197eca8e8` | CARAMELO JAAZZ - 1 unidad - Caramelo - Confitería | `Jaazz`, `jaazz`, `caramelo jaazz`, `Juazz`, `Duari`, `jaaz`, `juazz`, `5 juazz`, `juaz` |
-| `654c3db4-1acb-41b6-a626-da8d4078a3f3` | Chupete Plop picante hot - 1 unidad - Chupete - Confitería | `chupete picante`, `plop picante`, `chupetes picantes`, `chupete plop picante` |
+| `654c3db4-1acb-41b6-a626-da8d4078a3f3` | Chupete Plop picante hot - 1 unidad - Chupete - Confitería | `chupete picante`, `plop picante`, `chupetes picantes`, `chupete plop picante`, `plop hot`, `chupete plop hot` |
 | `0d529a7f-fe82-4e84-b1c9-7bf99966fbf4` | Plop Chupete Neon Led - 1 unidad - Chupete - Confitería | `chupetes led`, `chupete led`, `plop neon led`, `Chupetes led`, `Chupete led`, `chupete plop glow`, `plop glow`, `chupete plop led` |
 | `40e95b4f-69e7-4d9a-8a55-cc13d9941191` | Heineken Enlatada - 269 ml - Cerveza - Bebidas | `Heineke lata 269ml`, `heineken 269 lata`, `heineken enlatada 269`, `Heineken - lata 269 ml`, `heineken lata 269`, `heineken 269` |
 | `9053d302-712d-4f30-b5e6-34bc033b7832` | 220V Storm - 600 ml - Energético - Bebidas | `220V grande`, `220v storm grande`, `220 grande`, `220v grande`, `220V Grande` |
@@ -190,12 +192,13 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `9fe121b8-4fbb-461c-9aac-3600e532a5a1` | Zhumir Pequeño Seco - 375 cm3 - Licor - Bebidas | `Zhumir seco pequeño`, `zhumir seco pequeño`, `zhumir seco`, `Zhumir pequeño seco` |
 | `5fc7fd0a-b2e8-4e2a-bd8f-687109d25faf` | CocaCola Fanta - 1.35 - Refresco - Bebidas | `Cola Fanta sabor a uva`, `cola fanta`, `fanta uva` |
 | `f44fb4a6-8082-435b-82b6-7ef4d8b87c7c` | CocaCola Sin azucar GRANDE - 1.8L - Refresco - Bebidas | `coca cola zero sin azucar 1.8L`, `coca cola sin azucar 1.8L`, `coca cola zero 1 lt` |
-| `4adbc00f-4dfd-4a54-8814-917751805302` | Papas Mixtas (De Todito) - 100 gr - Snacks | `De todito`, `de todito`, `detodito`, `todito` |
+| `4adbc00f-4dfd-4a54-8814-917751805302` | Papas Mixtas (De Todito) - 100 gr - Snacks | `De todito`, `de todito`, `detodito`, `todito`, `papas mixtas`, `papa mixta`, `de toditas`, `mixto papas` |
 | `69bd6180-a923-4612-af66-90245a63a509` | PILSENER ENLATADA individual mediana | `Pilsener en lata 473 ml`, `pilsener en lata 473 ml`, `pilsener lata 473`, `pilsener 473`, `pilsener lata 473 ml` |
 | `980fb517-f383-4a18-b2b1-e90e0832767c` | SIXPACK PILSENER - ENLATADA - mediana | `Sixpak de pilsener lata 473 ml`, `sixpack pilsener lata 473`, `sixpak pilsener 473` |
 | `1d331117-16a1-4cc7-a016-dc9d3bd92f1b` | SIXPACK CLUB  - ENLATADA - grande | `Sixpak de club de 473 ml`, `sixpack club lata 473`, `sixpack club 473 ml`, `sixpak de club de 473 ml`, `sixpack club 473` |
 | `a8658b12-e227-4ede-9b95-0747af4f185f` | Powerade Mora Azul - GRANDE | `Power Grande azul`, `power grande azul`, `powerade azul grande` |
 | `ab7b6c99-630f-426f-84b7-9b53dd274a7d` | ELECTROLIT UVA | `Electrolit de uva`, `electrolit uva`, `electrolit de uva` |
+| `68ff7d6c-37f7-42a8-aa64-53d2e4baa441` | ELECTROLIT FRESA | `Electrolit fresa`, `electrolit de fresa`, `electrolit fresa 625ml`, `suero electrolit fresa` |
 | `4b3d89b0-e68e-472e-8e5f-dc43479063e0` | Licor de Agave Canijo Spicy Tamarindo Alc 28% | `Canijo de tamarindo`, `canijo tamarindo`, `canijo spicy tamarindo`, `canijo` |
 | `1329fd97-6c22-4e7d-943f-6b87191b8fff` | Aguardiente Antioqueño Tapa Azul | `Aguardiente Antioqueño 1 litro`, `antioqueno 1 litro`, `antioqueno tapa azul 1l` |
 | `a41d8029-6120-482b-a801-7e5676110001` | Agua Cielo Limonada 600ml - 600 ml - Agua - Bebidas | `cielo limonada`, `agua cielo limonada`, `cielo limon` |
@@ -216,3 +219,140 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 | `4010b5e1-bdd8-404a-803c-4df9ca764715` | Galleta Mini Chips Ahoy - 40 gr - Galleta - Confitería | `mini chips`, `Mini chips`, `galleta mini chips` |
 | `c278bacb-005a-453b-9880-6159d3ea3af6` | Switch Normal Té Raspberry - 1.4L - Coctel de Vodka - Bebidas | `switch te raspberry`, `switch raspberry`, `switch te de raspberry`, `switch té raspberry`, `Switch raspberry`, `Switch te raspberry` |
 | `98ba4fed-d657-40ea-b0a5-c749cb9e5493` | Switch Normal Té Lichi Mango - 1.4L - Coctel de Vodka - Bebidas | `switch te lichi mango`, `switch lichi mango`, `switch te mango lichi`, `switch lichi`, `switch te de lichi`, `Switch lichi mango`, `Switch te lichi mango` |
+| `9a891e60-353b-413c-9d7e-85b5ed932d68` | SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml | `sixpack corona`, `sixpack corona lata`, `sixpack corona 269`, `sixpack corona pequeña`, `six pack corona`, `sixpack coronas` |
+| `b84c47d5-9b1f-42e2-8d6a-3b88354712d1` | Fury Energy Drink 500ml - 500 ml - Energético - Bebidas | `fury`, `fury 500`, `fury energy`, `fury original`, `energizante fury` |
+| `ffa047c3-b166-42d2-a9d6-d70e5740fc13` | Cubata Pina Colada - 1500 ml - Coctel de Vodka - Bebidas | `cubata piña colada`, `cubata pina colada` |
+| `f7375ad9-876b-49e4-866a-36bc975e97ae` | Whisky Somethings Special - 750 ml - Whisky - Bebidas | `something`, `something special`, `whisky something`, `something 750` |
+
+### Nuevos Alias Aprendidos (24 de Octubre 2026)
+* `platillos galak crunch` -> Chocolate en platito PLATILLO
+* `dorito verde` -> DORITOS VERDES LIMON
+* `galleta amor sabor naranja` -> Galleta amor de naranja
+* `fuze mediano` -> Fuze Tea
+* `fuze grande` -> Fuze Tea
+* `heinek grande lata 473ml` / `heineke lata 473ml` -> CERVEZA HEINEKEN ENLATADA GRANDE
+* `amper negro` -> Bebida energizante ultra amper negro
+* `carnival sandia` -> Cigarrillo Carnival Doble Capsula SANDIA
+* `sporade manzana grande` -> SPORADE BLANCO MANZANA VERDE grande
+* `vino anthony botella` -> Botella vino anthony frambuesa
+| `c58bb242-9937-47df-bbc3-795095c0b1ae` | Switch Grande XL AMARILLO Maracuyá - 2L - Coctel de Vodka - Bebidas | `switch grande maracuya`, `switch maracuya grande`, `switch grande amarillo`, `switch xl maracuya` |
+
+### Nuevos Alias Aprendidos (26-28 de Octubre 2026)
+* `cola fanta uva 1.35l` -> CocaCola Fanta
+* `agua cielo limonada` -> Agua Cielo Limonada 600ml
+* `chifle de sal` -> Chifles de Sal
+* `switch pequeño lichi mango` -> Switch Normal Té Lichi Mango
+* `switch pequeño tamarindo` -> Switch Normal Tamarindo
+* `switch azul pequeño` -> Switch Normal AZUL Bongo Bongo
+* `agua dasani de manzana` -> Agua Dasani pequeña
+* `carnival de mango` -> Cigarrillo Carnival Doble Capsula MANGO
+* `chupetes picantes` -> Chupete Plop picante hot
+* `haazz` -> Caramelo Halls surtidos
+* `coca cola de 1.35 l` -> CocaCola Negra Original
+* `coca cola de 300 ml` -> CocaCola Negra pequeña
+* `coca cola mediana sin azucar 500ml` -> CocaCola Sin azucar zero
+
+### Nuevos Alias Aprendidos (31 de Octubre - 3 de Noviembre 2026)
+* `switch berry` / `switch berry 1400` -> Switch Normal Té Raspberry (1.4L)
+* `antioqueño litro` / `antioqueno litro` -> Aguardiente Antioqueño Tapa Azul (1L)
+* `switch maracuya 2000` / `switch maracuya 2l` -> Switch Grande XL AMARILLO Maracuyá (2L)
+* `dasani 6050` -> Agua dasani grande de galón (6.05L)
+* `sporade frutas tropicales` / `sporade tropical` -> SPORADE BLANCO MANZANA VERDE grande (1.2L)
+* `espuela neutro` / `aguardiente espuela` -> Aguardiente Espuela Neutro 750ml
+* `vaso gomichela` / `gomichela` / `gomi michelada` -> Vaso Gomichela
+* `granizo` / `granizo 400g` -> Granizo 400g
+* `pepsi 2l` / `pepsi 2 litros` -> Pepsi 2 Litros
+* `pack dasani` / `pack da` -> Pack Dasani
+
+### Nuevos Alias Aprendidos (29 de Octubre 2026)
+* `chocolate relleno de trago` -> CHOCOLATE DE LICOR Pajaro Azul
+* `panchitos picantes` -> Panchitos
+* `cerveza izi lata 355ml` -> Cerveza Izi enlatada 355ml
+* `chupete plop rojo` -> Chupete Plop
+* `sixpack de modelo` -> Cerveza Modelo Especial botella pequeña
+* `sixpack de corona en lata 473ml` -> Cerveza ENLATADA Corona Extra grande
+* `ron bacardi de 700ml` -> Ron Bacardi pequeño
+* `tomix` -> Chicle Tumix
+* `agua pura` -> Agua Pure Water
+* `chupete led` -> Plop Chupete Neon Led
+
+### Nuevos Alias Aprendidos (04 de Noviembre 2026)
+* `cervezas enlatadas izi 355cm3` / `izi 355` -> Cerveza Izi enlatada 355ml
+* `kichito` -> Kchitos naturales y picantes
+* `mentolado malboro` -> Marlboro Fusion Doble Capsula
+* `gelatina zhumir` / `gelatina zhunio` -> Gomitas zhumir Jellys individuales
+* `guitig pequeno` -> Agua Guitig pequeña
+
+### Nuevos Alias y Productos Aprendidos (07 de Noviembre 2026)
+* `heineken 473ml` / `heineken lata grande` -> CERVEZA HEINEKEN ENLATADA GRANDE
+* `cuero papitos` / `cueritos papitos` / `cuero` -> Cueros Grandes
+* `jagguer 700ml` / `jagguer` -> Jager Meister
+* `antioqueño de 375ml` / `antioqueños de 375ml` / `antioqueño pequeño` -> Antioqueño pequeño
+* `switch manzana lata` / `switch coc apple` -> Switch Cóctel Manzana LMC 350ml (Lata)
+* `switch tamarindo lata` / `switch coc tamarindo` -> Switch Cóctel Tamarindo MG 350ml (Lata)
+* `switch sandia lata` / `switch coc sandia` -> Switch Cóctel Sandía LVD 350ml (Lata)
+* `zhumir naranjilla lata` / `zhumir ck naranjilla` -> Zhumir Cóctel Naranjilla GB 350ml (Lata)
+* `zhumir jamaica lata` / `zhumir cocktail jamaica` -> Zhumir Cóctel Jamaica 350ml (Lata)
+* `zhumir caipiriña lata` / `zhumir ck caipiriña` -> Zhumir Cóctel Caipiriña MCY 350ml (Lata)
+* `zhumir ginger lata` / `zhumir cocktail ginger` -> Zhumir Cóctel Ginger 350ml (Lata)
+
+| `c12a849f-da6b-11f1-a664-ecf4bbcdf398` | Gaseosa Tropical 300 ml | `Cola Tropical 300 ml`, `cola tropical`, `tropical 300ml` |
+| `1c03c0ae-da6b-11f1-9be7-ecf4bbcdf398` | Zhumir Cóctel Ginger 350ml (Lata) | `Zhumir en lata Ginger mule nuevo`, `zhumir en lata ginger mule`, `zhumir ginger mule` |
+| `1aa9fd5f-ec50-48f3-ac44-5a4b9192830c` | PILSENER LIGHT ENLATADA individual pequeña 355ml | `pilsener light`, `pilsener light lata`, `lata pilsener light`, `pilsen light` |
+| `ff8d4bac-38df-4b31-a5a1-4aa9177f9fa2` | SIXPACK PILSENER LIGHT - ENLATADA - 355 ml | `sixpack pilsener light`, `sixpak pilsener light`, `six pack pilsener light`, `sixpack light` |
+
+### Nuevos Alias Aprendidos (10 y 11 de Noviembre 2026)
+* `cola fiora 1.35 l` -> CocalCola Fioravanti Fresa 1.35L (`bd25ee4b-196c-4464-a45a-202f80a7966b`)
+* `sen tea` / `sens te` -> SENS TE LIMON (`068b3cc0-829f-4fe7-bb5c-1f25f1ee6af2`)
+* `cola gallito personal uva` / `gallito uva` -> Quintuple pequeña sabor a uva (`d1e3c6c0-3cc2-4d81-bf90-f65da93c4682`)
+* `chicle agogo` -> Chicle Agogo Menta (`193d2c5b-60eb-4d49-a7a9-4395155a4da4`)
+* `salticas` -> Galleta SALTICAS (`fcb78294-1f99-4f81-8d98-76324e6c7641`)
+* `aguardiente pequeno gavilan` -> Aguardiente gavilán de caña (`284e9f7f-e3cd-4217-b073-48cbc8c1593d`)
+
+### Nuevos Alias Aprendidos (14 y 15 de Noviembre 2026)
+* `galleta wafer` / `galletas wafer` / `wafer tia` / `galleta wafer tia` -> Galleta Wafer Tía (`d90add71-9538-4efb-bd71-32a672c379e2`)
+
+### Nuevos Alias Aprendidos (19 al 21 de Noviembre 2026)
+* `sporade mango` / `sporade mango pequeño` / `sporade de mango` -> SPORADE MANGO PEQUEÑO (`2682062e-58c0-4690-9e53-789bffe00c47`)
+* `trident grande` / `trident 5s` / `trident grande mora` -> Trident GRANDE Mora Menta (`c97b160d-3f78-4ef3-8efb-5d6bbd42d9ad`)
+
+### Nuevos Alias y Productos Aprendidos (30 de Noviembre 2026 - Facturas)
+* `chupete plop fresa acida` / `plop fresa acida` -> Chupete Plop / Fresa Ácida (`3abe1e8c-4e2c-4548-a444-409abd0dc342`)
+* `club no retornable 269` / `club botella 269` / `club nrb 269` -> Club no retornable personal 269 ml (`42607245-ed3d-11f1-8fb5-ecf4bbcdf398`)
+* `old times azul` / `old times energy` / `old times wildberry` -> Whisky Old Times Azul Energy Wildberry (`f95c3ac0-ed3d-11f1-8fb5-ecf4bbcdf398`)
+* `cielo toronja` / `agua cielo toronja` -> Agua Cielo Toronja 600ml (`a68a2b0c-ed40-11f1-8fb5-ecf4bbcdf398`)
+
+### Nuevos Alias Aprendidos (20-21 de Noviembre 2026)
+* `hey fit soda` -> Hey FIT Soda Piña Colada (Summer Breeze) - 600 ml (`e794afd4-a99f-11f1-8fce-ecf4bbcdf398`)
+* `zhumir en lata zinzi` / `zhumir en lata zizi` -> Zhumir Cóctel Ginger 350ml (Lata) (`1c03c0ae-da6b-11f1-9be7-ecf4bbcdf398`)
+* `barra de chicle acolores` -> Agogó Chicle Bola Sabor a Tutti Frutti (`967c163a-de55-4378-87f9-d2aa72b97d6c`)
+* `cerveza ize` / `cerveza 12c` -> Cerveza Izi enlatada 355ml (`559654da-613d-4439-accd-af99033d181a`)
+* `sen-tea` -> SENS TE LIMON (`068b3cc0-829f-4fe7-bb5c-1f25f1ee6af2`)
+
+### Nuevos Alias Aprendidos (23-25 de Noviembre 2026)
+* `fresno tea` -> FRESNO TEA JAMAICA (`40f295ef-6d2c-4cf4-a42c-791f676d944c`)
+* `cola sprit 1.35l` -> CocaCola Sprite (`2b972230-24f6-4b1c-9077-6a7eebbca5ef`)
+* `cola personal tropical` -> Gaseosa Tropical 300 ml (`c12a849f-da6b-11f1-a664-ecf4bbcdf398`)
+* `kachito picante` -> Kchitos naturales y picantes (`ecd2b4b3-891d-4d05-ab46-d339c1cb24f6`)
+* `old times rojo` -> Whisky Old Times Rojo (`2c8ad598-2ee4-46c5-ad50-2e52a43e5a97`)
+* `pulp en carton grande` -> Jugo Pulp Durazno Tetrapack (`25557fcb-878f-4aaf-a60d-953ef40d14e3`)
+* `zhumir grande pink` -> Zhumir Grande Pink Rosado (`64b31d44-6f89-4dc2-96a7-9e27e8f34015`)
+* `pilsener lata 269 ml` -> PILSENER ENLATADA individual pequeña (`eb32f677-1e25-4805-9074-7d652d1e89fb`)
+
+### Nuevos Alias Aprendidos (26-30 de Noviembre 2026)
+* `switch en lata limon` -> Switch Cóctel Manzana LMC 350ml (Lata) (`1c031630-da6b-11f1-9be7-ecf4bbcdf398`)
+* `switch de la lata` -> Switch Cóctel Tamarindo MG 350ml (Lata) (`1c03845a-da6b-11f1-9be7-ecf4bbcdf398`)
+* `cola quintuple piña personal` -> Quintuple pequeña sabor a piña (`65201ae8-c2cc-4ddb-b27d-bb3276972a72`)
+* `leche miel` -> Caramelo LECHE MIEL (`f3fc1fbd-5e94-4807-942a-9385eebb7cd1`)
+* `frailes` / `vino fraile` -> Vino Fraile (`31d666b8-0477-42ae-aa26-7edd23a2dfaf`)
+* `fuze pequeño` -> Fuze Tea (`7b78e093-184b-412c-8bc4-eb847c52aa83`)
+* `trident grande sandia` -> Trident GRANDE Mora Menta (`c97b160d-3f78-4ef3-8efb-5d6bbd42d9ad`)
+* `zhumir grande seco` -> Zhumir Grande Seco (`85ad60e5-ade5-45c0-a7c0-c53719c404c7`)
+
+
+
+
+
+
+
+

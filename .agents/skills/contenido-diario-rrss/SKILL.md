@@ -73,8 +73,8 @@ Esta tabla es un punto de partida, no una lista cerrada — el usuario puede ten
 - Paleta: verde oscuro + dorado/blanco, fondo fotográfico realista (no ilustración/caricatura).
 - Logo: insignia circular "Mama Blanca Liquor Store — Premium Quality" — **no pedirle a la IA que dibuje el logo**, dejar espacio vacío arriba a la izquierda para pegarlo después en Canva (así no sale deformado ni con texto mal escrito).
 - Tipografía: bold, alto contraste, blanco sobre fondo oscuro/fotográfico.
-- Pie de página fijo (dejar espacio, se agrega en Canva): "Veloz entre Los Sauces y Carlos Zambrano (a una cuadra más abajo del Hospital San Juan)".
-- Iconos de redes + @licoreria.mamablanca — dejar espacio, se agregan en Canva.
+- Pie de página fijo (dejar espacio, se agrega en Canva): "Veloz entre Los Sauces y Carlos Zambrano (a una cuadra más abajo del Hospital San Juan) | Delivery: 0983552290".
+- Iconos de redes + @licores.mamablanca (FB/IG) / @licoreria.mamablanca (TikTok) — dejar espacio, se agregan en Canva.
 
 Plantilla de prompt (ajustar lo que va entre corchetes):
 ```

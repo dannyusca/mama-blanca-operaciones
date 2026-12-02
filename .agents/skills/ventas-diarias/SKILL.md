@@ -14,20 +14,34 @@ Este skill define el procedimiento exacto que cualquier agente debe seguir al pr
 ### 0. 🔄 Sincronización Fresca de BD (OBLIGATORIO)
 * Al recibir nuevas fotos de ventas, realizar **SIEMPRE** una consulta inicial a MySQL para obtener todos los productos activos:
   `SELECT id, name, price_provider, price_public, stock, disabled FROM products WHERE disabled = 0;`
-* Actualizar de inmediato `catalogo_cache.json`. Esto toma apenas ~150ms y asegura que cualquier producto recién creado o actualizado en el CRM esté disponible al instante para el matching.
+* Si el resultado excede el límite y el MCP lo guarda en un archivo `.txt`, sincronizar en 1 solo comando con:
+  `python3 scripts/sincronizar_catalogo.py <ruta_al_output.txt>`
+  *(El script tolera el texto extra final del MCP y actualiza `catalogo_cache.json` al instante).*
 
 ### 1. 🔍 Lectura y Transcripción de Imágenes
-* Transcribir minuciosamente cada línea escrita a mano en todas las fotos subidas.
-* Identificar precios individuales y notas al margen (ej. `s/b`, `c/b`, `Teto`, `Isabel`, `D. Favor`, `transf`, `tax`).
-* ⏱️ **Marcas de hora (opcional, mismo análisis de la foto):** el vendedor a veces anota la hora en el margen derecho. Cada marca **cierra el bloque** de líneas anteriores (el rango va desde la marca previa hasta ella). Al transcribir, guardar **en el orden del cuaderno** cada línea con su cantidad, su monto y su marca (o sin marca). **No volver a analizar la foto** para esto: se reutiliza la misma transcripción. Detalle en el Paso 6.
+* Transcribir minuciosamente cada línea escrita a mano en todas las fotos subidas (en **1 solo pase**).
+* **Notas y marcas referenciales del cuaderno:**
+  * Marcas `*` al lado del precio y notas al margen como `cafeteria $0.50 ddep.`, `transf`, `s/b`, `c/b` son **solo referenciales para quien atiende** y **entran como venta normal** sin marcarlas como `⚠️ Verificar` (salvo que realmente falte precio o exista duda sobre qué producto o cantidad se vendió).
+  * **Precio escrito manda:** si el cuaderno trae un precio unitario distinto al de catálogo (ej. `cubata $2.70`, `pilsener c/b $3.00`, `cielo limonada $0.40`, `chupete plop $0.20`), **respetar siempre el precio del cuaderno** sin detener el flujo ni pedir confirmación extra por el precio; también usar el precio para desambiguar homónimos o contradicciones de tamaño (ej. `Detodito $1.00` = `Papas Mixtas (De Todito)` vs `$2.00` = `Detodito natural / picante`; `switch pequeño azul $3.00` = `Switch Normal AZUL Bongo Bongo`).
+  * **Prioridad `MUNDIAL`:** en cervezas con versión `MUNDIAL` (ej. `Club lata 355ml`), priorizar el ítem `MUNDIAL` mientras tenga `stock > 0`.
+* ⏱️ **Marcas de hora (opcional, mismo análisis de la foto):** el vendedor a veces anota la hora en el margen derecho. Cada marca **cierra el bloque** de líneas anteriores (el rango va desde la marca previa hasta ella). Al transcribir, guardar **en el orden del cuaderno** cada línea con su cantidad, su monto y su marca (o sin marca). `registrar_horas.py` acepta formato `24:xx` (madrugada) y si hay un error obvio de copiado de monto en la columna hora (ej. `$23.20` -> `23:20` entre `20:58` y `21:28`), dejar esa línea con `hora: null` para que se asigne al bloque correspondiente. **No volver a analizar la foto** para esto: se reutiliza la misma transcripción. Detalle en el Paso 6.
 
-### 2. 🗄️ Mapeo y Búsqueda Ultrarrápida (Catálogo Fresco en Memoria)
-* Consultar el `catalogo_cache.json` recién sincronizado y `diccionario_alias.json` para hacer el matching en milisegundos sin peticiones SQL repetitivas uno por uno.
-* **Reglas de Productos Comunes:**
-  * **Cigarrillos sueltos:** Lark a $0.50, Elephant a $0.25/$0.30, Carnival Sandia/Doble a $0.25/$0.30, Marlboro Doble/Sandia a $0.50.
-  * **Medias cajetillas (10u):** 1/2 Lark a $3.50, 1/2 Marlboro a $3.50, 1/2 Carnival a $1.50, 1/2 Elefante a $1.50.
-  * **Cervezas 1L:** Verificar si es `sin botella` ($2.60 / $2.70) o `con botella` ($3.00). Usar los productos estándar activos en BD (`Cerveza Pilsener con/sin botella`, `MUNDIAL - Cerveza Club con/sin botella`).
-  * **Saldo a favor (Ganancia Pura):** Producto ID `80f54333-f849-40e5-911d-c1253dd8d366` ($0.01 por unidad). Costo de proveedor SIEMPRE $0.00 (`price_provider = 0.00`), ganancia es 100% del valor cobrado (`benefit = total_price`). Usar `quantity = total_cents` (ej. $1.00 = 100 unidades).
+### 2. 🗄️ Mapeo y Consolidación Instantánea con `scripts/procesar_cuaderno.py`
+* Si se necesita buscar rápido un producto o stock en el caché local sin scripts ad-hoc, usar:
+  `python3 scripts/procesar_cuaderno.py --buscar "texto"`
+* Guardar las líneas transcritas en `tmp/raw_YYYY-MM-DD.json` (si vienen varios días en un lote, generar todos los `raw` y procesarlos en un solo comando encadenado) y ejecutar:
+  ```bash
+  python3 scripts/procesar_cuaderno.py --fecha YYYY-MM-DD --input tmp/raw_YYYY-MM-DD.json
+  ```
+* **Este script maestro unificado realiza automáticamente en < 1 segundo:**
+  * Matching con `catalogo_cache.json` y `diccionario_alias.json`.
+  * Desambiguación por precio unitario para homónimos (ej. Coca-Cola 1L vs 3L).
+  * Consolidación de ítems repetidos.
+  * Regla de Saldo a favor (100% beneficio, costo $0.00).
+  * Generación directa de `tmp/venta_YYYY-MM-DD.json` (esquema validado para `registrar_venta.py`).
+  * Generación directa de `tmp/horas_YYYY-MM-DD.json` (esquema validado para `registrar_horas.py`).
+  * Ejecución automática de `scripts/registrar_horas.py --dry-run`.
+  * Renderizado inmediato de la tabla de verificación estándar en Markdown.
 
 ### 3. 📊 Presentación de la Tabla de Validación (OBLIGATORIO)
 **NUNCA** ejecutar la llamada a la API sin antes mostrar la tabla consolidada y pedir confirmación al usuario.
@@ -44,11 +58,11 @@ La tabla DEBE seguir este formato exacto:
 * ⏱️ **Si la foto trae marcas de hora**, mostrar debajo una segunda tabla pequeña con el resultado de `registrar_horas.py --dry-run` (Paso 6), para que se confirme todo junto en un solo visto bueno.
 
 ### 4. 🚀 Ejecución Instantánea en CRM (Post-Confirmación)
-Una vez que el usuario dé su visto bueno (`"procede"`, `"si"`, etc.), ejecutar el motor maestro reutilizable:
+Una vez que el usuario dé su visto bueno (`"procede"`, `"si"`, etc.), ejecutar el motor maestro reutilizable con `BypassSandbox: true` (requiere red hacia `api-licoreria.lce-tech.com`). Si son varios días en un lote, encadenar venta y horas de todos los días confirmados en un solo flujo:
 ```bash
-python3 scripts/registrar_venta.py --fecha YYYY-MM-DD --json '[...]'
+python3 scripts/registrar_venta.py --fecha YYYY-MM-DD --file tmp/venta_YYYY-MM-DD.json
 ```
-*(o guardando los items en un archivo temporal y pasando `--file ...`).*
+*(o pasando `--json '[...]'`).*
 
 * **El script maestro gestiona automáticamente:**
   * Login a la API (`POST /api/auth`).
