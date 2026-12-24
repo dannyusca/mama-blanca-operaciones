@@ -24,8 +24,21 @@ AUTH_URL = f"{API_BASE_URL}/api/auth"
 SALES_URL = f"{API_BASE_URL}/api/sales"
 COUNT_URL = f"{API_BASE_URL}/api/sales/count"
 
-DEFAULT_EMAIL = "wolfpkmur@gmail.com"
-DEFAULT_PASS = "Admin1234@"
+def _load_env():
+    """Lee el .env de la raiz del proyecto; las variables del entorno tienen prioridad."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                key, value = line.split("=", 1)
+                os.environ.setdefault(key.strip(), value.strip())
+
+_load_env()
+DEFAULT_EMAIL = os.environ.get("CRM_EMAIL", "")
+DEFAULT_PASS = os.environ.get("CRM_PASSWORD", "")
 STATUS_FACTURADO = "24c3334e-7cef-11ef-8358-0242ac140002"
 
 HEADERS_BASE = {
@@ -36,6 +49,8 @@ HEADERS_BASE = {
 }
 
 def login(email=DEFAULT_EMAIL, password=DEFAULT_PASS):
+    if not email or not password:
+        sys.exit("Faltan CRM_EMAIL y CRM_PASSWORD: copia .env.example como .env y completalo.")
     payload = json.dumps({"email": email, "password": password}).encode("utf-8")
     req = urllib.request.Request(AUTH_URL, data=payload, headers=HEADERS_BASE)
     with urllib.request.urlopen(req) as resp:

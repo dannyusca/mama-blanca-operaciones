@@ -9,6 +9,22 @@ Este skill define el procedimiento exacto que cualquier agente debe seguir al pr
 
 ---
 
+## 🗄️ Conexión al CRM
+
+* **MySQL (lectura):** servidor MCP `mysql-licoreria-crm`, herramienta `mysql_query` (parámetro `sql`). Tabla `products`: `id`, `account_id` (`0a2c8abb-8282-4bdd-900b-55bdcc50a711`), `name`, `stock`, `price_provider`, `price_public`, `disabled`.
+* **API (escritura):** `https://api-licoreria.lce-tech.com` · `POST /api/auth` · `GET /api/sales/count` · `POST /api/sales`.
+* **Credenciales:** en el archivo `.env` de la raíz (`CRM_EMAIL`, `CRM_PASSWORD`; plantilla en `.env.example`). Los scripts las leen solos: **no las copies en el chat ni en ningún documento.**
+* `status_id`: `24c3334e-7cef-11ef-8358-0242ac140002` (FACTURADO) · `client_id`: `Consumidor final` · `user_id`: lo agrega el backend.
+
+## 🔒 Reglas que no se saltan
+
+* **NUNCA** escribir en el sistema sin confirmación previa del usuario.
+* 💰 **Saldo a favor** (`80f54333-f849-40e5-911d-c1253dd8d366`): costo de proveedor siempre `0.00`; todo el monto es ganancia neta (`benefit = total_price`).
+* **Decimales:** `unit_price`, `total_price`, `provider_price` y `benefit` van estrictamente a 2 decimales (evita errores 500/422).
+* ⚠️ **Columna Estado:** ante la más mínima duda de producto, cantidad, precio o emparejamiento, escribir `⚠️ Verificar: [motivo]`. Nunca poner `✅ Seguro` a una lectura dudosa.
+
+---
+
 ## 🎯 Flujo de Trabajo Obligatorio (Paso a Paso)
 
 ### 0. 🔄 Sincronización Fresca de BD (OBLIGATORIO)

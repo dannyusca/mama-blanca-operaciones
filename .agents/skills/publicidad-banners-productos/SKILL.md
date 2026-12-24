@@ -43,9 +43,10 @@ Toda pieza publicitaria, boceto y caption DEBE utilizar estrictamente estos dato
   *(Enlace directo para captions: `https://wa.me/593983552290`)*
 * **🛵 Política de Delivery:** **GRATIS a partir de \$20.00** o en promociones especiales seleccionadas.
 * **💳 Métodos de Pago:** Efectivo, Transferencia bancaria y Tarjeta de crédito/débito.
-* **⏰ Horarios de Atención y Entrega:**
-  * **Lunes a Miércoles:** `14h00 a 23h00`
+* **⏰ Horarios de Atención y Entrega** (fuente: [`NEGOCIO.md`](../../../NEGOCIO.md)):
+  * **Lunes a Miércoles:** `14h00 a 00h00`
   * **Jueves a Sábado:** `14h00 a 01h00`
+  * **Domingo:** cerrado · **Feriados:** atención normal
 * **📱 Canales Oficiales:**
   * **Instagram:** `@licores.mamablanca`
   * **Facebook:** `@licores.mamablanca`
@@ -103,7 +104,7 @@ Un esquema gráfico claro (usando cajas y coordenadas) que le diga al usuario co
 ### 6. 📲 Caption y Hashtags (Copia y Pega)
 * Texto listo para copiar y pegar en Instagram, Facebook y WhatsApp, incluyendo:
   - Gancho de lectura y valor del producto.
-  - Horario vigente según el día (ej. hasta las 23h00 o 01h00).
+  - Horario vigente según el día (hasta las 00h00 o 01h00; los domingos no se atiende).
   - Enlace directo a WhatsApp `https://wa.me/593983552290`.
   - Recordatorio de Delivery Gratis desde \$20 y pagos con tarjeta/transferencia/efectivo.
   - Redes correspondientes y hashtags optimizados.

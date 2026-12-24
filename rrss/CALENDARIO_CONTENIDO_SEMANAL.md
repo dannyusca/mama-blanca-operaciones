@@ -60,6 +60,8 @@ TikTok exige que cualquier persona que aparezca en contenido relacionado con alc
 | **Sábado** | Interacción baja el fin de semana — post ligero o Story | Ubicación/horario en Stories, o repost de reseñas/clientes | `01_LISTO_PARA_TIKTOK/Informativo_Sin_Producto` |
 | **Domingo** | Interacción más baja de la semana | Opcional: agradecimiento de cierre de semana, o pausa | — |
 
+> El local **no abre los domingos** (ver `../NEGOCIO.md`): ese día no se invita a visitar.
+
 **Meta semanal:** 3-5 posts + Stories diarias si el tiempo lo permite.
 
 ---

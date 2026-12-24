@@ -12,6 +12,8 @@ description: >-
 
 # 📲 Skill: Contenido Diario RRSS (Mama Blanca Liquor Store)
 
+> **Horario:** ver [`NEGOCIO.md`](../../../NEGOCIO.md). El local **no abre los domingos**: un post de domingo nunca invita a visitar ese día.
+
 ## Fuentes que hay que consultar SIEMPRE antes de responder
 
 1. `rrss/CALENDARIO_CONTENIDO_SEMANAL.md` — qué tipo de contenido corresponde a ese día por plataforma y el horario sugerido.

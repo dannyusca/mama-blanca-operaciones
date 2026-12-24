@@ -9,6 +9,10 @@ description: >-
 
 # 📦 Skill: Procesamiento de Facturas e Inventario (Mama Blanca Liquor Store)
 
+## 🗄️ Conexión
+
+Servidor MCP `mysql-licoreria-crm`, herramienta `mysql_query` (parámetro `sql`). Tabla `products`: `id`, `account_id` (`0a2c8abb-8282-4bdd-900b-55bdcc50a711`), `name`, `stock`, `price_provider`, `price_public`, `disabled`. Es la base **de producción**: ningún `UPDATE` ni `INSERT` sin aprobación del usuario.
+
 ## 📌 Checklist de Ejecución Obligatorio
 
 1. **Lectura de la Factura:**
@@ -17,6 +21,7 @@ description: >-
 
 2. **Desglose de Empaques y Costos Unitarios:**
    - Convertir pacas/displays/fundas a unidades reales de venta (ej. paca de 12 = 12 unid; funda de caramelos = 100 unid; cigarrillos = sueltos).
+     * **Tiras de cigarrillos (regla confirmada):** Elefante = **200 cigarrillos/tira** (10 cajas × 20); Carnival = **200 cigarrillos/tira** (10 cajas × 20); **Marlboro Doble Cápsula = 100 cigarrillos/tira** (10 cajas × 10).
    - **Análisis de Estructura por Proveedor (OBLIGATORIO):** No todas las facturas se procesan sumando IVA 15% automáticamente al precio unitario:
      * **Licores Mega:** Los precios unitarios impresos en la factura (ej. Black Owl $12.43, Old Times Verde $5.50, Vodka 40 $1.67) corresponden directamente al costo de lista/catálogo. No se debe inflar multiplicando por 1.15.
      * **Distribuciones Santamaría:** Los descuentos comerciales globales frecuentemente compensan el IVA 15% (la suma de los valores brutos de las líneas coincide con el total a pagar). El costo unitario de compra se calcula directamente del valor de la línea dividido para las unidades.
