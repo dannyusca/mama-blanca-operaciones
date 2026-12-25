@@ -356,3 +356,13 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 
 
 
+
+
+### Nuevos Alias Aprendidos (21-22 de Diciembre 2026)
+* `gelatinas de switch` -> Gomitas zhumir Jellys individuales (`804613ee-cb11-4d77-8164-bd8956598324`)
+* `cola fanta sabor a naranja` -> CocaCola Fanta (`5fc7fd0a-b2e8-4e2a-bd8f-687109d25faf`)
+* `switch pequeño pistacho` -> Switch Normal Pistacho Lima / Rose (`3d62d4bb-2c3b-4bba-b58b-5b3081d46d00`)
+* `chupete` -> Chupete Plop / Fresa Ácida (`3abe1e8c-4e2c-4548-a444-409abd0dc342`)
+* `pulp de 250 ml` -> Jugo Pulp Durazno Tetrapack PEQUEÑO (`ea9652e2-0252-447b-bcfd-ee9e59ab47c6`)
+* `corona en botella de 600 ml` -> Cerveza botella Corona Extra grande (`302f1e29-7caf-44a5-b505-5032a378ec2e`)
+* `agua con gas schweppes` -> AGUA SCHWEPPES CON GAS (`2acdba30-a13d-4538-b5c6-c765e8a9790f`)

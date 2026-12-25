@@ -28,13 +28,32 @@ def guardar_catalogo(productos_lista, ruta_destino="catalogo_cache.json"):
     
     print(f"✅ Catálogo sincronizado exitosamente: {len(productos_dict)} productos activos en {ruta_destino}.")
 
+def extraer_productos(content):
+    """Devuelve la lista de productos desde cualquiera de los formatos en que el MCP guarda el resultado:
+    lista directa (con o sin texto extra al final), {"products": ...} o envuelto en [{"type": "text", "text": "[...]"}]."""
+    data, _ = json.JSONDecoder().raw_decode(content.lstrip())
+    if isinstance(data, dict) and "products" in data:
+        data = data["products"]
+        return list(data.values()) if isinstance(data, dict) else data
+    if isinstance(data, list):
+        for bloque in data:
+            if isinstance(bloque, dict) and bloque.get("type") == "text" and "id" not in bloque:
+                texto = bloque.get("text", "").lstrip()
+                if texto.startswith(("[", "{")):
+                    return extraer_productos(texto)
+        return data
+    return []
+
 if __name__ == "__main__":
     if len(sys.argv) > 1:
-        with open(sys.argv[1], "r", encoding="utf-8") as f:
-            content = f.read().lstrip()
-        data, _ = json.JSONDecoder().raw_decode(content)
-        if isinstance(data, dict) and "products" in data:
-            data = list(data["products"].values())
-        guardar_catalogo(data)
+        try:
+            with open(sys.argv[1], "r", encoding="utf-8") as f:
+                productos = extraer_productos(f.read())
+        except (OSError, ValueError) as e:
+            sys.exit(f"❌ No se pudo leer {sys.argv[1]}: {e}. catalogo_cache.json no se modificó.")
+        productos = [p for p in productos if isinstance(p, dict) and p.get("id") and p.get("name")]
+        if not productos:
+            sys.exit(f"❌ No se encontraron productos en {sys.argv[1]}. catalogo_cache.json no se modificó.")
+        guardar_catalogo(productos)
     else:
         print("Uso: python3 scripts/sincronizar_catalogo.py <archivo_json_o_datos>")

@@ -14,7 +14,7 @@
       "name": "Tango",
       "price_provider": "0.33",
       "price_public": "0.50",
-      "stock": 26,
+      "stock": 25,
       "disabled": 0
     },
     "0271b14f-a976-4f98-8c63-406395014839": {
@@ -62,7 +62,7 @@
       "name": "Cigarrillo Elephant",
       "price_provider": "0.07",
       "price_public": "0.25",
-      "stock": 1408,
+      "stock": 1332,
       "disabled": 0
     },
     "04e1992f-9114-463f-8144-6738b9f2d6e5": {
@@ -150,7 +150,7 @@
       "name": "Media De Marlboro Fusion Doble",
       "price_provider": "2.50",
       "price_public": "3.50",
-      "stock": 78,
+      "stock": 77,
       "disabled": 0
     },
     "0aed5216-50b5-4d10-bbc9-5b299cdb4ee8": {
@@ -182,7 +182,7 @@
       "name": "Agua Dasani pequeña",
       "price_provider": "0.42",
       "price_public": "0.60",
-      "stock": 7,
+      "stock": 6,
       "disabled": 0
     },
     "0d529a7f-fe82-4e84-b1c9-7bf99966fbf4": {
@@ -222,7 +222,7 @@
       "name": "Quintuple grande sabor a piña / uva",
       "price_provider": "0.43",
       "price_public": "0.50",
-      "stock": 6,
+      "stock": 5,
       "disabled": 0
     },
     "10a4a8a4-e966-4b75-a55c-a5b0fb967af5": {
@@ -230,7 +230,7 @@
       "name": "Caja entera cigarrillo Elephant",
       "price_provider": "1.32",
       "price_public": "3.00",
-      "stock": 71,
+      "stock": 68,
       "disabled": 0
     },
     "12898279-bab8-4d3f-81e0-ebfb85daaf8b": {
@@ -254,7 +254,7 @@
       "name": "CLUB ENLATADA Individual Pequeñas",
       "price_provider": "0.80",
       "price_public": "1.00",
-      "stock": 21,
+      "stock": 17,
       "disabled": 0
     },
     "1676b388-e1a1-41ee-8ddb-15deaa9d4892": {
@@ -262,7 +262,7 @@
       "name": "SPORADE BLANCO MANZANA VERDE grande",
       "price_provider": "0.88",
       "price_public": "1.00",
-      "stock": 15,
+      "stock": 12,
       "disabled": 0
     },
     "16cf2029-f950-439f-af90-2df4b78964e2": {
@@ -310,7 +310,7 @@
       "name": "Chicle Agogo Menta",
       "price_provider": "0.19",
       "price_public": "0.30",
-      "stock": 66,
+      "stock": 63,
       "disabled": 0
     },
     "1944072e-f324-4635-baf3-76d38b9a3285": {
@@ -326,7 +326,7 @@
       "name": "Marlboro Rojo",
       "price_provider": "0.30",
       "price_public": "0.50",
-      "stock": 23,
+      "stock": 13,
       "disabled": 0
     },
     "1a023e8a-c761-4526-aef2-c0bda79bc7ba": {
@@ -334,7 +334,7 @@
       "name": "Chicle Trident Sandia, Mental, Mora Azul",
       "price_provider": "0.09",
       "price_public": "0.10",
-      "stock": 114,
+      "stock": 94,
       "disabled": 0
     },
     "1aa9fd5f-ec50-48f3-ac44-5a4b9192830c": {
@@ -342,7 +342,7 @@
       "name": "PILSENER LIGHT ENLATADA individual pequeña 355ml",
       "price_provider": "0.83",
       "price_public": "1.10",
-      "stock": 3,
+      "stock": 2,
       "disabled": 0
     },
     "1b6b1af7-95f8-4c7b-b7cd-b0db7829ada8": {
@@ -398,7 +398,7 @@
       "name": "Zhumir Cóctel Naranjilla GB 350ml (Lata)",
       "price_provider": "0.63",
       "price_public": "1.00",
-      "stock": 7,
+      "stock": 5,
       "disabled": 0
     },
     "1c03bdaf-da6b-11f1-9be7-ecf4bbcdf398": {
@@ -430,7 +430,7 @@
       "name": "Gatorade Azul  grande",
       "price_provider": "0.96",
       "price_public": "1.10",
-      "stock": 13,
+      "stock": 11,
       "disabled": 0
     },
     "1c94ab30-b1ca-47fd-9f03-81dc85329008": {
@@ -462,7 +462,7 @@
       "name": "vasos",
       "price_provider": "0.01",
       "price_public": "0.05",
-      "stock": 1222,
+      "stock": 1218,
       "disabled": 0
     },
     "20daf834-63c6-4218-bc11-77fc65b7726e": {
@@ -510,7 +510,7 @@
       "name": "Gatorade Tropical Fruit Roja grande",
       "price_provider": "0.90",
       "price_public": "1.10",
-      "stock": 0,
+      "stock": -1,
       "disabled": 0
     },
     "23a2fd46-9b73-11f1-a664-ecf4bbcdf398": {
@@ -590,7 +590,7 @@
       "name": "Aguardiente gavilán de caña",
       "price_provider": "0.75",
       "price_public": "1.00",
-      "stock": -2,
+      "stock": 17,
       "disabled": 0
     },
     "2895129b-7c5a-4d84-a6de-ea768fd37cfe": {
@@ -598,7 +598,7 @@
       "name": "Agua Pure Water",
       "price_provider": "0.17",
       "price_public": "0.35",
-      "stock": 0,
+      "stock": -1,
       "disabled": 0
     },
     "28fbf594-b172-4325-9bc2-f0b388ca6755": {
@@ -630,7 +630,7 @@
       "name": "AGUA SCHWEPPES CON GAS",
       "price_provider": "0.39",
       "price_public": "0.50",
-      "stock": 8,
+      "stock": 7,
       "disabled": 0
     },
     "2ad316f6-2e00-4088-8308-5d2947d7bc57": {
@@ -734,7 +734,7 @@
       "name": "Panchitos",
       "price_provider": "0.35",
       "price_public": "0.50",
-      "stock": 8,
+      "stock": 7,
       "disabled": 0
     },
     "302f1e29-7caf-44a5-b505-5032a378ec2e": {
@@ -742,7 +742,7 @@
       "name": "Cerveza botella Corona Extra grande",
       "price_provider": "2.08",
       "price_public": "2.50",
-      "stock": 12,
+      "stock": 11,
       "disabled": 0
     },
     "3136ddf3-8b13-4b42-b994-2ad6d4936f3e": {
@@ -766,7 +766,7 @@
       "name": "Kataboom sabores surtidos",
       "price_provider": "0.04",
       "price_public": "0.10",
-      "stock": -1,
+      "stock": -3,
       "disabled": 0
     },
     "31d666b8-0477-42ae-aa26-7edd23a2dfaf": {
@@ -774,7 +774,7 @@
       "name": "Vino Fraile",
       "price_provider": "4.02",
       "price_public": "5.00",
-      "stock": 16,
+      "stock": 14,
       "disabled": 0
     },
     "31f322ad-deb8-4408-b84b-cf9286915967": {
@@ -798,7 +798,7 @@
       "name": "Vino Cavic",
       "price_provider": "4.39",
       "price_public": "5.00",
-      "stock": 13,
+      "stock": 11,
       "disabled": 0
     },
     "33d6678f-69db-4c26-9779-e4b6895cf41c": {
@@ -846,7 +846,7 @@
       "name": "Switch Normal Navideño frutos de navidad",
       "price_provider": "2.50",
       "price_public": "3.00",
-      "stock": 2,
+      "stock": 1,
       "disabled": 0
     },
     "38f3b469-7d6a-477c-8106-dd8e746f9562": {
@@ -870,7 +870,7 @@
       "name": "Cerveza Corona Enlatada regular",
       "price_provider": "0.88",
       "price_public": "1.00",
-      "stock": 38,
+      "stock": 32,
       "disabled": 0
     },
     "3abe1e8c-4e2c-4548-a444-409abd0dc342": {
@@ -878,7 +878,7 @@
       "name": "Chupete Plop / Fresa Ácida",
       "price_provider": "0.09",
       "price_public": "0.15",
-      "stock": 42,
+      "stock": 41,
       "disabled": 0
     },
     "3b87340b-55db-4532-b756-507908afe861": {
@@ -902,7 +902,7 @@
       "name": "Switch Normal Pistacho Lima / Rose",
       "price_provider": "2.38",
       "price_public": "3.00",
-      "stock": 4,
+      "stock": 3,
       "disabled": 0
     },
     "3dbbfe3e-84bf-4ec6-bf4b-f5771d2a275f": {
@@ -910,7 +910,7 @@
       "name": "Chocolate en platito PLATILLO",
       "price_provider": "0.11",
       "price_public": "0.15",
-      "stock": 89,
+      "stock": 88,
       "disabled": 0
     },
     "3defdecd-bf50-42b8-834a-cc120796bc41": {
@@ -974,7 +974,7 @@
       "name": "Jugo Cifrut",
       "price_provider": "0.45",
       "price_public": "0.60",
-      "stock": 45,
+      "stock": 44,
       "disabled": 0
     },
     "3fee8f71-0861-41e7-b628-da6c9b0c25ae": {
@@ -1046,7 +1046,7 @@
       "name": "Whisky Johnnie Walker Red Label",
       "price_provider": "16.00",
       "price_public": "24.00",
-      "stock": 3,
+      "stock": 2,
       "disabled": 0
     },
     "451e618a-f056-42e1-84ed-3d59181875eb": {
@@ -1078,7 +1078,7 @@
       "name": "Papas Mixtas (De Todito)",
       "price_provider": "0.80",
       "price_public": "1.00",
-      "stock": 12,
+      "stock": 11,
       "disabled": 0
     },
     "4b3d89b0-e68e-472e-8e5f-dc43479063e0": {
@@ -1094,7 +1094,7 @@
       "name": "Cerveza club con botella",
       "price_provider": "2.51",
       "price_public": "3.00",
-      "stock": 316,
+      "stock": 309,
       "disabled": 0
     },
     "4bf76a2d-610d-4ea9-b683-19a517e5d344": {
@@ -1126,7 +1126,7 @@
       "name": "DORITOS VERDES LIMON",
       "price_provider": "0.62",
       "price_public": "0.80",
-      "stock": -1,
+      "stock": -2,
       "disabled": 0
     },
     "4f155445-ffc8-4fb7-823f-4b47180ecb48": {
@@ -1134,7 +1134,7 @@
       "name": "Quipito",
       "price_provider": "0.24",
       "price_public": "0.30",
-      "stock": 12,
+      "stock": 11,
       "disabled": 0
     },
     "4f804a06-f26b-4d72-934b-1ea6a8a29920": {
@@ -1166,7 +1166,7 @@
       "name": "CocaCola Sin Azúcar pequeña",
       "price_provider": "0.21",
       "price_public": "0.30",
-      "stock": 33,
+      "stock": 31,
       "disabled": 0
     },
     "5474de34-1b41-48a7-a96e-3396730633ea": {
@@ -1206,7 +1206,7 @@
       "name": "Cerveza club sin botella",
       "price_provider": "2.35",
       "price_public": "2.70",
-      "stock": 325,
+      "stock": 306,
       "disabled": 0
     },
     "57107330-b943-4e6a-ad6e-f5cbbe651679": {
@@ -1214,7 +1214,7 @@
       "name": "Cigarrillo Carnival Doble Capsula",
       "price_provider": "0.09",
       "price_public": "0.25",
-      "stock": 1192,
+      "stock": 1144,
       "disabled": 0
     },
     "5717bb1e-bba7-4676-ad78-13af85791160": {
@@ -1222,7 +1222,7 @@
       "name": "Media de Marlboro Rojo",
       "price_provider": "2.90",
       "price_public": "3.50",
-      "stock": 1,
+      "stock": 0,
       "disabled": 0
     },
     "5808ea28-97a3-46c1-a8eb-fa7ebc5d04d0": {
@@ -1278,7 +1278,7 @@
       "name": "Media caja de Cigarrillos Carnival Doble Capsula",
       "price_provider": "0.86",
       "price_public": "1.50",
-      "stock": 133,
+      "stock": 130,
       "disabled": 0
     },
     "5c756157-8062-4950-840e-8f37e6d4cef7": {
@@ -1294,7 +1294,7 @@
       "name": "Botella vino anthony mora",
       "price_provider": "6.74",
       "price_public": "7.50",
-      "stock": 4,
+      "stock": 3,
       "disabled": 0
     },
     "5d80567f-91c9-4b3c-a9e1-27089edc4adb": {
@@ -1358,7 +1358,7 @@
       "name": "Sixpack Cerveza Coronita Botella 210 ml",
       "price_provider": "4.89",
       "price_public": "7.00",
-      "stock": 7,
+      "stock": 5,
       "disabled": 0
     },
     "5de51007-9bdc-11f1-a664-ecf4bbcdf398": {
@@ -1390,7 +1390,7 @@
       "name": "Agua Tesalia 6 Litros",
       "price_provider": "1.56",
       "price_public": "2.00",
-      "stock": 4,
+      "stock": 2,
       "disabled": 0
     },
     "5f0d2d49-1243-4574-8538-792479f1d02a": {
@@ -1398,7 +1398,7 @@
       "name": "7 up - Seven up grande",
       "price_provider": "0.44",
       "price_public": "0.60",
-      "stock": 30,
+      "stock": 29,
       "disabled": 0
     },
     "5fc7fd0a-b2e8-4e2a-bd8f-687109d25faf": {
@@ -1406,7 +1406,7 @@
       "name": "CocaCola Fanta",
       "price_provider": "1.07",
       "price_public": "1.25",
-      "stock": 3,
+      "stock": 1,
       "disabled": 0
     },
     "609f0923-0eb2-4727-bc91-df80de4b708e": {
@@ -1414,7 +1414,7 @@
       "name": "SIXPACK PILSENER - ENLATADA - pequeña",
       "price_provider": "4.76",
       "price_public": "7.20",
-      "stock": 13,
+      "stock": 10,
       "disabled": 0
     },
     "60a840ab-b11b-45a2-94bf-78d53ca4f30f": {
@@ -1462,7 +1462,7 @@
       "name": "Cubata Pina Berries",
       "price_provider": "2.49",
       "price_public": "3.00",
-      "stock": 6,
+      "stock": 5,
       "disabled": 0
     },
     "639b90de-e645-43ae-a62c-ae5c37274b91": {
@@ -1510,7 +1510,7 @@
       "name": "Quintuple pequeña sabor a piña, uva",
       "price_provider": "0.26",
       "price_public": "0.30",
-      "stock": 6,
+      "stock": 5,
       "disabled": 0
     },
     "654c3db4-1acb-41b6-a626-da8d4078a3f3": {
@@ -1630,7 +1630,7 @@
       "name": "CARAMELO JAAZZ",
       "price_provider": "0.02",
       "price_public": "0.05",
-      "stock": 107,
+      "stock": 87,
       "disabled": 0
     },
     "69bd6180-a923-4612-af66-90245a63a509": {
@@ -1638,7 +1638,7 @@
       "name": "PILSENER ENLATADA individual mediana",
       "price_provider": "1.06",
       "price_public": "1.50",
-      "stock": 68,
+      "stock": 65,
       "disabled": 0
     },
     "6a208707-067e-4e34-8172-ef9c071860de": {
@@ -1646,7 +1646,7 @@
       "name": "Mentas",
       "price_provider": "0.02",
       "price_public": "0.05",
-      "stock": 152,
+      "stock": 125,
       "disabled": 0
     },
     "6a282757-4a49-4d58-9c6a-884ad6635976": {
@@ -1654,7 +1654,7 @@
       "name": "CocaCola Negra Original",
       "price_provider": "2.86",
       "price_public": "3.30",
-      "stock": 7,
+      "stock": 6,
       "disabled": 0
     },
     "6af63e1e-5e31-4e57-b598-e3f871460ce0": {
@@ -1686,7 +1686,7 @@
       "name": "CocaCola Negra Original",
       "price_provider": "0.91",
       "price_public": "1.20",
-      "stock": 30,
+      "stock": 26,
       "disabled": 0
     },
     "6d4510ef-d387-437b-ae61-cd8967e0bdbd": {
@@ -1798,7 +1798,7 @@
       "name": "Papas Picantes Grande",
       "price_provider": "0.80",
       "price_public": "1.00",
-      "stock": 0,
+      "stock": 13,
       "disabled": 0
     },
     "7b78e093-184b-412c-8bc4-eb847c52aa83": {
@@ -1830,7 +1830,7 @@
       "name": "Galleta MIA",
       "price_provider": "0.70",
       "price_public": "1.00",
-      "stock": 0,
+      "stock": -1,
       "disabled": 0
     },
     "7ffa0c4d-19cd-4a51-badb-45daeff900f9": {
@@ -1846,7 +1846,7 @@
       "name": "Gomitas zhumir Jellys individuales",
       "price_provider": "0.13",
       "price_public": "0.25",
-      "stock": 0,
+      "stock": -2,
       "disabled": 0
     },
     "808b7e06-2357-403f-b0a0-298fddab117b": {
@@ -1854,7 +1854,7 @@
       "name": "Cerveza Pilsener sin botella",
       "price_provider": "2.18",
       "price_public": "2.60",
-      "stock": 407,
+      "stock": 384,
       "disabled": 0
     },
     "80cad257-1df2-4521-bb41-c89c9a8b6cf4": {
@@ -1870,7 +1870,7 @@
       "name": "Saldo a favor",
       "price_provider": "0.00",
       "price_public": "0.01",
-      "stock": -1,
+      "stock": -3,
       "disabled": 0
     },
     "81273f63-a39e-4ff5-90a6-aa7d3e28fdac": {
@@ -1886,7 +1886,7 @@
       "name": "Gatorade Apple Manzana Verde Blanco ICE",
       "price_provider": "0.98",
       "price_public": "1.10",
-      "stock": 6,
+      "stock": 2,
       "disabled": 0
     },
     "81feed4e-0609-4383-913e-9c88abf88ea7": {
@@ -1950,7 +1950,7 @@
       "name": "Manicho",
       "price_provider": "0.60",
       "price_public": "0.75",
-      "stock": 28,
+      "stock": 25,
       "disabled": 0
     },
     "885098a3-914c-4664-99ec-b0cd1050ecb3": {
@@ -1958,7 +1958,7 @@
       "name": "Agua Guitig pequeña",
       "price_provider": "0.65",
       "price_public": "0.80",
-      "stock": 19,
+      "stock": 16,
       "disabled": 0
     },
     "89347bec-01fd-40fc-88b1-a3f3fde517e2": {
@@ -1966,7 +1966,7 @@
       "name": "Caramelo Halls en barra negro, rojo, azul, amarillo",
       "price_provider": "0.52",
       "price_public": "0.60",
-      "stock": 59,
+      "stock": 57,
       "disabled": 0
     },
     "8bc8bc12-7271-4610-80c1-7cc04bf7cbc3": {
@@ -1990,7 +1990,7 @@
       "name": "SPORADE rojo PEQUEÑO",
       "price_provider": "0.50",
       "price_public": "0.60",
-      "stock": 13,
+      "stock": 12,
       "disabled": 0
     },
     "8f2833b8-137e-4808-a3ad-bef8b4448ff5": {
@@ -1998,7 +1998,7 @@
       "name": "Papas Natural Grande",
       "price_provider": "0.80",
       "price_public": "1.00",
-      "stock": 23,
+      "stock": 38,
       "disabled": 0
     },
     "8f38c1a7-f158-4319-b7c0-35e422690f94": {
@@ -2014,7 +2014,7 @@
       "name": "Coronita extra pequeña",
       "price_provider": "0.81",
       "price_public": "1.10",
-      "stock": 40,
+      "stock": 22,
       "disabled": 0
     },
     "9053d302-712d-4f30-b5e6-34bc033b7832": {
@@ -2022,7 +2022,7 @@
       "name": "220V Storm",
       "price_provider": "0.87",
       "price_public": "1.00",
-      "stock": 5,
+      "stock": 4,
       "disabled": 0
     },
     "9094ce62-9185-4e5b-ac63-dbd08331e58f": {
@@ -2046,7 +2046,7 @@
       "name": "CocaCola mediana de medio litro",
       "price_provider": "0.71",
       "price_public": "0.80",
-      "stock": 11,
+      "stock": 10,
       "disabled": 0
     },
     "93566294-ede2-44b1-bda3-0caec05389bc": {
@@ -2062,7 +2062,7 @@
       "name": "Media caja de cigarrillo Elephant",
       "price_provider": "0.66",
       "price_public": "1.00",
-      "stock": 147,
+      "stock": 146,
       "disabled": 0
     },
     "947b4601-a593-48e6-922c-522f4398c5c9": {
@@ -2070,7 +2070,7 @@
       "name": "CERVEZA HEINEKEN ENLATADA GRANDE",
       "price_provider": "1.40",
       "price_public": "2.00",
-      "stock": 51,
+      "stock": 42,
       "disabled": 0
     },
     "95dc4eed-cd12-4387-9195-bb3370b36824": {
@@ -2086,7 +2086,7 @@
       "name": "Agogó Chicle Bola Sabor a Tutti Frutti",
       "price_provider": "0.21",
       "price_public": "0.30",
-      "stock": 62,
+      "stock": 61,
       "disabled": 0
     },
     "97314b15-be65-4022-b66f-42266fb0b2b1": {
@@ -2150,7 +2150,7 @@
       "name": "Cerveza Pilsener con botella",
       "price_provider": "2.38",
       "price_public": "2.90",
-      "stock": 276,
+      "stock": 274,
       "disabled": 0
     },
     "99bd9b56-c21d-49ce-b6db-b8bd684feea1": {
@@ -2174,7 +2174,7 @@
       "name": "SIXPACK CORONA EXTRA - ENLATADA - pequeña 269 ml",
       "price_provider": "5.33",
       "price_public": "7.00",
-      "stock": 6,
+      "stock": 5,
       "disabled": 0
     },
     "9cb445f7-6fd1-4ccc-ab60-b307d55a1341": {
@@ -2190,7 +2190,7 @@
       "name": "Media de Lark",
       "price_provider": "3.00",
       "price_public": "3.50",
-      "stock": 25,
+      "stock": 21,
       "disabled": 0
     },
     "9dff5e11-5b34-4deb-a5c6-beb96f65e7d4": {
@@ -2206,7 +2206,7 @@
       "name": "Agua Cielo pequeña",
       "price_provider": "0.29",
       "price_public": "0.40",
-      "stock": 37,
+      "stock": 34,
       "disabled": 0
     },
     "9fb6854d-c55e-44a3-b666-d2e852363287": {
@@ -2342,7 +2342,7 @@
       "name": "Agua Cielo Toronja 600ml",
       "price_provider": "0.17",
       "price_public": "0.50",
-      "stock": 22,
+      "stock": 20,
       "disabled": 0
     },
     "a6aada6c-2b95-4d24-8219-507732b00d8f": {
@@ -2390,7 +2390,7 @@
       "name": "CocaCola Negra pequeña",
       "price_provider": "0.41",
       "price_public": "0.60",
-      "stock": 16,
+      "stock": 15,
       "disabled": 0
     },
     "ab3b80a2-bf02-4709-8846-5816f2ff1c8f": {
@@ -2406,7 +2406,7 @@
       "name": "ELECTROLIT UVA",
       "price_provider": "1.89",
       "price_public": "2.30",
-      "stock": 1,
+      "stock": 0,
       "disabled": 0
     },
     "abc0472f-67b6-4f5e-84ab-ac813fa223d2": {
@@ -2438,7 +2438,7 @@
       "name": "Chifles de Dulce",
       "price_provider": "0.80",
       "price_public": "1.00",
-      "stock": 10,
+      "stock": 9,
       "disabled": 0
     },
     "b0789e87-2671-452a-8052-0ba70ecab3ef": {
@@ -2454,7 +2454,7 @@
       "name": "Aguardiente gavilán de caña grande",
       "price_provider": "1.50",
       "price_public": "2.00",
-      "stock": 11,
+      "stock": 20,
       "disabled": 0
     },
     "b0c2d6fd-cdbf-497c-bc79-20b5105623d6": {
@@ -2470,7 +2470,7 @@
       "name": "Agua Dasani ",
       "price_provider": "0.63",
       "price_public": "0.80",
-      "stock": 28,
+      "stock": 26,
       "disabled": 0
     },
     "b1820d7d-da99-4e9c-b9b7-e3fdf3cea9ed": {
@@ -2494,7 +2494,7 @@
       "name": "CLUB ENLATADA individual grande",
       "price_provider": "1.47",
       "price_public": "1.80",
-      "stock": 60,
+      "stock": 59,
       "disabled": 0
     },
     "b24f2a6a-9ae8-442e-81ff-00195b21873f": {
@@ -2510,7 +2510,7 @@
       "name": "Agua Cielo",
       "price_provider": "0.41",
       "price_public": "0.60",
-      "stock": 76,
+      "stock": 70,
       "disabled": 0
     },
     "b33c4714-8cc3-4dc7-a229-1899635d87e1": {
@@ -2518,7 +2518,7 @@
       "name": "220V Storm pequeño normal manzana verde y varios",
       "price_provider": "0.47",
       "price_public": "0.60",
-      "stock": 37,
+      "stock": 34,
       "disabled": 0
     },
     "b3813b61-d06e-4afd-a453-40cca9cff40f": {
@@ -2550,7 +2550,7 @@
       "name": "Combo Cavic más CocaCola 1 litro",
       "price_provider": "8.40",
       "price_public": "10.00",
-      "stock": 0,
+      "stock": -1,
       "disabled": 0
     },
     "b7a3773a-59c4-4fd3-8418-d69a10c2654d": {
@@ -2582,7 +2582,7 @@
       "name": "Marlboro Fusion Doble Capsula",
       "price_provider": "0.25",
       "price_public": "0.50",
-      "stock": 754,
+      "stock": 742,
       "disabled": 0
     },
     "b8fadb49-9147-475b-bdb0-f0c5141da681": {
@@ -2702,7 +2702,7 @@
       "name": "Switch Grande XL AMARILLO Maracuyá",
       "price_provider": "3.25",
       "price_public": "4.00",
-      "stock": 11,
+      "stock": 10,
       "disabled": 0
     },
     "c6e50835-7205-4e42-9ca8-107d30937830": {
@@ -2726,7 +2726,7 @@
       "name": "Fanta UVA 1.35L",
       "price_provider": "1.05",
       "price_public": "1.25",
-      "stock": 6,
+      "stock": 5,
       "disabled": 0
     },
     "c97b160d-3f78-4ef3-8efb-5d6bbd42d9ad": {
@@ -2734,7 +2734,7 @@
       "name": "Trident GRANDE Mora Menta",
       "price_provider": "0.42",
       "price_public": "0.60",
-      "stock": 47,
+      "stock": 45,
       "disabled": 0
     },
     "ca568d9b-93d9-45d4-a573-625d44c72ef4": {
@@ -2742,7 +2742,7 @@
       "name": "Powerade Blanco Manzana pequeña",
       "price_provider": "0.42",
       "price_public": "0.50",
-      "stock": 4,
+      "stock": 3,
       "disabled": 0
     },
     "ca990527-3f42-411d-ae07-ca6ffdd91d9a": {
@@ -2838,7 +2838,7 @@
       "name": "Trident Mediano Mora Menta",
       "price_provider": "0.29",
       "price_public": "0.40",
-      "stock": 48,
+      "stock": 44,
       "disabled": 0
     },
     "d0c9d904-61e0-43f1-b2dc-7f9c75423408": {
@@ -2974,7 +2974,7 @@
       "name": "SPORADE ROJO grande",
       "price_provider": "0.88",
       "price_public": "1.00",
-      "stock": 5,
+      "stock": 4,
       "disabled": 0
     },
     "de32bfe3-4bec-42ff-8f12-ae15e4bcab1e": {
@@ -3030,7 +3030,7 @@
       "name": "Lark",
       "price_provider": "0.30",
       "price_public": "0.50",
-      "stock": 79,
+      "stock": 8,
       "disabled": 0
     },
     "e3fe6166-ac0c-4853-96a5-1b75fd6fb30b": {
@@ -3062,7 +3062,7 @@
       "name": "Pepsi",
       "price_provider": "0.43",
       "price_public": "0.60",
-      "stock": 38,
+      "stock": 34,
       "disabled": 0
     },
     "e6c6900a-ff21-4679-aa2b-b479ed27c4b8": {
@@ -3086,7 +3086,7 @@
       "name": "Agua Guitig grande",
       "price_provider": "0.72",
       "price_public": "1.10",
-      "stock": 17,
+      "stock": 11,
       "disabled": 0
     },
     "e786c8b8-d14e-4ed5-a326-fbbdce28fb4e": {
@@ -3102,7 +3102,7 @@
       "name": "Hey FIT Soda Piña Colada (Summer Breeze) - 600 ml",
       "price_provider": "0.40",
       "price_public": "0.60",
-      "stock": 16,
+      "stock": 14,
       "disabled": 0
     },
     "e79ad755-606c-47d5-9bc9-8693fa2946f8": {
@@ -3110,7 +3110,7 @@
       "name": "Marlboro Fusion SANDIA Doble Capsula",
       "price_provider": "0.19",
       "price_public": "0.50",
-      "stock": 0,
+      "stock": -5,
       "disabled": 0
     },
     "e7a82076-5204-4bcc-a58e-5f41a169d71b": {
@@ -3158,7 +3158,7 @@
       "name": "SPORADE AZUL grande",
       "price_provider": "0.88",
       "price_public": "1.00",
-      "stock": 6,
+      "stock": 5,
       "disabled": 0
     },
     "e99da248-9da7-4d7a-8b1e-450f3c19b022": {
@@ -3174,7 +3174,7 @@
       "name": "Botella de club/pilsener",
       "price_provider": "0.20",
       "price_public": "0.30",
-      "stock": 1627,
+      "stock": 1618,
       "disabled": 0
     },
     "ea18b4a3-c96d-4a8c-9582-3024ea6787ef": {
@@ -3190,7 +3190,7 @@
       "name": "Papas Oregano Grande",
       "price_provider": "0.80",
       "price_public": "1.00",
-      "stock": 0,
+      "stock": -3,
       "disabled": 0
     },
     "ea958a27-c075-4d89-9cbb-c66a59b5a6b1": {
@@ -3206,7 +3206,7 @@
       "name": "Jugo Pulp Durazno Tetrapack PEQUEÑO",
       "price_provider": "0.40",
       "price_public": "0.50",
-      "stock": 21,
+      "stock": 18,
       "disabled": 0
     },
     "eb32f677-1e25-4805-9074-7d652d1e89fb": {
@@ -3214,7 +3214,7 @@
       "name": "PILSENER ENLATADA individual  pequeña",
       "price_provider": "0.79",
       "price_public": "1.10",
-      "stock": 80,
+      "stock": 60,
       "disabled": 0
     },
     "ecd2b4b3-891d-4d05-ab46-d339c1cb24f6": {
@@ -3222,7 +3222,7 @@
       "name": "Kchitos naturales y picantes",
       "price_provider": "0.37",
       "price_public": "0.50",
-      "stock": 8,
+      "stock": 5,
       "disabled": 0
     },
     "ed723da7-3afb-4cd6-95dd-7a52a1558c45": {
@@ -3246,7 +3246,7 @@
       "name": "Galleta Oreo Vainilla Grande",
       "price_provider": "0.62",
       "price_public": "1.00",
-      "stock": 5,
+      "stock": 4,
       "disabled": 0
     },
     "ee66e56f-39d8-40a6-8845-c80366f50ed2": {
@@ -3270,7 +3270,7 @@
       "name": "Cueros Grandes",
       "price_provider": "0.80",
       "price_public": "1.00",
-      "stock": 16,
+      "stock": 26,
       "disabled": 0
     },
     "f02773c2-9d47-4c3a-b4cf-d56af937cc02": {
@@ -3278,7 +3278,7 @@
       "name": "Chocolate Galak",
       "price_provider": "0.32",
       "price_public": "0.60",
-      "stock": 13,
+      "stock": 11,
       "disabled": 0
     },
     "f2e8457c-8ea0-4f5d-867a-d097e68c1da0": {
@@ -3294,7 +3294,7 @@
       "name": "HUEVITO CHOCOLATE",
       "price_provider": "0.05",
       "price_public": "0.10",
-      "stock": 77,
+      "stock": 65,
       "disabled": 0
     },
     "f3fc1fbd-5e94-4807-942a-9385eebb7cd1": {
@@ -3302,7 +3302,7 @@
       "name": "Caramelo LECHE MIEL",
       "price_provider": "0.03",
       "price_public": "0.10",
-      "stock": 97,
+      "stock": 75,
       "disabled": 0
     },
     "f44fb4a6-8082-435b-82b6-7ef4d8b87c7c": {
@@ -3310,7 +3310,7 @@
       "name": "CocaCola Sin azucar GRANDE",
       "price_provider": "0.89",
       "price_public": "1.00",
-      "stock": 2,
+      "stock": 1,
       "disabled": 0
     },
     "f48964db-e773-40c2-a403-e5964bd00c68": {
@@ -3350,7 +3350,7 @@
       "name": "CocaCola Negra Original",
       "price_provider": "1.22",
       "price_public": "1.60",
-      "stock": 3,
+      "stock": 2,
       "disabled": 0
     },
     "f72175f7-a26a-4c24-990d-8d6802fa5df2": {
@@ -3422,7 +3422,7 @@
       "name": "Cerveza Stella Artois",
       "price_provider": "1.20",
       "price_public": "1.75",
-      "stock": 7,
+      "stock": 5,
       "disabled": 0
     },
     "fcb78294-1f99-4f81-8d98-76324e6c7641": {

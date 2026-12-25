@@ -32,7 +32,7 @@ Este skill define el procedimiento exacto que cualquier agente debe seguir al pr
   `SELECT id, name, price_provider, price_public, stock, disabled FROM products WHERE disabled = 0;`
 * Si el resultado excede el límite y el MCP lo guarda en un archivo `.txt`, sincronizar en 1 solo comando con:
   `python3 scripts/sincronizar_catalogo.py <ruta_al_output.txt>`
-  *(El script tolera el texto extra final del MCP y actualiza `catalogo_cache.json` al instante).*
+  *(El script acepta el `.txt` o `.json` del MCP tal cual, incluso envuelto en `[{"type": "text", ...}]` o con texto extra al final, y actualiza `catalogo_cache.json` al instante. Si no encuentra productos, se detiene con error y no toca el caché).*
 
 ### 1. 🔍 Lectura y Transcripción de Imágenes
 * Transcribir minuciosamente cada línea escrita a mano en todas las fotos subidas (en **1 solo pase**).
