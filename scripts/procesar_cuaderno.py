@@ -107,8 +107,16 @@ def pick_closest_by_price(candidates, target_price):
         return candidates[0]
     return min(candidates, key=lambda p: abs(float(p.get("price_public", 0.0)) - float(target_price)))
 
+# Gaseosas que en el cuaderno tambien se anotan como "cola ..." y no son Coca-Cola
+OTRAS_COLAS = ("seven", "7 up", "fanta", "sprit", "spray", "fiora", "inca", "inka", "quintuple",
+               "chointuple", "gallito", "pepsi", "tropical", "cavi")
+# Aguas con marca o sabor propio: "agua pequena" a secas es Cielo, pero estas no
+OTRAS_AGUAS = ("dasani", "tesalia", "guitig", "schweppes", "pura", "pure", "limon", "toronja", "mandarina")
+
 def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
     norm = normalize_text(text)
+    es_six = "six" in norm or "sitpak" in norm
+    es_media = "1/2" in norm or "media " in norm or "medio " in norm
 
     # 1. Specific Mama Blanca notebook pattern heuristics (top priority for notebooks)
     # Saldo a favor
@@ -122,9 +130,19 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
             if "cubata guarana" in normalize_text(p["name"]):
                 return p, "Regla Cubata Guaraná"
 
-    # Coca Cola Litro vs 3L vs 500ml vs 300ml
-    if ("coca" in norm or "cola" in norm) and "tropical" not in norm:
-        if "300" in norm:
+    # Coca Cola: zero / litro / 1.35L / 3L / 500ml / 300ml. La palabra completa evita "chocolate" o "colada".
+    if re.search(r'\b(cocacolas?|cocas?|colas?)\b', norm) and not any(m in norm for m in OTRAS_COLAS):
+        if "zero" in norm or "sin azuc" in norm:
+            if "500" in norm or "mediana" in norm or "medio litro" in norm:
+                for p in catalog_by_id.values():
+                    if p["name"].strip() == "CocaCola Sin azucar zero":
+                        return p, "Regla Coca Cola Zero 500ml"
+            elif unit_price is not None and unit_price > 0:
+                candidates = [p for p in catalog_by_id.values()
+                              if re.match(r'coca ?cola (zero )?sin azucar', normalize_text(p["name"]))]
+                if candidates:
+                    return pick_closest_by_price(candidates, unit_price), "Regla Coca Cola Zero (por precio)"
+        elif "300" in norm:
             for p in catalog_by_id.values():
                 if "cocacola negra pequena" in normalize_text(p["name"]):
                     return p, "Regla Coca Cola 300ml"
@@ -132,9 +150,29 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
             for p in catalog_by_id.values():
                 if "cocacola mediana" in normalize_text(p["name"]):
                     return p, "Regla Coca Cola 500ml"
-        elif "litro" in norm or "1l" in norm or (unit_price is not None and 1.10 <= unit_price <= 1.30):
+        elif "lata" not in norm and ("litro" in norm or "1l" in norm or "1.35" in norm
+                                     or (unit_price is not None and 1.10 <= unit_price <= 1.30)):
+            # Las de 1L, 1.35L y 3L se llaman igual en el catalogo: el precio escrito las distingue
             candidates = [p for p in catalog_by_id.values() if p["name"].strip() == "CocaCola Negra Original"]
-            return pick_closest_by_price(candidates, 1.20), "Regla Coca Cola Litro"
+            if candidates:
+                ref = unit_price if unit_price else (1.60 if "1.35" in norm else 3.30 if re.search(r'\b3 ?l', norm) else 1.20)
+                return pick_closest_by_price(candidates, ref), "Regla Coca Cola Litro / 1.35L / 3L"
+
+    # Otras gaseosas que se anotan como "cola ..." (nombre normalizado exacto del catalogo)
+    gaseosa = None
+    if "lata" not in norm:
+        if "fanta" in norm and ("300" in norm or "personal" in norm):
+            gaseosa = "cocacola fanta personal"
+        elif "fanta" in norm and "uva" in norm and ("1.35" in norm or (unit_price or 0) >= 1.00):
+            gaseosa = "fanta uva 1.35l"
+        elif "quintuple" in norm and ("litro" in norm or "grande" in norm):
+            gaseosa = "quintuple grande sabor a pina / uva"
+        elif "sprit" in norm or "cola spray" in norm:
+            gaseosa = "cocacola sprite"
+        elif "fiora" in norm and (unit_price or 0) >= 1.10:
+            gaseosa = "cocalcola fioravanti fresa"
+    if gaseosa in catalog_by_name:
+        return catalog_by_name[gaseosa][0], "Regla otras gaseosas"
 
     # Lark
     if norm in ("lark", "cigarrillo lark", "cigarrillos lark", "1 lark", "2 lark"):
@@ -162,7 +200,7 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
                     return p, "Regla 220V Pequeño"
 
     # Heineken
-    if "heineken" in norm:
+    if "heinek" in norm and not es_six:
         if "269" in norm or (unit_price is not None and unit_price <= 1.20):
             for p in catalog_by_id.values():
                 if p["name"].strip() == "Heineken Enlatada":
@@ -172,8 +210,20 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
                 if "heineken enlatada grande" in normalize_text(p["name"]):
                     return p, "Regla Heineken Grande"
 
+    # Pilsener en lata (la de 355ml y la de 473ml se distinguen por el precio escrito)
+    if "pilsener" in norm and "lata" in norm and "269" not in norm and not es_six:
+        if "light" in norm:
+            for p in catalog_by_id.values():
+                if normalize_text(p["name"]).startswith("pilsener light enlatada individual"):
+                    return p, "Regla Pilsener Light lata"
+        candidates = [p for p in catalog_by_id.values()
+                      if normalize_text(p["name"]) in ("pilsener enlatada individual pequena", "pilsener enlatada individual mediana")
+                      and float(p.get("price_public", 0)) > 1.00]
+        if candidates and (unit_price or "473" in norm or "355" in norm):
+            return pick_closest_by_price(candidates, unit_price or (1.50 if "473" in norm else 1.10)), "Regla Pilsener lata (por precio)"
+
     # Pilsener litro
-    if "pilsener" in norm and ("litro" in norm or "grande" in norm or "1l" in norm or "1 litro" in norm):
+    if "pilsener" in norm and "lata" not in norm and not es_six and ("litro" in norm or "grande" in norm or "1l" in norm or "1 litro" in norm):
         if "con botella" in norm or "c/b" in norm or (unit_price is not None and unit_price >= 2.90):
             for p in catalog_by_id.values():
                 if p["name"].strip() == "Cerveza Pilsener con botella":
@@ -183,8 +233,14 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
                 if p["name"].strip() == "Cerveza Pilsener sin botella":
                     return p, "Regla Pilsener sin botella"
 
+    # Club lata 473ml
+    if "club" in norm and "473" in norm and not es_six:
+        for p in catalog_by_id.values():
+            if normalize_text(p["name"]) == "club enlatada individual grande":
+                return p, "Regla Club lata 473ml"
+
     # Club litro
-    if "club" in norm and ("litro" in norm or "grande" in norm or "1l" in norm or "1 litro" in norm):
+    if "club" in norm and "lata" not in norm and not es_six and ("litro" in norm or "grande" in norm or "1l" in norm or "1 litro" in norm):
         if "con botella" in norm or "c/b" in norm or (unit_price is not None and unit_price >= 3.00):
             for p in catalog_by_id.values():
                 if p["name"].strip() == "Cerveza club con botella":
@@ -210,7 +266,7 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
                     return p, "Regla Pepsi Litro"
 
     # Club lata 355ml (priorizar MUNDIAL si tiene stock)
-    if "club" in norm and "lata" in norm and "355" in norm and "six" not in norm:
+    if "club" in norm and "lata" in norm and "355" in norm and "platin" not in norm and not es_six:
         mundial = [p for p in catalog_by_id.values() if p["name"].strip() == "MUNDIAL - CLUB ENLATADA individual mediana" and float(p.get("stock", 0)) > 0]
         if mundial:
             return mundial[0], "Regla Club 355ml (MUNDIAL con stock)"
@@ -237,11 +293,25 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
 
     # Agua
     if "agua" in norm or "dboa" in norm or "dgua" in norm or "d6va" in norm:
-        if "dasani" in norm and ("grande" in norm or "litro" in norm or (unit_price is not None and unit_price >= 0.80)):
+        if "dasani" in norm and "gas" not in norm and "limon" not in norm and "pack" not in norm:
+            if "galon" in norm or "botellon" in norm:
+                for p in catalog_by_id.values():
+                    if "agua dasani grande de galon" in normalize_text(p["name"]):
+                        return p, "Regla Agua Dasani Galón"
+            elif "grande" in norm or "litro" in norm or (unit_price is not None and unit_price >= 0.80):
+                for p in catalog_by_id.values():
+                    if normalize_text(p["name"]) == "agua dasani":
+                        return p, "Regla Agua Dasani Grande"
+            elif "pequen" in norm or (unit_price is not None and unit_price > 0):
+                for p in catalog_by_id.values():
+                    if normalize_text(p["name"]) == "agua dasani pequena":
+                        return p, "Regla Agua Dasani Pequeña"
+        elif "cielo" in norm and ("limon" in norm or "toronja" in norm):
+            sabor = "limonada" if "limon" in norm else "toronja"
             for p in catalog_by_id.values():
-                if "agua dasani" in normalize_text(p["name"]) and "pequena" not in normalize_text(p["name"]) and "galon" not in normalize_text(p["name"]):
-                    return p, "Regla Agua Dasani Grande"
-        elif "cielo" in norm and "limon" not in norm:
+                if f"agua cielo {sabor}" in normalize_text(p["name"]):
+                    return p, f"Regla Agua Cielo {sabor.capitalize()}"
+        elif "cielo" in norm:
             if "pequena" in norm or "pequeno" in norm or (unit_price is not None and unit_price == 0.40):
                 for p in catalog_by_id.values():
                     if "agua cielo pequena" in normalize_text(p["name"]):
@@ -250,7 +320,9 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
                 for p in catalog_by_id.values():
                     if p["name"].strip() == "Agua Cielo":
                         return p, "Regla Agua Cielo Sin Sabor"
-        elif "pequena" in norm or (unit_price is not None and unit_price == 0.40):
+        elif "pura" in norm and "agua pure water" in catalog_by_name:
+            return catalog_by_name["agua pure water"][0], "Regla Agua Pure Water"
+        elif not any(m in norm for m in OTRAS_AGUAS) and ("pequena" in norm or (unit_price is not None and unit_price == 0.40)):
             for p in catalog_by_id.values():
                 if "agua cielo pequena" in normalize_text(p["name"]):
                     return p, "Regla Agua Cielo Pequeña"
@@ -265,15 +337,24 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
             if "halls surtidos" in normalize_text(p["name"]):
                 return p, "Regla Halls Surtidos"
 
-    # Platillos de chocolate
-    if "platillo" in norm or "platillos" in norm:
+    # Platillos y monedas de chocolate
+    if "moneda" in norm and "chocolate en moneda" in catalog_by_name:
+        return catalog_by_name["chocolate en moneda"][0], "Regla Moneda Chocolate"
+    if "platillo" in norm and "moneda" not in norm:
         for p in catalog_by_id.values():
             if p["name"].strip() == "Chocolate en platito PLATILLO":
                 return p, "Regla Platillo Chocolate"
 
     # Marlboro
     if "marlboro" in norm or "malboro" in norm:
-        if "sandia" in norm:
+        if es_media or "entera" in norm:
+            tipo = "media" if es_media else "entera"
+            sabor = next((x for x in ("sandia", "rojo", "blanco", "doble") if x in norm), None)
+            for p in catalog_by_id.values():
+                pn = normalize_text(p["name"])
+                if sabor and "marlboro" in pn and tipo in pn and sabor in pn and (sabor != "doble" or "sandia" not in pn):
+                    return p, f"Regla {tipo.capitalize()} de Marlboro"
+        elif "sandia" in norm:
             for p in catalog_by_id.values():
                 if "marlboro fusion sandia" in normalize_text(p["name"]) and "media" not in normalize_text(p["name"]):
                     return p, "Regla Marlboro Sandia"
@@ -293,6 +374,11 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
                 for p in catalog_by_id.values():
                     if "caja entera" in normalize_text(p["name"]) and "carnival" in normalize_text(p["name"]) and "mango" in normalize_text(p["name"]):
                         return p, "Regla Entera Carnival Mango"
+            if "sandia" in norm:
+                for p in catalog_by_id.values():
+                    pn = normalize_text(p["name"])
+                    if "caja entera" in pn and "carnival" in pn and "sandia" in pn:
+                        return p, "Regla Entera Carnival Sandia"
             for p in catalog_by_id.values():
                 if "caja entera de cigarrillo carnival" in normalize_text(p["name"]):
                     return p, "Regla Entera Carnival"
@@ -301,8 +387,10 @@ def find_product(text, unit_price, catalog_by_id, catalog_by_name, alias_map):
                 for p in catalog_by_id.values():
                     if "media caja" in normalize_text(p["name"]) and "carnival" in normalize_text(p["name"]) and "mango" in normalize_text(p["name"]):
                         return p, "Regla Media Carnival Mango"
+            quiere_sandia = "sandia" in norm
             for p in catalog_by_id.values():
-                if "media caja de cigarrillos carnival" in normalize_text(p["name"]) and "mango" not in normalize_text(p["name"]):
+                pn = normalize_text(p["name"])
+                if "media caja de cigarrillos carnival" in pn and "mango" not in pn and ("sandia" in pn) == quiere_sandia:
                     return p, "Regla Media Carnival"
         elif "sandia" in norm:
             for p in catalog_by_id.values():
