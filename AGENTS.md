@@ -35,6 +35,7 @@ Si el pedido de publicidad no deja claro si quiere **idea para Canva** o **pieza
 5. **ERP:** `develop` despliega a producción; sigue su flujo de ramas y specs.
 6. **Git:** sin commit ni push si no te lo piden. Nunca líneas de atribución de IA.
 7. Antes de generar contenido, revisa en iCloud `Contenido con IA por dias completos/` y `REGISTRO_PUBLICACIONES.md` para no repetir.
+8. **Memoria del negocio (en dos lados):** cuando Danny pida recordar una regla, guárdala en **los dos lugares**, para que si uno se pierde quede el otro: (a) en este proyecto, en la skill que corresponda (o `NEGOCIO.md` si es un dato del local, o este archivo si es general); y (b) en el MCP `memory` (archivo `~/Documents/Configuraciones/memory_global_mcp_backup/memoria_ia.jsonl`), con sus herramientas y sin editar el archivo a mano. Amplía lo que ya exista en vez de duplicarlo, y si una regla cambia o se borra, hazlo en ambos. Los recordatorios temporales (ej. un pedido pendiente) van solo en el MCP. Consulta ambos antes de trabajar con facturas, costos o ventas; si se contradicen, pregunta.
 
 ## 4. Archivos de esta carpeta
 

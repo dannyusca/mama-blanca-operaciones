@@ -29,6 +29,7 @@ Servidor MCP `mysql-licoreria-crm`, herramienta `mysql_query` (parámetro `sql`)
      * **Azende Logistics:** Restar el descuento por línea del bruto y sumar IVA 15% al valor neto resultante.
      * **Dinadec S.A.:** Precios por `CA` (canastilla/termo) están sin IVA; aplicar `× 1.15` y dividir para las unidades del empaque (6 o 12). Diferenciar `LATA` de `NRB` (botella no retornable). En facturas `PRODUCTO GRATIS` (por puntos), validar físicamente los sabores entregados.
      * **Rioelite / Rioelite2:** El IVA al pie sí determina el costo unitario pagado (ej. Fresno Tea $0.43 c/u; Chupete Plop 432g / 24 unid = $0.09 c/u; Tumix `*100`; Jaazz `*120`).
+     * **Dicosavi:** En confitería y galletas, comparar siempre los precios unitarios con los valores históricos del catálogo antes de sumar IVA.
      * **Regla de Oro:** Contrastar SIEMPRE el precio unitario resultante con el `price_provider` histórico en la base de datos antes de presentar la propuesta para detectar inconsistencias, sobrecostos o márgenes comprimidos frente al PVP (avisar si conviene ajustar el PVP).
 
 3. **Cálculo del Costo Promedio Ponderado (CPP):**
