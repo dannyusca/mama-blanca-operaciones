@@ -382,7 +382,7 @@
       "name": "Switch Cóctel Tamarindo MG 350ml (Lata)",
       "price_provider": "0.63",
       "price_public": "1.00",
-      "stock": -2,
+      "stock": 6,
       "disabled": 0
     },
     "1c03b909-da6b-11f1-9be7-ecf4bbcdf398": {
@@ -390,7 +390,7 @@
       "name": "Switch Cóctel Sandía LVD 350ml (Lata)",
       "price_provider": "0.63",
       "price_public": "1.00",
-      "stock": 1,
+      "stock": 7,
       "disabled": 0
     },
     "1c03bbe6-da6b-11f1-9be7-ecf4bbcdf398": {
@@ -398,7 +398,7 @@
       "name": "Zhumir Cóctel Naranjilla GB 350ml (Lata)",
       "price_provider": "0.63",
       "price_public": "1.00",
-      "stock": 5,
+      "stock": 11,
       "disabled": 0
     },
     "1c03bdaf-da6b-11f1-9be7-ecf4bbcdf398": {
@@ -406,7 +406,7 @@
       "name": "Zhumir Cóctel Jamaica 350ml (Lata)",
       "price_provider": "0.63",
       "price_public": "1.00",
-      "stock": 5,
+      "stock": 11,
       "disabled": 0
     },
     "1c03bf54-da6b-11f1-9be7-ecf4bbcdf398": {
@@ -414,7 +414,7 @@
       "name": "Zhumir Cóctel Caipiriña MCY 350ml (Lata)",
       "price_provider": "0.63",
       "price_public": "1.00",
-      "stock": 0,
+      "stock": 6,
       "disabled": 0
     },
     "1c03c0ae-da6b-11f1-9be7-ecf4bbcdf398": {
@@ -422,7 +422,7 @@
       "name": "Zhumir Cóctel Ginger 350ml (Lata)",
       "price_provider": "0.63",
       "price_public": "1.00",
-      "stock": 6,
+      "stock": 12,
       "disabled": 0
     },
     "1c6cf1c9-c370-4559-8985-3fefa58a0304": {
@@ -527,6 +527,14 @@
       "price_provider": "0.05",
       "price_public": "0.25",
       "stock": 0,
+      "disabled": 0
+    },
+    "250dfaff-002a-11f2-a0bf-ecf4bbcdf398": {
+      "id": "250dfaff-002a-11f2-a0bf-ecf4bbcdf398",
+      "name": "Gatorade Uva grande",
+      "price_provider": "0.96",
+      "price_public": "1.10",
+      "stock": 6,
       "disabled": 0
     },
     "2512249b-034b-41c0-95b7-e1d08ce7cd08": {
@@ -1404,9 +1412,9 @@
     "5fc7fd0a-b2e8-4e2a-bd8f-687109d25faf": {
       "id": "5fc7fd0a-b2e8-4e2a-bd8f-687109d25faf",
       "name": "CocaCola Fanta",
-      "price_provider": "1.07",
+      "price_provider": "1.05",
       "price_public": "1.25",
-      "stock": 1,
+      "stock": 7,
       "disabled": 0
     },
     "609f0923-0eb2-4727-bc91-df80de4b708e": {
@@ -1692,9 +1700,9 @@
     "6d4510ef-d387-437b-ae61-cd8967e0bdbd": {
       "id": "6d4510ef-d387-437b-ae61-cd8967e0bdbd",
       "name": "CocaCola Sin azucar zero",
-      "price_provider": "0.36",
-      "price_public": "0.50",
-      "stock": -2,
+      "price_provider": "0.45",
+      "price_public": "0.60",
+      "stock": 12,
       "disabled": 0
     },
     "6e0d3650-b6c7-4ef6-b6fa-58b21e7bb7e7": {
@@ -1884,9 +1892,9 @@
     "815bdbba-b045-4114-9cbc-8234d0285e8a": {
       "id": "815bdbba-b045-4114-9cbc-8234d0285e8a",
       "name": "Gatorade Apple Manzana Verde Blanco ICE",
-      "price_provider": "0.98",
+      "price_provider": "0.97",
       "price_public": "1.10",
-      "stock": 2,
+      "stock": 8,
       "disabled": 0
     },
     "81feed4e-0609-4383-913e-9c88abf88ea7": {
@@ -1956,9 +1964,9 @@
     "885098a3-914c-4664-99ec-b0cd1050ecb3": {
       "id": "885098a3-914c-4664-99ec-b0cd1050ecb3",
       "name": "Agua Guitig pequeña",
-      "price_provider": "0.65",
+      "price_provider": "0.64",
       "price_public": "0.80",
-      "stock": 16,
+      "stock": 28,
       "disabled": 0
     },
     "89347bec-01fd-40fc-88b1-a3f3fde517e2": {
@@ -2020,9 +2028,9 @@
     "9053d302-712d-4f30-b5e6-34bc033b7832": {
       "id": "9053d302-712d-4f30-b5e6-34bc033b7832",
       "name": "220V Storm",
-      "price_provider": "0.87",
+      "price_provider": "0.86",
       "price_public": "1.00",
-      "stock": 4,
+      "stock": 16,
       "disabled": 0
     },
     "9094ce62-9185-4e5b-ac63-dbd08331e58f": {
@@ -2046,7 +2054,7 @@
       "name": "CocaCola mediana de medio litro",
       "price_provider": "0.71",
       "price_public": "0.80",
-      "stock": 10,
+      "stock": 22,
       "disabled": 0
     },
     "93566294-ede2-44b1-bda3-0caec05389bc": {
@@ -2329,14 +2337,6 @@
       "stock": 0,
       "disabled": 0
     },
-    "a665d9d5-bb78-419b-81bc-319877e63772": {
-      "id": "a665d9d5-bb78-419b-81bc-319877e63772",
-      "name": "Gatorade UVA",
-      "price_provider": "0.83",
-      "price_public": "1.10",
-      "stock": 0,
-      "disabled": 0
-    },
     "a68a2b0c-ed40-11f1-8fb5-ecf4bbcdf398": {
       "id": "a68a2b0c-ed40-11f1-8fb5-ecf4bbcdf398",
       "name": "Agua Cielo Toronja 600ml",
@@ -2388,9 +2388,9 @@
     "a911f79b-d13b-4b9d-8942-67810301cad6": {
       "id": "a911f79b-d13b-4b9d-8942-67810301cad6",
       "name": "CocaCola Negra pequeña",
-      "price_provider": "0.41",
+      "price_provider": "0.43",
       "price_public": "0.60",
-      "stock": 15,
+      "stock": 27,
       "disabled": 0
     },
     "ab3b80a2-bf02-4709-8846-5816f2ff1c8f": {
@@ -2510,7 +2510,7 @@
       "name": "Agua Cielo",
       "price_provider": "0.41",
       "price_public": "0.60",
-      "stock": 70,
+      "stock": 94,
       "disabled": 0
     },
     "b33c4714-8cc3-4dc7-a229-1899635d87e1": {
@@ -2788,9 +2788,9 @@
     "cd5e0fa1-c778-4a2d-9b5b-aa05ae8501ee": {
       "id": "cd5e0fa1-c778-4a2d-9b5b-aa05ae8501ee",
       "name": "Zhumir Grande Naranjilla",
-      "price_provider": "3.94",
+      "price_provider": "3.89",
       "price_public": "5.00",
-      "stock": 11,
+      "stock": 18,
       "disabled": 0
     },
     "cd7309c4-876f-417d-b793-643f5f7cc436": {
@@ -3030,7 +3030,7 @@
       "name": "Lark",
       "price_provider": "0.30",
       "price_public": "0.50",
-      "stock": 8,
+      "stock": 808,
       "disabled": 0
     },
     "e3fe6166-ac0c-4853-96a5-1b75fd6fb30b": {
@@ -3060,9 +3060,9 @@
     "e6810bf7-73e3-4583-82bf-45883d7faf26": {
       "id": "e6810bf7-73e3-4583-82bf-45883d7faf26",
       "name": "Pepsi",
-      "price_provider": "0.43",
+      "price_provider": "0.45",
       "price_public": "0.60",
-      "stock": 34,
+      "stock": 46,
       "disabled": 0
     },
     "e6c6900a-ff21-4679-aa2b-b479ed27c4b8": {
@@ -3084,9 +3084,9 @@
     "e772d926-8fed-49b0-863b-71db16af7a51": {
       "id": "e772d926-8fed-49b0-863b-71db16af7a51",
       "name": "Agua Guitig grande",
-      "price_provider": "0.72",
+      "price_provider": "0.84",
       "price_public": "1.10",
-      "stock": 11,
+      "stock": 35,
       "disabled": 0
     },
     "e786c8b8-d14e-4ed5-a326-fbbdce28fb4e": {
@@ -3150,7 +3150,7 @@
       "name": "SPORADE UVA grande",
       "price_provider": "0.88",
       "price_public": "1.00",
-      "stock": -1,
+      "stock": 6,
       "disabled": 0
     },
     "e957f63c-f379-11f1-83ed-ecf4bbcdf398": {
@@ -3310,7 +3310,7 @@
       "name": "CocaCola Sin azucar GRANDE",
       "price_provider": "0.89",
       "price_public": "1.00",
-      "stock": 1,
+      "stock": 7,
       "disabled": 0
     },
     "f48964db-e773-40c2-a403-e5964bd00c68": {
@@ -3348,9 +3348,9 @@
     "f71a3e85-770f-4aa0-b93d-31c161339fb5": {
       "id": "f71a3e85-770f-4aa0-b93d-31c161339fb5",
       "name": "CocaCola Negra Original",
-      "price_provider": "1.22",
+      "price_provider": "1.38",
       "price_public": "1.60",
-      "stock": 2,
+      "stock": 8,
       "disabled": 0
     },
     "f72175f7-a26a-4c24-990d-8d6802fa5df2": {

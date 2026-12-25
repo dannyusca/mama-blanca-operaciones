@@ -129,7 +129,8 @@
         "vinones",
         "anthony morazul",
         "Vino Anthony lata mora",
-        "Anthony lata"
+        "Anthony lata",
+        "vino anthony frambuesa"
       ]
     },
     "63cd1a9a-a47b-4921-9482-9211ba6a6906": {
@@ -2805,6 +2806,16 @@
         "java de club",
         "jaba de club"
       ]
+    },
+    "250dfaff-002a-11f2-a0bf-ecf4bbcdf398": {
+      "nombre_oficial": "Gatorade Uva grande - 1 litro - Energético - Bebidas",
+      "alias": [
+        "gatorade uva grande",
+        "gatorade grande uva",
+        "gatorade uva 1l",
+        "gatorade uva 1 litro",
+        "gatorade uva"
+      ]
     }
   },
   "entera de carnival normal": "Caja entera de Cigarrillo Carnival Doble Capsula",
@@ -3080,5 +3091,12 @@
   "chupete": "3abe1e8c-4e2c-4548-a444-409abd0dc342",
   "pulp de 250 ml": "ea9652e2-0252-447b-bcfd-ee9e59ab47c6",
   "corona en botella de 600 ml": "302f1e29-7caf-44a5-b505-5032a378ec2e",
-  "agua con gas schweppes": "2acdba30-a13d-4538-b5c6-c765e8a9790f"
+  "agua con gas schweppes": "2acdba30-a13d-4538-b5c6-c765e8a9790f",
+  "pilsener en lata de 473 ml": "69bd6180-a923-4612-af66-90245a63a509",
+  "power grande blanco": "39252b40-532f-43b6-b625-9268893cb5cc",
+  "coca cola personal": "5384e849-7af0-4e53-95c8-d041c6d96f0f",
+  "coca colas personal": "5384e849-7af0-4e53-95c8-d041c6d96f0f",
+  "pulp pequeño de 250 ml": "ea9652e2-0252-447b-bcfd-ee9e59ab47c6",
+  "pulp pequeño 250 ml": "ea9652e2-0252-447b-bcfd-ee9e59ab47c6",
+  "zhumir mediano seco": "9fe121b8-4fbb-461c-9aac-3600e532a5a1"
 }

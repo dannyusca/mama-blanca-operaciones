@@ -366,3 +366,16 @@ Este archivo registra las variaciones y formas en que la vendedora anota los pro
 * `pulp de 250 ml` -> Jugo Pulp Durazno Tetrapack PEQUEÑO (`ea9652e2-0252-447b-bcfd-ee9e59ab47c6`)
 * `corona en botella de 600 ml` -> Cerveza botella Corona Extra grande (`302f1e29-7caf-44a5-b505-5032a378ec2e`)
 * `agua con gas schweppes` -> AGUA SCHWEPPES CON GAS (`2acdba30-a13d-4538-b5c6-c765e8a9790f`)
+
+### Nuevos Alias Aprendidos (25 de Diciembre 2026)
+* `gatorade uva grande` / `gatorade grande uva` / `gatorade uva 1l` / `gatorade uva 1 litro` / `gatorade uva` -> Gatorade Uva grande (`250dfaff-002a-11f2-a0bf-ecf4bbcdf398`)
+
+### Nuevos Alias Aprendidos (23 de Diciembre 2026)
+* `pilsener en lata de 473 ml` -> PILSENER ENLATADA individual mediana (`69bd6180-a923-4612-af66-90245a63a509`)
+* `power grande blanco` -> Powerade Manzana - GRANDE (`39252b40-532f-43b6-b625-9268893cb5cc`)
+* `coca cola personal` -> CocaCola Sin Azúcar pequeña (`5384e849-7af0-4e53-95c8-d041c6d96f0f`)
+* `coca colas personal` -> CocaCola Sin Azúcar pequeña (`5384e849-7af0-4e53-95c8-d041c6d96f0f`)
+* `pulp pequeño de 250 ml` -> Jugo Pulp Durazno Tetrapack PEQUEÑO (`ea9652e2-0252-447b-bcfd-ee9e59ab47c6`)
+* `pulp pequeño 250 ml` -> Jugo Pulp Durazno Tetrapack PEQUEÑO (`ea9652e2-0252-447b-bcfd-ee9e59ab47c6`)
+* `zhumir mediano seco` -> Zhumir Pequeño Seco (`9fe121b8-4fbb-461c-9aac-3600e532a5a1`)
+* `vino anthony frambuesa` a $2.00 -> Vino Anthony Mora Fresa en lata (`a8b1b61f-0a60-4a79-b916-49b05fce09c1`); a $8.75 es la botella
